@@ -91,7 +91,7 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .info h2 { margin: 0; font-size: 17px; }
 .info ul { margin: 12px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.9; color: var(--sub); }
 .info .dark { background: var(--ink); color: #fff; border-color: var(--ink); }
-.info .dark p { color: #D5D9DD; font-size: 14px; line-height: 1.9; }
+.info .dark p { color: #D5D9DD; }
 
 .section { padding-top: 40px; }
 .site-footer { padding-top: 36px; padding-bottom: 44px; font-size: 13px; line-height: 1.9; color: var(--mute); }
@@ -154,3 +154,26 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .fc-ss b{color:var(--brand-ink);margin-right:4px}
 
 .ss-asof{font-size:12px;color:#5A6069}
+
+/* トップページ（困りごと総合商社） */
+.top-hero { padding-top: 48px; } .top-hero h1 { text-wrap: balance; word-break: keep-all; }
+.top-tools { padding-top: 32px; }
+.top-tools .sec { margin-bottom: 14px; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; }
+.tool { display: flex; flex-direction: column; padding: 24px; }
+.tool-for { font-size: 13px; font-weight: 700; color: var(--brand-ink); }
+.tool h3 { margin: 6px 0 0; font-size: 23px; line-height: 1.4; }
+.tool h3 a { color: var(--ink); text-decoration: none; } .tool h3 a:hover { text-decoration: underline; }
+.tool p { margin: 8px 0 0; font-size: 15px; line-height: 1.8; color: var(--sub); }
+.tool-nums { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 16px 0 20px; }
+.tool-nums > div { display: flex; flex-direction: column; justify-content: flex-end; }
+.tool-nums dt { font-size: 12px; line-height: 1.5; color: var(--mute); } .tool-nums dd { margin: 0; font-size: 26px; font-weight: 900; color: var(--brand); }
+.tool-nums small { margin-left: 3px; font-size: 13px; font-weight: 500; color: var(--sub); }
+.tool-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.info p { margin: 8px 0 0; font-size: 14px; line-height: 1.9; color: var(--sub); }
+.top-steps { margin-top: 14px; }
+.ask { padding: 24px; }
+.ask p { margin: 8px 0 16px; font-size: 15px; line-height: 1.8; color: var(--sub); }
+.ask-note { margin-top: 10px; font-size: 12px; line-height: 1.7; color: var(--mute); }
+/* 施設カードのボタン: スマホでは「電話する」を1段目いっぱいに、地図とWebサイトを2段目に並べる */
+@media (max-width: 480px) { .fc-actions .btn { flex: 1 1 0; justify-content: center; } .fc-actions .btn.call { flex-basis: 100%; } }

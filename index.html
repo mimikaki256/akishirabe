@@ -5,180 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>特養 入りやすさマップ｜全国の特別養護老人ホーム・老健・グループホームの空床・入所待ち</title>
-<meta name="description" content="全国の特別養護老人ホーム・介護老人保健施設（老健）・認知症グループホームを掲載。自治体がばらばらに公表している空床数・入所待ち人数を読み取り、施設ごとに比べられます。">
+<title>困りごと総合商社｜調べるのが大変なことを、ひと目でわかる形に</title>
+<meta name="description" content="特養・老健・グループホームの空きや入所待ち、学童の空き。自治体がばらばらに公表していて調べるのが大変な情報を集め、ひと目で比べられる無料のツールにしています。">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230E6B66'/%3E%3Cpath d='M6 12h12M12 6v12' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></span>特養 入りやすさマップ</a>
+    <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></span>困りごと総合商社</a>
     <nav class="site-nav" aria-label="サイト内">
-      <a href="#coverage">全国の公表状況</a>
-      <a href="gakudo/">学童の空き</a>
+      <a href="#tools">ツール</a>
       <a href="about.html">このサイトについて</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="wrap hero">
-  <div class="badges"><span class="badge solid">全国版</span><span class="badge">公的データのみ</span><span class="badge">自治体の公表にあわせて更新</span></div>
-  <h1>特養 入りやすさマップ</h1>
-  <p class="lead">「どの特養なら入りやすいの？」を、ひと目で。全国 <span id="natN">約1万1千</span> の特別養護老人ホームについて、市区町村などがばらばらに公表している「空き」と「待っている人数」を集めて、施設ごとに並べました。</p>
-  <ol class="steps">
-    <li><b>1</b><span>都道府県と市区町村を選ぶ</span></li>
-    <li><b>2</b><span>入りやすそうな順に並びます</span></li>
-    <li><b>3</b><span>気になる施設に電話して確認</span></li>
-  </ol>
-  <p class="lead-sm">老健（リハビリをして家に戻ることをめざす施設）と認知症グループホームの空きも探せます。はじめての方は <a href="#guide">特養・老健の基本と申し込みの流れ</a> もどうぞ（3分で読めます）。</p>
+<section class="wrap hero top-hero">
+  <div class="badges"><span class="badge">無料・登録なし</span><span class="badge">自治体などの公表データを使用</span></div>
+  <h1>その困りごと、<br>まだ誰も<wbr>解決していないなら。</h1>
+  <p class="lead">調べても、あちこちに散らばっていて比べられない。1件ずつ電話するしかない。そんな困りごとを、ひと目でわかるツールにして公開しています。</p>
 </section>
 
-<section class="wrap" style="padding-top:20px">
-  <div class="card">
-    <div class="kind" role="group" aria-label="施設の種類">
-      <button type="button" class="kind-btn" id="kTokuyo" aria-pressed="true"><b>特養</b><span>長く暮らす</span></button>
-      <button type="button" class="kind-btn" id="kRoken" aria-pressed="false"><b>老健</b><span>リハビリして家へ</span></button>
-      <button type="button" class="kind-btn" id="kGh" aria-pressed="false"><b>グループホーム</b><span>認知症の方の住まい</span></button>
-    </div>
-    <p class="kind-note" id="kindNote"></p>
-    <div class="row">
-      <div class="field" style="flex:1 1 220px"><label for="pref">都道府県</label><select id="pref"></select></div>
-      <div style="flex:3 1 420px;min-width:0"><div class="lbl">空き状況がわかる地域（数字は施設数）</div><div class="chips" id="dataPrefs"></div></div>
-    </div>
-  </div>
-  <div class="stats">
-    <div class="card stat"><div class="k"><span id="prefName"></span>の<span id="kindName">特養</span></div><div class="v"><span id="stN">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k">空き状況がわかる</div><div class="v"><span id="stPub">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k">いま空きがある</div><div class="v brand"><span id="stVacN">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k" id="stVacK">空きベッドの合計</div><div class="v"><span id="stVacSum">—</span><small> <span id="stVacU">床</span></small></div></div>
-  </div>
-  <p class="note-warn" id="noData" hidden></p>
-</section>
-
-<section class="wrap" style="padding-top:20px">
-  <div class="card row">
-    <div class="field" style="flex:1 1 180px"><label for="city">市区町村</label><select id="city"></select></div>
-    <div class="field" style="flex:1 1 180px"><label for="q">施設名・住所で探す</label><input id="q" type="text" placeholder="例：浦和、中央区" autocomplete="off"></div>
-    <div class="field" style="flex:1 1 180px"><label for="sort">並べ方</label>
-      <select id="sort">
-        <option value="ease">入りやすそうな順（おすすめ）</option>
-        <option value="vac">空きが多い順</option>
-        <option value="wait">待っている人が少ない順（定員に対して）</option>
-        <option value="cap">大きい施設から</option>
-      </select></div>
-    <div class="chips" style="margin-top:0">
-      <button type="button" class="toggle" id="tPub" aria-pressed="false">空き状況がわかる施設だけ</button>
-      <button type="button" class="toggle" id="tVac" aria-pressed="false">いま空きがある施設だけ</button>
-      <button type="button" class="toggle" id="tSs" aria-pressed="false" hidden>ショートステイに空きがある施設だけ</button>
-      <button type="button" class="toggle" id="tLocal" aria-pressed="false">地域密着型を除く（別の市町村に住んでいる方）</button>
-    </div>
-  </div>
-  <div class="meta"><div><b id="hitCount">0</b> 施設が該当</div><div>施設一覧：厚生労働省 介護サービス情報公表システム（オープンデータ）</div></div>
-  <div class="loading" id="loading">データを読み込んでいます…</div>
-  <div id="ready" hidden>
-    <div class="cards" id="rows"></div>
-    <button type="button" class="more" id="more" hidden></button>
-  </div>
-  <!-- 広告枠：site/ads.json に案件を入れたときだけ表示（順位や目安の判定には一切影響しない） -->
-  <aside class="pr" id="pr" hidden aria-label="広告">
-    <span class="pr-label">PR</span>
-    <h2>特養の待ちが長いときの、ほかの選択肢</h2>
-    <p>以下は広告です。掲載の有無や順番は、上の一覧の並びや目安には影響しません。<a href="about.html#ads">広告について</a></p>
-    <ul id="prList"></ul>
-  </aside>
-</section>
-
-<section class="wrap section" id="guide">
-  <div class="sec-head"><h2 class="sec">はじめての方へ：特養・老健の基本と申し込みの流れ</h2></div>
-  <div class="guide">
-    <div class="card">
-      <h3>特養ってどんなところ？</h3>
-      <p>特別養護老人ホーム（特養）は、常に介護が必要で、家で暮らし続けるのが難しくなった方のための公的な介護施設です。食事・入浴・トイレなどの介護を受けながら、長く暮らすことができます。</p>
-    </div>
-    <div class="card">
-      <h3>老健ってどんなところ？</h3>
-      <p>介護老人保健施設（老健）は、病院を退院したあとなど、すぐに家で暮らすのが難しい方が、<b>リハビリをしながら家に戻ることをめざす</b>施設です。<b>要介護1以上</b>なら入れます。入所は3か月ごとに見直すのが基本で、長く暮らす場所ではありませんが、特養の順番を待つ間に使う人も多くいます。費用のしくみは特養とほぼ同じです。</p>
-    </div>
-    <div class="card">
-      <h3>認知症グループホームってどんなところ？</h3>
-      <p>認知症の方が、<b>5〜9人の少人数</b>で、職員の手助けを受けながら食事の支度や掃除などを一緒にして暮らす住まいです。<b>認知症の診断があり、要支援2以上</b>の方が対象で、原則として<b>その市区町村に住んでいる方だけ</b>が入れます。費用は介護サービス費の自己負担に家賃・食費などが加わり、特養より高めになることが多いです。申し込みは施設に直接します。</p>
-    </div>
-    <div class="card">
-      <h3>特養に入れるのはどんな人？</h3>
-      <p>原則として<b>要介護3以上</b>の方です。要介護1・2でも、認知症や家族の事情などやむを得ない理由があれば、特例で入れることがあります。まだ要介護認定を受けていない場合は、市区町村の窓口で申請するところから始めます。</p>
-    </div>
-    <div class="card">
-      <h3>費用は？</h3>
-      <p>介護サービス費の自己負担（所得により1〜3割）に、部屋代と食費が加わります。所得が少ない方は、部屋代・食費が軽くなる制度があります（市区町村に申請）。部屋の種類（相部屋・個室）でも金額が変わるので、施設に確認しましょう。</p>
-    </div>
-    <div class="card">
-      <h3>申し込みまでの流れ</h3>
-      <ol class="flow">
-        <li><b>相談する</b>：担当のケアマネジャーに。いなければ、お住まいの地域の「地域包括支援センター」へ。</li>
-        <li><b>施設を選ぶ</b>：このページで候補をしぼり、電話で空きや見学の日をたずねます。</li>
-        <li><b>申し込む</b>：多くは施設に直接申込書を出します（市区町村によっては共通の申込書や窓口があります）。<b>いくつもの施設に同時に申し込めます。</b></li>
-        <li><b>入所が決まる</b>：先着順ではなく、介護の必要性や家族の状況が重い方から順に決まります。順番が来たら施設から連絡があります。</li>
-      </ol>
-    </div>
-    <div class="card">
-      <h3>ことばの説明</h3>
-      <dl class="terms">
-        <dt>空き（空床）</dt><dd>いま空いているベッドの数。</dd>
-        <dt>待っている人（入所待ち・待機者）</dt><dd>申し込んで順番を待っている人の数。1人が何か所も申し込むので、実際より多めに出ます。</dd>
-        <dt>定員</dt><dd>その施設のベッドの数。待っている人が定員より多いと、待ちが長くなりがちです。</dd>
-        <dt>ショートステイ（短期入所）</dt><dd>数日〜数週間だけ泊まれるサービス。家族が休みたいときや用事のあるときに使えます。予約はふつう、担当のケアマネジャーを通して行います。埼玉県・茨城県・いわき市・富士市・三島市・函南町・呉市・鹿児島市は、施設ごとに日ごとの空きを公表しています（カードには今日から先の日だけ表示します）。</dd>
-        <dt>地域密着型</dt><dd>定員29人以下の小さな特養。原則、その市町村に住んでいる方だけが入れます。</dd>
+<section class="wrap section top-tools" id="tools">
+  <h2 class="sec">何をお探しですか？</h2>
+  <div class="tools">
+    <div class="card tool">
+      <div class="tool-for">親や家族の施設を探している方へ</div>
+      <h3><a href="tokuyo/">特養 入りやすさマップ</a></h3>
+      <p>全国の特養・老健・認知症グループホームを一覧に。自治体が公表している「空き」と「待っている人数」を、施設ごとに比べられます。</p>
+      <dl class="tool-nums">
+        <div><dt>掲載している特養</dt><dd><span id="nAll">約1万1千</span><small>施設</small></dd></div>
+        <div><dt>空き状況がわかる施設<br>（3種類の合計）</dt><dd><span id="nPub">—</span><small>施設</small></dd></div>
       </dl>
+      <div class="tool-links">
+        <a class="btn call" href="tokuyo/">特養を探す</a>
+        <a class="btn ghost" href="tokuyo/#kind=roken">老健を探す</a>
+        <a class="btn ghost" href="tokuyo/#kind=gh">グループホームを探す</a>
+      </div>
+    </div>
+    <div class="card tool">
+      <div class="tool-for">小学生の放課後の預け先を探している方へ</div>
+      <h3><a href="gakudo/">学童 空きさがし</a></h3>
+      <p>市区町村がばらばらの形で公表している学童（放課後児童クラブ）の空き状況を、クラブごとに同じ言葉にそろえて並べました。</p>
+      <dl class="tool-nums">
+        <div><dt>見られる市区</dt><dd>21<small>市区</small></dd></div>
+        <div><dt>掲載しているクラブ</dt><dd>約1,300<small>クラブ</small></dd></div>
+      </dl>
+      <div class="tool-links"><a class="btn call" href="gakudo/">学童を探す</a></div>
     </div>
   </div>
-</section>
-
-<section class="wrap section" id="coverage">
-  <div class="sec-head"><h2 class="sec">全国の公表状況</h2><div style="font-size:13px;color:var(--sub)">空き状況がわかる施設の割合 ・ 押すとその都道府県を表示</div></div>
-  <div class="coverage" id="cov"></div>
 </section>
 
 <section class="wrap section">
-  <div class="info">
-    <div class="card">
-      <h2>「目安」の決め方</h2>
-      <ul>
-        <li><b style="color:var(--brand-ink)">空きあり</b>：空いているベッドが1つ以上</li>
-        <li><b style="color:var(--brand-ink)">待ち少なめ</b>：待っている人が定員の3割未満（定員100床なら30人未満）</li>
-        <li><b>待ち中くらい</b>：定員の3割以上、定員未満</li>
-        <li><b style="color:var(--warn)">待ち多め</b>：定員以上の人数が待っている</li>
-        <li><b>公表なし</b>：その施設の空き状況の公表が見つかっていない</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h2>ご注意</h2>
-      <ul>
-        <li>入所待ちは複数施設への重複申込みを含むため、実際の人数より多めです。</li>
-        <li>「約1年前は○人」は、このサイトが記録してきた過去の公表値です。</li>
-        <li>入所は先着順ではなく、必要度に応じた優先順位で決まります。</li>
-        <li>空床があっても、職員不足などで受け入れできない場合があります。</li>
-        <li>数値は各自治体の公表時点のものです。最新の状況は必ず施設へご確認ください。</li>
-      </ul>
-    </div>
-    <div class="card dark">
-      <h2>空き状況の移り変わりを記録しています</h2>
-      <p>自治体のサイトでは、新しいデータが出ると前のファイルが消されることがあります。このマップは毎回の公表を記録し続け、施設ごとの推移を表示していきます。</p>
-    </div>
+  <h2 class="sec">ツールのしくみ</h2>
+  <div class="info top-steps">
+    <div class="card"><h2>1. 集める</h2><p>自治体がホームページで公表しているPDF・Excel・表を、プログラムが週に1回見に行きます。</p></div>
+    <div class="card"><h2>2. そろえる</h2><p>書き方が自治体ごとに違う数字や記号を読み取り、同じ言葉・同じ並びにそろえます。</p></div>
+    <div class="card"><h2>3. 比べられるようにする</h2><p>施設ごとに、いつ時点の情報かも付けて並べます。最新の状況は、施設や窓口で確認してください。</p></div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="card ask">
+    <h2 class="sec">調べるのに苦労したことはありませんか？</h2>
+    <p>「あちこちのページを見比べた」「1件ずつ電話した」。そんな困りごとを教えてください。次に作るツールの参考にします。</p>
+    <a class="btn call" href="https://forms.gle/EjPuStYjeCr44Riz6" target="_blank" rel="noopener">困りごとを送る</a>
+    <div class="ask-note">お問い合わせと共通のGoogleフォームが開きます。ログインは不要です。個別の相談への回答はしていません。</div>
   </div>
 </section>
 </main>
 
 <footer class="wrap site-footer">
-  <details class="src-box">
-  <summary>データの出典<span id="srcN"></span></summary>
-  <div>施設一覧：厚生労働省「介護サービス情報公表システム」オープンデータ（介護老人福祉施設・地域密着型介護老人福祉施設・介護老人保健施設・認知症対応型共同生活介護）を加工して作成。老健は同じ施設の二重登録を1件にまとめ、オープンデータに無い施設は県の公表資料から補っています</div>
-  <div id="sources"></div>
-  </details>
-  <div style="margin-top:8px">各自治体の公表資料から数値を自動で読み取り、加工して作成しています。掲載元の自治体が作成・監修したものではありません。読み取りの誤りがある場合があります。誤りに気づいた方は<a href="about.html#contact">お問い合わせ</a>ください。</div>
-  <div style="margin-top:8px"><a href="about.html">このサイトについて</a> ・ <a href="about.html#ads">広告について</a> ・ <a href="about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
+  <div>自治体の公表資料などから数値を自動で読み取り、加工して作成しています。掲載元の自治体が作成・監修したものではありません。</div>
+  <div style="margin-top:8px"><a href="about.html">このサイトについて</a> ・ <a href="about.html#ads">広告について</a> ・ <a href="about.html#privacy">プライバシーポリシー</a> ・ <a href="about.html#contact">お問い合わせ</a> ・ 運営：空きしらべ編集室</div>
 </footer>
-<script src="app.js"></script>
+<script src="top.js"></script>
 </body>
 </html>
