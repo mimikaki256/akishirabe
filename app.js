@@ -177,6 +177,7 @@
   function renderStatic() {
     var idx = kidx(), SRC = S.index.sources || {};
     $('pref').innerHTML = idx.prefs.map(function (p) { return '<option value="' + p.pc + '">' + esc(p.pref) + '（' + p.n + '施設' + (p.pub ? '・空き状況あり' : '') + '）</option>'; }).join('');
+    $('srcN').textContent = '（自治体の資料 ' + Object.keys(SRC).length + '件）';
     $('sources').innerHTML = Object.keys(SRC).sort(function (a, b) { return (SRC[a].kind ? 1 : 0) - (SRC[b].kind ? 1 : 0); }).map(function (k) {
       var s = SRC[k]; return '<div>' + esc(s.label) + '（' + esc(s.asof) + '・' + esc(s.items) + '） ・ <a href="' + esc(safeUrl(s.url)) + '" rel="noopener">公表ページ</a></div>';
     }).join('');

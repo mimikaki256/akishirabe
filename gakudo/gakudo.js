@@ -57,6 +57,7 @@
     var h = new URLSearchParams(location.hash.slice(1)).get('m');
     S.key = D.munis.some(function (x) { return x.key === h; }) ? h : D.munis[0].key;
     $('nMuni').textContent = D.munis.length; $('nClub').textContent = fmt(D.rows.length);
+    $('srcN').textContent = '（市区町村の資料 ' + D.munis.length + '件）';
     $('srcs').innerHTML = D.munis.map(function (x) { return '<li>' + esc(x.muni) + '（' + esc(x.pref) + '）：' + esc(d8(x.asof)) + ' 時点・' + esc(x.legend) + ' ・ <a href="' + esc(safeUrl(x.page)) + '" target="_blank" rel="noopener">公表ページ</a></li>'; }).join('');
     render();
   }).catch(function () { $('list').innerHTML = '<div class="empty">読み込みに失敗しました。</div>'; });
