@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>学童 空きさがし｜放課後児童クラブ（学童保育）の空き状況をまとめて</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230E6B66'/%3E%3Cpath d='M6 12h12M12 6v12' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="description" content="市区町村がばらばらに公表している放課後児童クラブ（学童保育）の空き状況を読み取り、クラブごとに並べました。">
+<style>
+:root{--brand:#0E6B66;--brand-soft:#E3F1EF;--ink:#1C1F23;--sub:#4A5058;--line:#E2E0D8;--bg:#FBFAF7;--ok:#1E6B3A;--ok-soft:#E3F3E8;--mid:#8A5A00;--mid-soft:#FFF3D6;--ng:#9A3B13;--ng-soft:#FBE9DD}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:56px;padding-top:8px;padding-bottom:8px;gap:6px 10px}
+.logo{font-weight:900;font-size:17px;color:var(--brand);text-decoration:none}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}nav.top a{color:var(--ink);text-decoration:none}a{color:var(--brand)}
+.badge{font-size:11px;font-weight:700;background:var(--mid-soft);color:var(--mid);padding:2px 8px;border-radius:999px}
+.hero{padding-top:26px;padding-bottom:8px}
+h1{font-size:clamp(24px,5vw,34px);margin:0 0 8px;line-height:1.3}
+.lead{font-size:15.5px;color:var(--sub);margin:0 0 14px;max-width:760px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.steps li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px}
+.steps b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-size:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.lbl{font-size:12.5px;font-weight:700;color:var(--sub);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #9CCFC9;background:var(--brand-soft);color:#0B5753;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:14px}
+.field{display:flex;flex-direction:column;gap:4px;flex:1 1 200px;min-width:0}
+.field label{font-size:12.5px;font-weight:700;color:var(--sub)}
+select,input{min-height:44px;border:1px solid #CFCCC2;border-radius:10px;padding:0 12px;font:inherit;font-size:15px;background:#fff;width:100%}
+.tog{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #CFCCC2;background:#fff;font:inherit;font-size:14px;cursor:pointer}
+.tog[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.about{margin-top:14px;font-size:13.5px;color:var(--sub);background:var(--bg);border-radius:10px;padding:10px 12px}
+.about b{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.stat .k{font-size:12.5px;color:var(--sub);font-weight:700}.stat .v{font-size:28px;font-weight:900}.stat small{font-size:13px;color:var(--sub);font-weight:500}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px;margin-top:14px}
+.fc{background:#fff;border:1px solid var(--line);border-left:5px solid #CFCCC2;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:5px}
+.fc.many{border-left-color:var(--ok)}.fc.few{border-left-color:#E0A526}.fc.none{border-left-color:#E3A47C}
+.st{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#F0EEE8;color:var(--sub)}
+.st.many{background:var(--ok-soft);color:var(--ok)}.st.few{background:var(--mid-soft);color:var(--mid)}.st.none{background:var(--ng-soft);color:var(--ng)}
+.fc h3{margin:2px 0 0;font-size:17px}
+.fc .say{font-weight:700;font-size:15px}
+.nums{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--sub);background:var(--bg);border-radius:8px;padding:6px 10px}
+.meta{font-size:12.5px;color:#5A6069}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.btn{min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:10px;font-weight:700;font-size:13.5px;text-decoration:none;border:1px solid #CFCCC2;color:var(--ink);background:#fff}
+.btn.call{background:var(--brand);border-color:var(--brand);color:#fff}
+.more{margin-top:14px;width:100%;min-height:48px;border:1px solid #CFCCC2;border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.section{padding-top:36px}
+h2{font-size:22px;margin:0 0 12px}
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.guide h3{margin:0 0 6px;font-size:16px}.guide p,.guide li{font-size:14px;color:var(--sub);margin:0}
+.srcs{font-size:13px;color:var(--sub)}
+.srcs li{margin-bottom:4px}
+footer{padding-top:30px;padding-bottom:40px;font-size:12.5px;color:#5A6069}
+.empty{padding:24px;text-align:center;color:var(--sub)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div style="display:flex;align-items:center;gap:8px"><a class="logo" href="./">学童 空きさがし</a><span class="badge">試作版</span></div><nav class="top" aria-label="サイト内"><a href="../">特養 入りやすさマップ</a><a href="../about.html">このサイトについて</a></nav></div></header>
+<main>
+<section class="wrap hero">
+  <h1>学童（放課後児童クラブ）の空き、<br>まとめて見られます</h1>
+  <p class="lead">「どの学童なら入れそう？」を、ひと目で。市区町村がばらばらの形（人数・○△×の記号・在籍数）で公表している空き状況を読み取り、クラブごとに同じ言葉にそろえて並べました。いまは <b id="nMuni">—</b> 市区、<b id="nClub">—</b> クラブです。</p>
+  <ol class="steps"><li><b>1</b>市区町村を選ぶ</li><li><b>2</b>学校名・クラブ名でしぼる</li><li><b>3</b>市区町村の窓口かクラブに確認</li></ol>
+</section>
+
+<section class="wrap" style="padding-top:18px">
+  <div class="card">
+    <div class="lbl">市区町村（数字はクラブ数）</div>
+    <div class="chips" id="munis"></div>
+    <div class="row">
+      <div class="field"><label for="q">学校名・クラブ名・地域で探す</label><input id="q" type="text" placeholder="例：指扇、中央区" autocomplete="off"></div>
+      <div class="field" style="flex:0 1 220px"><label for="sort">並べ方</label><select id="sort"><option value="ease">入りやすそうな順</option><option value="name">表の順（元の資料のとおり）</option></select></div>
+      <button type="button" class="tog" id="tOk" aria-pressed="false">空きがあるクラブだけ</button>
+    </div>
+    <div class="about" id="about"></div>
+  </div>
+  <div class="stats">
+    <div class="card stat"><div class="k"><span id="mName"></span>のクラブ</div><div class="v"><span id="sN">—</span><small> か所</small></div></div>
+    <div class="card stat"><div class="k">空きがある</div><div class="v" style="color:var(--ok)"><span id="sMany">—</span><small> か所</small></div></div>
+    <div class="card stat"><div class="k">空きは少しだけ</div><div class="v" style="color:var(--mid)"><span id="sFew">—</span><small> か所</small></div></div>
+    <div class="card stat"><div class="k">いま空きなし</div><div class="v" style="color:var(--ng)"><span id="sNone">—</span><small> か所</small></div></div>
+  </div>
+  <p class="meta" style="margin-top:12px"><span id="hit">—</span> か所を表示</p>
+  <div class="list" id="list"></div>
+  <button type="button" class="more" id="more" hidden></button>
+</section>
+
+<section class="wrap section">
+  <h2>はじめての方へ</h2>
+  <div class="guide">
+    <div class="card"><h3>学童（放課後児童クラブ）とは</h3><p>仕事などで放課後に家に大人がいない小学生を、授業のあとに預かる場所です。市区町村によって「学童保育」「児童クラブ」「育成室」「子どもルーム」「児童ホーム」などと呼び方が違います。</p></div>
+    <div class="card"><h3>申し込みのしかた</h3><p>多くの市区町村では、<b>4月からの利用は前の年の秋〜冬にまとめて受け付け</b>、そのあとは空きがあるクラブに<b>毎月の締め切りで途中から</b>申し込めます。公立は市区町村の窓口、民間はクラブに直接申し込む所が多いです。</p></div>
+    <div class="card"><h3>「空きなし」でも</h3><p>空きがなくても申し込んで順番を待てる所や、近くの民間クラブを案内してくれる所があります。市区町村の担当課に相談してみてください。</p></div>
+    <div class="card"><h3>このページの見方</h3><p>「空きがある」「空きは少しだけ」「いま空きなし」は、各市区町村の表をこのページでそろえた目安です。人数や記号の意味は市区町村ごとに違うので、カードの下の説明と、元の資料もあわせてご覧ください。</p></div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>読み取っている資料</h2>
+  <ul class="srcs" id="srcs"></ul>
+  <p class="srcs">中野区・新宿区・荒川区（東京都）、広島市・岡崎市もクラブごとの申込みの人数などを公表していますが、年1回だけの発表や「いまの空き」がわからない内容のため、載せていません。</p>
+</section>
+</main>
+<footer class="wrap">
+  <div>各市区町村の公表資料から自動で読み取り、加工して作成した試作版です。掲載元の自治体が作成・監修したものではありません。読み取りの誤りがある場合があります。空き状況は日々変わるので、申し込みの前に必ず市区町村かクラブに確認してください。</div>
+  <div style="margin-top:8px"><a href="../">特養 入りやすさマップ</a> ・ <a href="../about.html">このサイトについて</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ <a href="../about.html#contact">お問い合わせ</a> ・ 運営：空きしらべ編集室</div>
+</footer>
+<script src="gakudo.js"></script>
+</body>
+</html>
