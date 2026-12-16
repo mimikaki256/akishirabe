@@ -8,6 +8,11 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(n) { return Number(n).toLocaleString('ja-JP'); }
   function d8(s) { return s ? s.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1年$2月$3日').replace(/^(\d{4})-0?(\d+)$/, '$1年$2月') : ''; }
+  // Webサイトがわかる事業所はそのページへ、わからないときは行き先がわかる名前のボタンに
+  function web(r, m) {
+    var t = r.u ? 'Webサイト' : m.muni.slice(-1) + 'のページ';
+    return '<a class="fc-web" href="' + esc(safeUrl(r.u || m.page)) + '" target="_blank" rel="noopener' + (r.u ? ' nofollow' : '') + '" aria-label="' + esc(r.u ? r.name + 'のWebサイト' : m.muni + 'のページ') + '">' + t + '</a>';
+  }
   function safeUrl(u) { return /^https?:\/\//.test(u || '') ? u : '#'; }
   function lv(r) { return r.lvl || 'unk'; }
   function isOpen(r) { return r.lvl === 'many' || r.lvl === 'few'; }
@@ -71,7 +76,7 @@
       if (r.note && r.note !== '休止中') t.push(r.note);
       var addr = r.addr || '', full = addr.indexOf(m.muni) === 0 || /[市区町村]/.test(addr.slice(0, 5)) ? addr : m.muni + addr;
       return '<article class="fc ' + k + '"><div class="fc-top"><span class="fc-wx">' + wx(k) + LABEL[k] + '</span><span class="asof">' + esc((r.asof || m.asof).replace(/-/g, '/')) + ' 時点</span></div>' +
-        '<div class="fc-head"><h3 class="fc-name">' + esc(r.name) + '</h3><a class="fc-web" href="' + esc(safeUrl(m.page)) + '" target="_blank" rel="noopener" aria-label="' + esc(m.muni) + 'の公表ページ">公表ページ</a></div>' +
+        '<div class="fc-head"><h3 class="fc-name">' + esc(r.name) + '</h3>' + web(r, m) + '</div>' +
         '<div class="fc-verdict">' + esc(d.head) + '</div>' + (d.sub ? '<div class="fc-sub">' + esc(d.sub) + '</div>' : '') +
         (n.length ? '<div class="fc-nums">' + n.join('') + '</div>' : '') +
         (t.length ? '<div class="fc-tags">' + t.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '') +

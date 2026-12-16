@@ -9,6 +9,11 @@
   var WHO = { single: '1人で申し込める', family: '家族・2人以上', child: '子育て・若い夫婦', senior: '高齢の方向け', wheel: '車いすの方向け' };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(n) { return Number(n).toLocaleString('ja-JP'); }
+  // 団地ごとのページがある自治体はそのページへ、ないときは募集案内のページへ
+  function web(h, m) {
+    var t = !h.u ? '募集案内' : /\.pdf$/i.test(h.u) ? '団地の案内' : 'Webサイト';
+    return '<a class="fc-web" href="' + esc(safeUrl(h.u || m.apply || m.page)) + '" target="_blank" rel="noopener" aria-label="' + esc(h.u ? h.nm + 'の' + t : m.muni + 'の' + m.kind + 'の募集案内') + '">' + t + '</a>';
+  }
   function safeUrl(u) { return /^https?:\/\//.test(u || '') ? u : '#'; }
   function rat(i) { return i[3] / i[2]; }
   function lv(r) { return r <= 1 ? 0 : r <= 5 ? 1 : r <= 20 ? 2 : 3; }
@@ -65,7 +70,7 @@
     x.it.forEach(function (i) { if (i[0] === b[0]) return; if (!old[i[0]]) { old[i[0]] = [0, 0, 0]; ord.push(i[0]); } old[i[0]][0] += i[2]; old[i[0]][1] += i[3]; old[i[0]][2]++; });
     var year = b[6] ? '<span>建設 ' + esc(/^\d+$/.test(b[6]) ? b[6] + '年度' : b[6].replace(/~/g, '〜') + '年度') + '</span>' : '';
     return '<article class="fc l' + k + '"><div class="fc-top"><span class="fc-wx">' + wn(k) + LV[k] + '</span><span class="asof">' + esc(rd.label) + '</span></div>' +
-      '<div class="fc-head"><h3 class="fc-name">' + esc(h.nm) + '</h3><a class="fc-web" href="' + esc(safeUrl(m.page)) + '" target="_blank" rel="noopener" aria-label="' + esc(m.muni) + 'の公表ページ">公表ページ</a></div>' +
+      '<div class="fc-head"><h3 class="fc-name">' + esc(h.nm) + '</h3>' + web(h, m) + '</div>' +
       '<div class="fc-place">' + esc(place) + '</div>' +
       '<div class="fc-verdict">' + esc(verdict(b, only)) + '</div>' +
       (x.now.length > 1 ? '<div class="fc-sub">いちばん倍率が低かった区分（下の1行目）の結果です</div>' : '') +
