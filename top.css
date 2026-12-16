@@ -1,0 +1,54 @@
+/* トップページ（困りごと総合商社）— 町の案内所の色と飾り。文字・部品の大きさは style.css（各ツールと共通） */
+:root {
+  --ink: #22333A; --sub: #475860; --mute: #586870; --line: #D6E3E4; --line2: #B3C8CA;
+  --bg: #F3F9F9; --soft: #F8FCFC; --brand: #0E6B66; --brand-ink: #0B5450; --brand-soft: #DDF0EE;
+}
+.card { border-radius: 22px; }
+.btn { border-radius: 999px; padding: 0 20px; }
+.btn.call:hover { background: var(--brand-ink); }
+
+/* 町の案内所 */
+.town { position: relative; overflow: hidden; background: linear-gradient(#C6E8F0, #E9F5F1 60%, #FFF5DD); }
+.town .top-hero { position: relative; z-index: 2; min-height: 400px; padding-top: 40px; padding-bottom: 84px; }
+.town h1 { font-size: clamp(28px, 4.2vw, 38px); }
+.town .lead { max-width: 540px; color: #3C4E56; }
+.town .badge { background: #fff; }
+.town .btn { margin-top: 20px; }
+.ground { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 90px; display: block; z-index: 1; }
+.scene { position: absolute; z-index: 1; bottom: 12px; right: max(12px, calc((100% - 1136px) / 2)); width: 540px; height: auto; }
+
+/* 2つのツールの案内。色はそれぞれのページに合わせる */
+.tools { gap: 20px; }
+.tool { padding: 0; overflow: hidden; }
+.tool-body { display: flex; flex-direction: column; flex: 1; padding: 20px 24px 24px; }
+.tool-art { position: relative; height: 210px; overflow: hidden; display: block; }
+.tool-art .ground { height: 62px; }
+.tool-art .pic { position: absolute; z-index: 1; left: 50%; bottom: 6px; height: 192px; width: auto; transform: translateX(-50%); }
+.tool.t { --brand: #2C6E49; --brand-ink: #1F5437; border-color: #EBCBD3; } .tool.t .tool-art { background: linear-gradient(#FBDFE6, #FBF8EC); }
+.tool.g { --brand: #1763AE; --brand-ink: #124E8A; border-color: #BBD9EE; } .tool.g .tool-art { background: linear-gradient(#BCE3FA, #E9F6FD); }
+.tool:hover .pic { transform: translateX(-50%) translateY(-3px); }
+.tool .pic { transition: transform .25s; }
+@media (prefers-reduced-motion: reduce) { .tool .pic { transition: none; } }
+
+.step-ico { width: 64px; height: 64px; display: block; margin-bottom: 10px; }
+.ask { display: flex; align-items: center; gap: 28px; background: #FFF3D2; border-color: #F0DCA4; }
+.ask > div { flex: 1; min-width: 0; }
+.ask p { color: #54503F; } .ask .ask-note { color: #625C47; }
+.ask .post { width: 120px; height: auto; flex: none; margin-right: 12px; }
+
+.lawn { margin-top: 48px; background: #DFF0DC; }
+.lawn .edge { display: block; width: 100%; height: 44px; background: var(--bg); }
+.lawn .site-footer { padding-top: 18px; color: #3F5245; }
+
+@media (max-width: 1160px) {
+  .town .top-hero { min-height: 0; padding-bottom: 290px; }
+  .scene { width: 420px; right: 50%; transform: translateX(50%); }
+}
+@media (max-width: 560px) {
+  .town .top-hero { padding-top: 24px; padding-bottom: 228px; } .scene { width: 326px; bottom: 10px; }
+  .tool-art { height: 168px; } .tool-art .pic { height: 152px; } .tool-body { padding: 16px 18px 20px; }
+  .tool-links .btn { flex: 1 1 auto; justify-content: center; } .tool-links .btn.call { flex-basis: 100%; }
+  .ask { gap: 8px; padding: 20px 18px; } .ask .post { width: 72px; margin: 0; align-self: flex-start; order: 2; }
+}
+.ask h2 { text-wrap: balance; }
+@media (max-width: 560px) { .ask h2.sec { font-size: 20px; line-height: 1.45; } }

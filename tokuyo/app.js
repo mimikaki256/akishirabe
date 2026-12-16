@@ -153,13 +153,12 @@
       var q = encodeURIComponent((x.name || '') + ' ' + (x.addr || x.city || ''));
       return '<article class="fc c' + d.c + '">' +
         '<div class="fc-top"><span class="fc-cat"><svg class="fl" aria-hidden="true"><use href="#fl-' + d.c + '"/></svg>' + CATS[d.c] + '</span><span class="asof">' + (x.asof ? esc(x.asof.replace(/-/g, '/')) + ' 時点の公表' : '') + '</span></div>' +
-        '<h3 class="fc-name">' + esc(x.name) + '</h3>' +
+        '<div class="fc-head"><h3 class="fc-name">' + esc(x.name) + '</h3>' + (x.url ? '<a class="fc-web" href="' + esc(safeUrl(x.url)) + '" rel="noopener nofollow" target="_blank" aria-label="' + esc(x.name) + 'のWebサイト">Webサイト</a>' : '') + '</div>' +
         '<div class="fc-verdict">' + esc(d.head) + '</div><div class="fc-sub">' + esc(d.sub) + '</div>' + tr + nums + ss +
         '<div class="fc-meta">' + esc(x.city || '') + (x.addr ? ' ・ ' + esc(x.addr) : '') + '</div>' +
         (x.local ? '<div class="tag-local">地域密着型：原則、その市町村に住んでいる方だけが入れます</div>' : '') +
         '<div class="fc-actions">' + (tel ? '<a class="btn call" href="tel:' + tel + '">電話する ' + esc(x.tel) + '</a>' : '') +
-        '<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + q + '" rel="noopener" target="_blank">地図で見る</a>' +
-        (x.url ? '<a class="btn ghost" href="' + esc(safeUrl(x.url)) + '" rel="noopener nofollow" target="_blank">Webサイト</a>' : '') + '</div>' +
+        '<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + q + '" rel="noopener" target="_blank">地図で見る</a>' + '</div>' +
         '</article>';
     }).join('');
     if (!list.length) $('rows').innerHTML = '<div class="empty">条件に合う施設がありません。しぼり込みを1つ外してみてください。</div>';

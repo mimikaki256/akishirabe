@@ -177,3 +177,8 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .ask-note { margin-top: 10px; font-size: 12px; line-height: 1.7; color: var(--mute); }
 /* 施設カードのボタン: スマホでは「電話する」を1段目いっぱいに、地図とWebサイトを2段目に並べる */
 @media (max-width: 480px) { .fc-actions .btn { flex: 1 1 0; justify-content: center; } .fc-actions .btn.call { flex-basis: 100%; } }
+/* 施設名の右に置く「Webサイト」（学童は「公表ページ」）ボタン */
+.fc-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.fc-head .fc-name { flex: 1; min-width: 0; padding-top: 3px; overflow-wrap: anywhere; }
+.fc-web { flex: none; min-height: 36px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid var(--brand-line); border-radius: 999px; background: #fff; color: var(--brand-ink); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.fc-web:hover { background: var(--brand-soft); color: var(--brand-ink); }

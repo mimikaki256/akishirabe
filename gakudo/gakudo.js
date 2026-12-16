@@ -95,13 +95,12 @@
       var addr = (r.addr || '').replace(m.muni, ''), place = [m.muni, addr.indexOf(r.area) >= 0 ? '' : r.area, addr];
       var mq = encodeURIComponent(r.name + ' ' + (r.addr || m.muni));
       return '<article class="fc ' + k + '"><div class="fc-top"><span class="fc-wx">' + wx(k) + LABEL[k] + '</span><span class="asof">' + esc(m.asof.replace(/-/g, '/')) + ' 時点</span></div>' +
-        '<h3 class="fc-name">' + esc(r.name) + '</h3>' +
+        '<div class="fc-head"><h3 class="fc-name">' + esc(r.name) + '</h3><a class="fc-web" href="' + esc(safeUrl(m.page)) + '" target="_blank" rel="noopener" aria-label="' + esc(m.muni) + 'の公表ページ">公表ページ</a></div>' +
         '<div class="fc-verdict">' + esc(d.head) + '</div><div class="fc-sub">' + esc(d.sub) + '</div>' +
         (n.length ? '<div class="fc-nums">' + n.join('') + '</div>' : '') +
         '<div class="fc-meta">' + place.filter(Boolean).map(esc).join(' ・ ') + '</div>' +
         '<div class="fc-actions">' + (t ? '<a class="btn call" href="tel:' + t.dial + '">電話する ' + esc(t.show) + '</a>' : '') +
-        '<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + mq + '" target="_blank" rel="noopener">地図で見る</a>' +
-        (t ? '' : '<a class="btn ghost" href="' + esc(safeUrl(m.page)) + '" target="_blank" rel="noopener">公表ページ</a>') + '</div></article>';
+        '<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + mq + '" target="_blank" rel="noopener">地図で見る</a>' + '</div></article>';
     }).join('') : '<div class="empty">条件に合うクラブがありません。しぼり込みを1つ外してみてください。</div>';
     var rest = list.length - S.limit;
     $('more').hidden = rest <= 0; $('more').textContent = 'さらに表示（残り ' + fmt(Math.max(rest, 0)) + ' クラブ）';

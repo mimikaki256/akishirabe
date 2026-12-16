@@ -11,4 +11,7 @@
     document.getElementById('nAll').textContent = fmt(x.total);
     document.getElementById('nPub').textContent = fmt(sum(x.prefs) + sum(x.kinds.roken.prefs) + sum(x.kinds.gh.prefs));
   }).catch(function () {});
+  fetch('gakudo/data/gakudo.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (x) {
+    document.getElementById('nMuni').textContent = fmt(x.munis.length); document.getElementById('nClub').textContent = fmt(x.rows.length);
+  }).catch(function () {});
 })();
