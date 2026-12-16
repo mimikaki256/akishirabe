@@ -1,0 +1,90 @@
+/* ケアマネ 空きさがし — 夕方の住宅街の色と飾り。文字・部品の大きさと並びは ../style.css（特養 入りやすさマップと共通） */
+:root {
+  --ink: #3A2A22; --sub: #64503F; --mute: #715D4D; --line: #F0DFCF; --line2: #DDC3AA;
+  --bg: #FFF8F0; --card: #FFFFFF; --soft: #FFFBF6;
+  --brand: #B0461C; --brand-ink: #8A3412; --brand-soft: #FDE9DC; --brand-line: #E9B493;
+  --warn: #9A3B13; --neutral: #F3EBE3;
+  --hat: #FFD9A8;
+  --sun-bg: #DDF1DF; --sun-ink: #1D5A2E; --cloud-bg: #FFF0C7; --cloud-ink: #6B4700; --rain-bg: #ECE7E3; --rain-ink: #55483F;
+}
+a:hover { color: #6E2A0E; }
+
+/* 夕空と町なみ */
+.sky { position: relative; overflow: hidden; background: linear-gradient(#FFE0C2, #FFF3E4 78%); }
+.sky .hero { position: relative; z-index: 2; padding-bottom: 92px; }
+.sky .lead, .sky .lead-sm { max-width: 620px; color: #58432F; }
+.sky .badge { background: #fff; }
+.sky .badge.solid { background: var(--brand); }
+.ground { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 74px; display: block; z-index: 1; }
+.scene { position: absolute; z-index: 1; bottom: 14px; right: max(12px, calc((100% - 1160px) / 2)); width: 470px; height: auto; }
+.cloud { animation: drift 26s ease-in-out infinite alternate; }
+.cloud.b { animation-duration: 38s; animation-direction: alternate-reverse; }
+@keyframes drift { from { transform: translateX(-14px); } to { transform: translateX(22px); } }
+@media (prefers-reduced-motion: reduce) { .cloud { animation: none; } }
+@media (max-width: 1120px) {
+  .sky .hero { padding-bottom: 250px; }
+  .scene { width: 340px; right: 50%; transform: translateX(50%); }
+}
+
+/* 部品：角を丸く、押せるものには厚みを */
+.card { border-radius: 22px; }
+.steps li { border-radius: 999px; padding: 8px 18px 8px 8px; border-color: transparent; }
+.steps b { background: var(--hat); color: var(--ink); }
+select, input[type="text"] { border-radius: 14px; }
+.chip-btn { background: #fff; }
+.chip-btn:hover { background: var(--brand-soft); }
+.chip-btn[aria-pressed="true"], .toggle[aria-pressed="true"] { background: var(--brand); box-shadow: 0 3px 0 var(--brand-ink); }
+.btn { border-radius: 999px; padding: 0 18px; }
+.btn.call { box-shadow: 0 3px 0 var(--brand-ink); }
+.btn.call:hover { background: var(--brand-ink); }
+.more { border-radius: 999px; }
+.wx { width: 44px; height: 44px; flex: none; display: block; }
+.about-muni { margin: 14px 0 0; padding: 10px 14px; border-radius: 14px; background: var(--soft); font-size: 13px; line-height: 1.7; color: var(--sub); }
+.about-muni b { color: var(--ink); }
+
+.stat { display: flex; align-items: center; gap: 12px; }
+.stat .wx { width: 52px; height: 52px; }
+.stat.many { background: var(--sun-bg); border-color: #A9D6AE; }
+.stat.few { background: var(--cloud-bg); border-color: #EBD28A; }
+.stat.none { background: var(--rain-bg); border-color: #D5CBC3; }
+.stat.many :is(.k, .v, small) { color: var(--sun-ink); }
+.stat.few :is(.k, .v, small) { color: var(--cloud-ink); }
+.stat.none :is(.k, .v, small) { color: var(--rain-ink); }
+
+/* 事業所のカード：上の帯が受け付けの札 */
+.fc { border: 1px solid var(--line); border-radius: 22px; overflow: hidden; padding-top: 0; }
+.fc-top { margin: 0 -18px 6px; padding: 6px 18px 6px 14px; flex-wrap: nowrap; background: var(--neutral); color: var(--sub); }
+.fc-top .asof { color: inherit; text-align: right; }
+.fc-wx { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 900; line-height: 1.35; }
+.fc.many .fc-top { background: var(--sun-bg); color: var(--sun-ink); }
+.fc.few .fc-top { background: var(--cloud-bg); color: var(--cloud-ink); }
+.fc.none .fc-top { background: var(--rain-bg); color: var(--rain-ink); }
+.empty { grid-column: 1 / -1; padding: 36px 20px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 22px; color: var(--sub); }
+
+.info .wx-list { margin: 12px 0 0; padding: 0; list-style: none; }
+.wx-list li { display: flex; align-items: center; gap: 12px; line-height: 1.6; }
+.wx-list li + li { margin-top: 8px; }
+.wx-list b { color: var(--ink); }
+.cov { border-radius: 16px; }
+.cov .bar { height: 8px; border-radius: 4px; background: var(--rain-bg); }
+.cov .bar i { border-radius: 4px; background: #4E9B5E; }
+
+/* 最後は庭先 */
+.lawn { margin-top: 48px; background: #F3E7D8; }
+.lawn .edge { display: block; width: 100%; height: 44px; background: var(--bg); }
+.lawn .site-footer { padding-top: 18px; color: #5C4938; }
+.lawn .src-box summary span { color: #5C4938; }
+.guide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+
+/* スマホ：まとめの数字は2列、絵は小さめにして、探す場所までを短く */
+@media (max-width: 560px) {
+  .site-nav { flex-wrap: wrap; gap: 4px 18px; } .site-nav a { white-space: nowrap; }
+  .stats { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { padding: 12px; gap: 8px; } .stat .wx { width: 40px; height: 40px; } .stat .v { font-size: 26px; line-height: 1.3; } .stat .k { font-size: 12px; } .stat .v small { font-size: 12px; }
+  .sky .hero { padding-top: 22px; padding-bottom: 186px; } .scene { width: 250px; bottom: 27px; }
+}
+
+/* ケアマネだけの部品 */
+.fc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.fc-tags span { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); }
+.kyotaku-only { margin: 12px 0 0; font-size: 13px; color: var(--sub); }

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>公営住宅 倍率くらべ｜応募が少なかった都営・県営・市営住宅をさがす</title>
+<meta name="description" content="都営・県営・市営住宅の募集で、どの住宅に何人が応募したかを1件ずつ読み取り、倍率の低い順に並べました。1人で申し込める住宅だけにしぼれます。">
+<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="kouei.css?v=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%235A459B'/%3E%3Cpath d='M6 5h12v15H6z' fill='%23fff'/%3E%3Cpath d='M8 8h3v3H8zM13 8h3v3h-3zM8 13h3v3H8z' fill='%23F0B92B'/%3E%3Cpath d='M13 13h3v3h-3z' fill='%235A459B'/%3E%3C/svg%3E">
+</head>
+<body>
+<!-- 絵の部品（団地の窓。あかりが多いほど倍率が低い） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="wn-0" viewBox="0 0 48 48"><path d="M6 9h36v34H6z" fill="#7D70A8"/><path d="M4 6h40v5H4z" fill="#574A85"/><rect x="12" y="14" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="25" y="14" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="12" y="27" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="25" y="27" width="10" height="9" rx="1.500" fill="#FFD65C"/><path d="M20 43v-5h8v5z" fill="#3F3563"/></symbol>
+  <symbol id="wn-1" viewBox="0 0 48 48"><path d="M6 9h36v34H6z" fill="#7D70A8"/><path d="M4 6h40v5H4z" fill="#574A85"/><rect x="12" y="14" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="25" y="14" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="12" y="27" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="25" y="27" width="10" height="9" rx="1.500" fill="#4A4070"/><path d="M20 43v-5h8v5z" fill="#3F3563"/></symbol>
+  <symbol id="wn-2" viewBox="0 0 48 48"><path d="M6 9h36v34H6z" fill="#7D70A8"/><path d="M4 6h40v5H4z" fill="#574A85"/><rect x="12" y="14" width="10" height="9" rx="1.500" fill="#FFD65C"/><rect x="25" y="14" width="10" height="9" rx="1.500" fill="#4A4070"/><rect x="12" y="27" width="10" height="9" rx="1.500" fill="#4A4070"/><rect x="25" y="27" width="10" height="9" rx="1.500" fill="#4A4070"/><path d="M20 43v-5h8v5z" fill="#3F3563"/></symbol>
+  <symbol id="wn-3" viewBox="0 0 48 48"><path d="M6 9h36v34H6z" fill="#7D70A8"/><path d="M4 6h40v5H4z" fill="#574A85"/><rect x="12" y="14" width="10" height="9" rx="1.500" fill="#4A4070"/><rect x="25" y="14" width="10" height="9" rx="1.500" fill="#4A4070"/><rect x="12" y="27" width="10" height="9" rx="1.500" fill="#4A4070"/><rect x="25" y="27" width="10" height="9" rx="1.500" fill="#4A4070"/><path d="M20 43v-5h8v5z" fill="#3F3563"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./"><span class="logo-mark" style="background:#FFDF80" aria-hidden="true"><svg width="26" height="26"><use href="#wn-1"/></svg></span>公営住宅 倍率くらべ</a>
+    <nav class="site-nav" aria-label="サイト内">
+      <a href="../">困りごと総合商社</a>
+      <a href="#coverage">地域ごとの倍率</a>
+      <a href="#guide">はじめての方へ</a>
+      <a href="../about.html">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="sky">
+  <section class="wrap hero">
+    <div class="badges"><span class="badge solid"><span id="nMuni">—</span> 自治体を掲載</span><span class="badge">公的データのみ</span><span class="badge">無料・登録なし</span></div>
+    <h1>公営住宅 倍率くらべ</h1>
+    <p class="lead">同じ市の中でも、100人が申し込む住宅と、だれも申し込まない住宅があります。都営・県営・市営住宅 <span id="nHouse">—</span> か所の応募の結果を1件ずつ読み取り、倍率の低い順に並べました。</p>
+    <ol class="steps">
+      <li><b>1</b><span>地域と、申し込む人を選ぶ</span></li>
+      <li><b>2</b><span>倍率の低い順に並びます</span></li>
+      <li><b>3</b><span>次の募集でねらう</span></li>
+    </ol>
+    <p class="lead-sm">いま募集中の部屋の一覧ではありません。これまでの結果を見て、次に申し込む住宅を決めるためのページです。</p>
+  </section>
+  <svg class="scene" viewBox="0 0 470 330" aria-hidden="true" focusable="false">
+    <circle cx="410" cy="52" r="24" fill="#FFF3C9"/><circle cx="420" cy="45" r="21" fill="#D8CDF0"/>
+    <g fill="#fff"><circle cx="330" cy="40" r="2.500"/><circle cx="290" cy="72" r="2"/><circle cx="368" cy="92" r="2"/><circle cx="452" cy="108" r="2.500"/></g>
+    <!-- 奥の棟 -->
+    <path d="M296 130h152v172H296z" fill="#A79BCB"/><path d="M290 122h164v10H290z" fill="#8577B3"/>
+    <rect x="338" y="146" width="20" height="18" rx="2" fill="#857AB0"/><rect x="372" y="146" width="20" height="18" rx="2" fill="#857AB0"/><rect x="406" y="146" width="20" height="18" rx="2" fill="#857AB0"/><rect x="338" y="182" width="20" height="18" rx="2" fill="#FFDF80"/><rect x="372" y="182" width="20" height="18" rx="2" fill="#857AB0"/><rect x="406" y="182" width="20" height="18" rx="2" fill="#857AB0"/><rect x="338" y="218" width="20" height="18" rx="2" fill="#857AB0"/><rect x="372" y="218" width="20" height="18" rx="2" fill="#FFDF80"/><rect x="406" y="218" width="20" height="18" rx="2" fill="#857AB0"/><rect x="338" y="254" width="20" height="18" rx="2" fill="#857AB0"/><rect x="372" y="254" width="20" height="18" rx="2" fill="#857AB0"/><rect x="406" y="254" width="20" height="18" rx="2" fill="#FFDF80"/>
+    <!-- 手前の棟 -->
+    <path d="M84 96h240v206H84z" fill="#F7F1E6"/><path d="M76 86h256v12H76z" fill="#7363A8"/>
+    <path d="M186 98h36v204h-36z" fill="#E6DCCB"/>
+    <g fill="#9FB4CF"><rect x="194" y="112" width="20" height="26" rx="2"/><rect x="194" y="162" width="20" height="26" rx="2"/><rect x="194" y="212" width="20" height="26" rx="2"/></g>
+    <rect x="190" y="256" width="28" height="46" rx="2" fill="#6A5A9E"/><circle cx="212" cy="280" r="2" fill="#FFDF80"/>
+    <rect x="98" y="110" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M115 110v26" stroke="#B9A88C" stroke-width="2"/><path d="M94 140h42" stroke="#B7AACF" stroke-width="7"/><rect x="142" y="110" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M159 110v26" stroke="#B9A88C" stroke-width="2"/><path d="M138 140h42" stroke="#B7AACF" stroke-width="7"/><rect x="234" y="110" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M251 110v26" stroke="#B9A88C" stroke-width="2"/><path d="M230 140h42" stroke="#B7AACF" stroke-width="7"/><rect x="278" y="110" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M295 110v26" stroke="#B9A88C" stroke-width="2"/><path d="M274 140h42" stroke="#B7AACF" stroke-width="7"/><rect x="98" y="158" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M115 158v26" stroke="#B9A88C" stroke-width="2"/><path d="M94 188h42" stroke="#B7AACF" stroke-width="7"/><rect x="142" y="158" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M159 158v26" stroke="#B9A88C" stroke-width="2"/><path d="M138 188h42" stroke="#B7AACF" stroke-width="7"/><rect x="234" y="158" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M251 158v26" stroke="#B9A88C" stroke-width="2"/><path d="M230 188h42" stroke="#B7AACF" stroke-width="7"/><rect x="278" y="158" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M295 158v26" stroke="#B9A88C" stroke-width="2"/><path d="M274 188h42" stroke="#B7AACF" stroke-width="7"/><rect x="98" y="206" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M115 206v26" stroke="#B9A88C" stroke-width="2"/><path d="M94 236h42" stroke="#B7AACF" stroke-width="7"/><rect x="142" y="206" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M159 206v26" stroke="#B9A88C" stroke-width="2"/><path d="M138 236h42" stroke="#B7AACF" stroke-width="7"/><rect x="234" y="206" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M251 206v26" stroke="#B9A88C" stroke-width="2"/><path d="M230 236h42" stroke="#B7AACF" stroke-width="7"/><rect x="278" y="206" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M295 206v26" stroke="#B9A88C" stroke-width="2"/><path d="M274 236h42" stroke="#B7AACF" stroke-width="7"/><rect x="98" y="254" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M115 254v26" stroke="#B9A88C" stroke-width="2"/><path d="M94 284h42" stroke="#B7AACF" stroke-width="7"/><rect x="142" y="254" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M159 254v26" stroke="#B9A88C" stroke-width="2"/><path d="M138 284h42" stroke="#B7AACF" stroke-width="7"/><rect x="234" y="254" width="34" height="26" rx="2" fill="#8E9DBE"/><path d="M251 254v26" stroke="#B9A88C" stroke-width="2"/><path d="M230 284h42" stroke="#B7AACF" stroke-width="7"/><rect x="278" y="254" width="34" height="26" rx="2" fill="#FFD65C"/><path d="M295 254v26" stroke="#B9A88C" stroke-width="2"/><path d="M274 284h42" stroke="#B7AACF" stroke-width="7"/><g><path d="M236 203h34" stroke="#7A6E9E" stroke-width="1.500"/><path d="M240 203h8v12h-8z" fill="#E58FA3"/><path d="M251 203h7v10h-7z" fill="#fff"/><path d="M261 203h7v12h-7z" fill="#7FB3D5"/></g>
+
+    <!-- 木と、帰ってきた親子 -->
+    <path d="M42 302v-52" stroke="#7A5A48" stroke-width="10" stroke-linecap="round"/><circle cx="42" cy="218" r="32" fill="#6F9B7A"/><circle cx="22" cy="238" r="20" fill="#7DAA87"/><circle cx="64" cy="238" r="20" fill="#7DAA87"/>
+    <g transform="translate(352 226)"><path d="M-2 78V50q0-19 17-19t17 19v28z" fill="#C2607A"/><circle cx="15" cy="14" r="15" fill="#FBD9BD"/><path d="M-1 15q-2-21 16-21t17 21q-7-9-16-9t-17 9z" fill="#3E2F4E"/><circle cx="10" cy="16" r="1.600" fill="#3E2F4E"/><circle cx="20" cy="16" r="1.600" fill="#3E2F4E"/><path d="M11 21q4 3 8 0" fill="none" stroke="#3E2F4E" stroke-width="1.600" stroke-linecap="round"/><path d="M31 52l17 10" stroke="#C2607A" stroke-width="7" stroke-linecap="round"/>
+      <path d="M44 78V64q0-13 12-13t12 13v14z" fill="#F0B92B"/><circle cx="56" cy="40" r="11.500" fill="#FBD9BD"/><path d="M44 41q-1-15 12-15t12 15q-5-6-12-6t-12 6z" fill="#5B4636"/><circle cx="52" cy="42" r="1.400" fill="#3E2F4E"/><circle cx="60" cy="42" r="1.400" fill="#3E2F4E"/></g>
+  </svg>
+  <svg class="ground" viewBox="0 0 1200 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34Q300 12 620 30T1200 24V74H0z" fill="#C6D3BE"/><path d="M0 56h1200v18H0z" fill="#A9BCA4"/></svg>
+</div>
+
+<section class="wrap" style="padding-top:20px">
+  <div class="card">
+    <div class="row">
+      <div class="field" style="flex:1 1 220px"><label for="muni">地域</label><select id="muni" style="font-weight:700"></select></div>
+      <div class="field" style="flex:1 1 220px"><label for="who">申し込む人</label><select id="who">
+        <option value="">指定しない</option><option value="single">1人で申し込む</option><option value="family">家族・2人以上</option><option value="child">子育て・若い夫婦</option><option value="senior">高齢の方向け</option><option value="wheel">車いすの方向け</option></select></div>
+      <div class="field" style="flex:1 1 220px"><label for="q">住宅名・区市町で探す</label><input id="q" type="text" placeholder="例：足立区、長房" autocomplete="off"></div>
+      <div class="field" style="flex:1 1 200px"><label for="sort">並べ方</label><select id="sort"><option value="low">倍率が低い順（おすすめ）</option><option value="new">募集が新しい順</option><option value="many">募集の戸数が多い順</option></select></div>
+    </div>
+    <div class="chips" style="margin-top:12px">
+      <button type="button" class="toggle" id="tLow" aria-pressed="false">1倍以下だけ（応募した人数が戸数以下）</button>
+      <button type="button" class="toggle" id="tEv" aria-pressed="false">エレベーターありだけ</button>
+    </div>
+    <p class="about-muni" id="about"></p>
+  </div>
+  <div class="stats">
+    <div class="card stat"><svg class="wx" aria-hidden="true"><use href="#wn-1"/></svg><div><div class="k">条件に合う住宅</div><div class="v"><span id="sN">—</span><small> か所</small></div></div></div>
+    <div class="card stat low"><svg class="wx" aria-hidden="true"><use href="#wn-0"/></svg><div><div class="k">1倍以下の住宅</div><div class="v"><span id="sLow">—</span><small> か所</small></div></div></div>
+    <div class="card stat"><svg class="wx" aria-hidden="true"><use href="#wn-2"/></svg><div><div class="k">全体の倍率</div><div class="v"><span id="sAvg">—</span><small> 倍</small></div></div></div>
+    <div class="card stat"><svg class="wx" aria-hidden="true"><use href="#wn-3"/></svg><div><div class="k">最高の倍率</div><div class="v"><span id="sMax">—</span><small> 倍</small></div></div></div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:8px">
+  <div class="meta"><div><b id="hit">0</b> か所が該当</div><div id="asof"></div></div>
+  <p class="note-row" id="unkNote" hidden></p>
+  <div class="loading" id="loading">データを読み込んでいます…</div>
+  <div class="cards" id="list"></div>
+  <button type="button" class="more" id="more" hidden></button>
+</section>
+
+<section class="wrap section" id="coverage">
+  <div class="sec-head"><h2 class="sec">地域ごとの倍率</h2><div style="font-size:13px;color:var(--sub)">最近1年の募集の合計 ・ 黄色は、1倍以下だった戸数の割合 ・ 押すとその地域を表示</div></div>
+  <div class="coverage" id="cov"></div>
+</section>
+
+<section class="wrap section" id="guide">
+  <div class="sec-head"><h2 class="sec">はじめての方へ：公営住宅の申し込み方</h2></div>
+  <div class="guide">
+    <div class="card"><h3>公営住宅って？</h3><p>都道府県や市区町村が、収入が一定より少ない方に安い家賃で貸す住宅です。家賃は世帯の収入などで決まります。</p></div>
+    <div class="card"><h3>申し込める人</h3><p>収入の上限のほか、「その地域に住んでいるか、働いている」といった条件があります。1人で申し込める部屋は限られていて、年齢などの条件が付くこともあります。条件は自治体ごとに違うので、<b>公式ページで確かめてください</b>。</p></div>
+    <div class="card"><h3>申し込みの流れ</h3><p>年に数回の募集の期間に申し込み、応募が多ければ抽選です。多くの自治体では、1回に申し込めるのは1か所だけ。だから、どの住宅を選ぶかが大切です。</p></div>
+    <div class="card"><h3>応募がなかった部屋は？</h3><p>あとから先着順や随時の募集になることがあります。募集の窓口で<b>「随時募集や、先着順の部屋はありますか」</b>と聞いてみてください。</p></div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="info">
+    <div class="card">
+      <h2>窓あかりの決め方</h2>
+      <ul class="wx-list">
+        <li><svg class="wx" aria-hidden="true"><use href="#wn-0"/></svg><span><b>1倍以下</b>：応募した人数が、募集の戸数以下</span></li>
+        <li><svg class="wx" aria-hidden="true"><use href="#wn-1"/></svg><span><b>1〜5倍</b>：5人に1人より当たりやすい</span></li>
+        <li><svg class="wx" aria-hidden="true"><use href="#wn-2"/></svg><span><b>5〜20倍</b></span></li>
+        <li><svg class="wx" aria-hidden="true"><use href="#wn-3"/></svg><span><b>20倍をこえる</b></span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>ご注意</h2>
+      <ul>
+        <li>倍率は過去の結果です。次の募集で同じ住宅が出るとは限らず、倍率も変わります。</li>
+        <li>倍率は、どの自治体も「応募した人数 ÷ 募集の戸数」で計算しなおしました。公式の倍率と違うことがあります。</li>
+        <li>高齢の方や子育て中の方などは、抽選で優遇されることがあり、当たりやすさは人によって変わります。</li>
+        <li>応募が少なくても、審査で条件に合わなければ入居できません。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="lawn">
+<footer class="wrap site-footer">
+  <details class="src-box">
+  <summary>データの出典<span id="srcN"></span></summary>
+  <div id="srcs"></div>
+  </details>
+  <div style="margin-top:8px">各自治体と住宅供給公社の公表資料から自動で読み取り、加工して作成しています。掲載元の自治体が作成・監修したものではありません。読み取りの誤りがある場合があります。誤りに気づいた方は<a href="../about.html#contact">お問い合わせ</a>ください。</div>
+  <div style="margin-top:8px"><a href="../">困りごと総合商社</a> ・ <a href="../about.html">このサイトについて</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
+</footer>
+</div>
+<script src="kouei.js?v=1"></script>
+</body>
+</html>

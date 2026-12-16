@@ -17,7 +17,7 @@
 .ground { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 90px; display: block; z-index: 1; }
 .scene { position: absolute; z-index: 1; bottom: 12px; right: max(12px, calc((100% - 1136px) / 2)); width: 540px; height: auto; }
 
-/* 2つのツールの案内。色はそれぞれのページに合わせる */
+/* ツールの案内。色はそれぞれのページに合わせる */
 .tools { gap: 20px; }
 .tool { padding: 0; overflow: hidden; }
 .tool-body { display: flex; flex-direction: column; flex: 1; padding: 20px 24px 24px; }
@@ -26,6 +26,8 @@
 .tool-art .pic { position: absolute; z-index: 1; left: 50%; bottom: 6px; height: 192px; width: auto; transform: translateX(-50%); }
 .tool.t { --brand: #2C6E49; --brand-ink: #1F5437; border-color: #EBCBD3; } .tool.t .tool-art { background: linear-gradient(#FBDFE6, #FBF8EC); }
 .tool.g { --brand: #1763AE; --brand-ink: #124E8A; border-color: #BBD9EE; } .tool.g .tool-art { background: linear-gradient(#BCE3FA, #E9F6FD); }
+.tool.c { --brand: #B0461C; --brand-ink: #8A3412; border-color: #F0D3BC; } .tool.c .tool-art { background: linear-gradient(#FFE0C2, #FFF3E4); }
+.tool.k { --brand: #5A459B; --brand-ink: #45337D; border-color: #D3CAEC; } .tool.k .tool-art { background: linear-gradient(#CFC6F2, #F5E6F0); }
 .tool:hover .pic { transform: translateX(-50%) translateY(-3px); }
 .tool .pic { transition: transform .25s; }
 @media (prefers-reduced-motion: reduce) { .tool .pic { transition: none; } }

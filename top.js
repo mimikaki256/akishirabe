@@ -14,4 +14,9 @@
   fetch('gakudo/data/gakudo.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (x) {
     document.getElementById('nMuni').textContent = fmt(x.munis.length); document.getElementById('nClub').textContent = fmt(x.rows.length);
   }).catch(function () {});
+  [['caremane/data/caremane.json', 'cMuni', 'cRow'], ['kouei/data/kouei.json', 'kMuni', 'kRow']].forEach(function (t) {
+    fetch(t[0]).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (x) {
+      document.getElementById(t[1]).textContent = fmt(x.munis.length); document.getElementById(t[2]).textContent = fmt(x.rows.length);
+    }).catch(function () {});
+  });
 })();

@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>このサイトについて｜困りごと総合商社</title>
-<meta name="description" content="困りごと総合商社（特養 入りやすさマップ・学童 空きさがし）のデータの作り方、出典、広告、プライバシーポリシー、お問い合わせ先。">
+<meta name="description" content="困りごと総合商社（特養 入りやすさマップ・学童 空きさがし・ケアマネ 空きさがし・公営住宅 倍率くらべ）のデータの作り方、出典、広告、プライバシーポリシー、お問い合わせ先。">
 <link rel="stylesheet" href="style.css?v=3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230E6B66'/%3E%3Ccircle cx='21' cy='20' r='13' fill='%23fff'/%3E%3Ccircle cx='21' cy='20' r='13' fill='none' stroke='%23FFD34D' stroke-width='4'/%3E%3Cpath d='M31 30.500l9.500 9.500' stroke='%23FFD34D' stroke-width='6.500' stroke-linecap='round'/%3E%3Ccircle cx='17' cy='18.500' r='1.800' fill='%2322333A'/%3E%3Ccircle cx='25' cy='18.500' r='1.800' fill='%2322333A'/%3E%3Cpath d='M16.500 23q4.500 4 9 0' fill='none' stroke='%2322333A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
@@ -14,12 +14,12 @@
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 48 48"><circle cx="21" cy="20" r="13" fill="#fff"/><circle cx="21" cy="20" r="13" fill="none" stroke="#FFD34D" stroke-width="4"/><path d="M31 30.500l9.500 9.500" stroke="#FFD34D" stroke-width="6.500" stroke-linecap="round"/><circle cx="17" cy="18.500" r="1.800" fill="#22333A"/><circle cx="25" cy="18.500" r="1.800" fill="#22333A"/><path d="M16.500 23q4.500 4 9 0" fill="none" stroke="#22333A" stroke-width="2" stroke-linecap="round"/></svg></span>困りごと総合商社</a>
-    <nav class="site-nav" aria-label="サイト内"><a href="tokuyo/">特養 入りやすさマップ</a><a href="gakudo/">学童 空きさがし</a></nav>
+    <nav class="site-nav" aria-label="サイト内"><a href="tokuyo/">特養マップ</a><a href="gakudo/">学童</a><a href="caremane/">ケアマネ</a><a href="kouei/">公営住宅</a></nav>
   </div>
 </header>
 <main class="wrap prose" style="padding-top:28px;padding-bottom:40px">
 <h1>このサイトについて</h1>
-<p>困りごと総合商社は、調べるのが大変な公的な情報を集めて、ひと目で比べられる無料のツールにしているサイトです。いまは「特養 入りやすさマップ」と「学童 空きさがし」の2つを公開しています。</p>
+<p>困りごと総合商社は、調べるのが大変な公的な情報を集めて、ひと目で比べられる無料のツールにしているサイトです。いまは「特養 入りやすさマップ」「学童 空きさがし」「ケアマネ 空きさがし」「公営住宅 倍率くらべ」の4つを公開しています。</p>
 <p>特養 入りやすさマップは、全国の特別養護老人ホーム（特養）を一覧にし、自治体が公表している空床数・入所待ち人数を施設ごとにまとめて比べられるようにしたものです。親や家族の施設探しで「どこに申し込めば入りやすいのか」を考える材料として作りました。</p>
 
 <h2 id="data">データの作り方</h2>
@@ -27,6 +27,8 @@
   <li>施設の一覧（名前・住所・電話・定員・Webサイト）は、厚生労働省「介護サービス情報公表システム」のオープンデータを加工して作成しています。「Webサイト」ボタンの行き先は、施設が届け出たアドレスです。運営法人のサイトが開くことや、その後変わっていることがあります。開けなかったものは載せていません（2026年12月に確認）。</li>
   <li>空床数・入所待ち人数は、各自治体がウェブサイトで公表している資料（PDF・Excel・ウェブページ）を、プログラムで自動的に読み取って作成しています。出典は各ツールのページ下部の「データの出典」を開くと、自治体ごとに見られます。元の資料ファイルは再配布していません。このサイトは掲載元の自治体が作成・監修したものではありません。</li>
   <li>「学童 空きさがし」（放課後児童クラブ）も同じ方法で、市区町村が公表している空き状況の資料を読み取り、クラブごとに「空きがある／少しだけ／いま空きなし」の目安にそろえています。人数や記号の意味は市区町村ごとに違うため、元の表の説明もあわせて表示しています。</li>
+  <li>「ケアマネ 空きさがし」は、市区町が公表している居宅介護支援事業所の受け入れ状況を読み取っています。人数で出す市と、○△×で出す市があり、記号の意味も市区町ごとに違います。元の表にある担当者の名前やコメントは載せていません。</li>
+  <li>「公営住宅 倍率くらべ」は、都道府県・市や住宅供給公社などが公表している過去の募集の結果を読み取っています。倍率は「応募者数÷募集戸数」で計算し直しているため、優遇の抽選番号などを加えた公表値とは違うことがあります（兵庫県は公表された倍率をそのまま表示）。いま募集中の住宅の一覧ではありません。</li>
   <li>自治体ごとに公表の頻度・基準日・項目が異なります。各施設の行に、その数値の基準日を表示しています。</li>
   <li>自治体の資料は、新しいものが出ると以前のものが削除されることがあります。このサイトでは毎回の公表値を記録し、推移を表示しています。</li>
   <li>読み取りの誤りや、施設の新設・廃止の反映遅れがある場合があります。入所の検討にあたっては、必ず施設や市区町村の窓口でご確認ください。</li>
