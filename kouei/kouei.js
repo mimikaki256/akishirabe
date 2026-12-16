@@ -135,7 +135,7 @@
     $('srcN').textContent = '（' + D.munis.length + '自治体）';
     $('srcs').innerHTML = D.munis.map(function (x) { return '<div>' + esc(x.muni) + 'の' + esc(x.kind) + '：' + x.rounds.map(function (r) { return esc(r.label.replace('の募集', '')); }).join('、') + '。' + esc(x.note) + ' <a href="' + esc(safeUrl(x.page)) + '" target="_blank" rel="noopener">公表ページ</a></div>'; }).join('');
   }
-  function fromHash() { var h = new URLSearchParams(location.hash.slice(1)), k = h.get('m'), w = h.get('who'); S.key = M[k] ? k : ''; S.who = WHO[w] ? w : ''; }
+  function fromHash() { var h = new URLSearchParams(location.hash.slice(1)), k = h.get('m'), w = h.get('who'); S.key = M[k] ? k : ''; S.who = WHO[w] ? w : ''; S.q = h.get('q') || ''; $('q').value = S.q; }
   function change(f) { return function (e) { f(e); S.limit = PAGE; render(); }; }
 
   document.addEventListener('click', function (e) {

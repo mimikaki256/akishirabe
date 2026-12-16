@@ -54,3 +54,5 @@
 }
 .ask h2 { text-wrap: balance; }
 @media (max-width: 560px) { .ask h2.sec { font-size: 20px; line-height: 1.45; } }
+.area-go { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 22px 26px; }
+.area-go > div { flex: 1 1 320px; } .area-go h2.sec { margin: 0; text-wrap: balance; } .area-go p { margin: 6px 0 0; color: var(--sub); }
