@@ -11,7 +11,7 @@
   var KIND = {
     tokuyo: { name: '特養', vu: '床', cu: '床', note: '特別養護老人ホーム。介護を受けながら長く暮らす施設です（原則 要介護3以上）。' },
     roken: { name: '老健', vu: '床', cu: '床', note: '介護老人保健施設。退院後などに、リハビリをして家に戻ることをめざす施設です（要介護1以上）。入所は3か月ごとに見直すのが基本で、特養の順番を待つ間に使う人も多くいます。' },
-    gh: { name: 'グループホーム', vu: '室', cu: '人', note: '認知症の方が、5〜9人の少人数で、職員の手助けを受けながら家庭的に暮らす住まいです（認知症の診断があり、要支援2以上）。原則、その市区町村に住んでいる方だけが入れます。空室や入居待ちの人数を公表しているのは、いまは札幌市・北九州市・岡山市・世田谷区・松戸市など{n}の市と区だけです。' }
+    gh: { name: 'グループホーム', vu: '室', cu: '人', note: '認知症の方が、5〜9人の少人数で、職員の手助けを受けながら家庭的に暮らす住まいです（認知症の診断があり、要支援2以上）。原則、その市区町村に住んでいる方だけが入れます。空室や入居待ちの人数を公表しているのは、いまは札幌市・北九州市・岡山市・世田谷区・松戸市など{n}の地域だけです。' }
   };
   // いま選んでいる種類の目次（全国の施設数と都道府県の一覧）
   function kidx() { var i = S.index; return S.kind !== 'tokuyo' && i.kinds && i.kinds[S.kind] ? i.kinds[S.kind] : i; }
@@ -91,7 +91,7 @@
     $('natN').textContent = fmt(S.index.total);
     $('kTokuyo').setAttribute('aria-pressed', S.kind === 'tokuyo'); $('kRoken').setAttribute('aria-pressed', S.kind === 'roken'); $('kGh').setAttribute('aria-pressed', S.kind === 'gh');
     $('stVacU').textContent = K.vu; $('stVacK').textContent = S.kind === 'gh' ? '空き部屋の合計' : '空きベッドの合計';
-    $('kindNote').textContent = K.note.replace('{n}', Object.keys(SRC).filter(function (k) { return /_gh$/.test(k); }).length);  // グループホームの公表資料の数（1市区に1つ）
+    $('kindNote').textContent = K.note.replace('{n}', Object.keys(SRC).filter(function (k) { return /_gh$/.test(k); }).length);  // グループホームの公表資料の数（1市区町村・広域に1つ）
     $('kindName').textContent = K.name; $('stIco').setAttribute('href', { tokuyo: '#i-home', roken: '#i-walk', gh: '#i-group' }[S.kind]);
     $('tLocal').hidden = S.kind !== 'tokuyo'; if (S.kind !== 'tokuyo') S.hideLocal = false;
     $('prefName').textContent = cur.pref;
