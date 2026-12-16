@@ -8,12 +8,27 @@
 <title>特養 入りやすさマップ｜全国の特別養護老人ホーム・老健・グループホームの空床・入所待ち</title>
 <meta name="description" content="全国の特別養護老人ホーム・介護老人保健施設（老健）・認知症グループホームを掲載。自治体がばらばらに公表している空床数・入所待ち人数を読み取り、施設ごとに比べられます。">
 <link rel="stylesheet" href="../style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230E6B66'/%3E%3Cpath d='M6 12h12M12 6v12' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="tokuyo.css?v=2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%232C6E49'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(0 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(72 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(144 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(216 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(288 24 25)' fill='%23F08BA5'/%3E%3Ccircle cx='24' cy='25' r='3.600' fill='%23FFD95A'/%3E%3C/svg%3E">
 </head>
 <body>
+<!-- 絵の部品（花びらマーク・施設の種類・数字のマーク） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="fl-0" viewBox="0 0 48 48"><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(0 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(72 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(144 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(216 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(288 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.600" fill="#FFD95A"/></symbol>
+  <symbol id="fl-1" viewBox="0 0 48 48"><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(0 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(72 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(144 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(216 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(288 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.600" fill="#FFD95A"/></symbol>
+  <symbol id="fl-2" viewBox="0 0 48 48"><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(0 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(72 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(144 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(216 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(288 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.600" fill="#FFD95A"/></symbol>
+  <symbol id="fl-3" viewBox="0 0 48 48"><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(0 24 25)" fill="#F08BA5" stroke="#C9506F" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(72 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(144 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(216 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><path d="M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z" transform="rotate(288 24 25)" fill="#fff" stroke="#B9B3B6" stroke-width="1.600" stroke-linejoin="round"/><circle cx="24" cy="25" r="3.600" fill="#FFD95A"/></symbol>
+  <symbol id="fl-4" viewBox="0 0 48 48"><circle cx="24" cy="25" r="16" fill="#fff" stroke="#98A399" stroke-width="2" stroke-dasharray="4 3.500"/><path d="M20 21.500a4.200 4.200 0 1 1 6 3.800c-1.500.8-2 1.500-2 3" fill="none" stroke="#5C695F" stroke-width="2.800" stroke-linecap="round"/><circle cx="24" cy="32.500" r="1.900" fill="#5C695F"/></symbol>
+  <symbol id="i-home" viewBox="0 0 48 48"><path d="M8 22h32v18H8z" fill="#FFF8E6" stroke="#8B6B4A" stroke-width="2"/><path d="M4 23L24 8l20 15z" fill="#5E8F77"/><path d="M24 35c-5-3.200-6.500-5.200-6.500-7.300a3.300 3.300 0 0 1 6.500-1 3.300 3.300 0 0 1 6.500 1c0 2.100-1.500 4.100-6.500 7.300z" fill="#E8708F"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 48 48"><path d="M5 27h38M9 27v15M39 27v15" stroke="#8B6B4A" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="10" r="5.500" fill="#F8D6B6"/><path d="M18.500 9a5.500 5.500 0 0 1 11 0q-5.500-2.500-11 0z" fill="#C9CCD1"/><path d="M24 17v13" stroke="#5E8F77" stroke-width="9" stroke-linecap="round"/><path d="M21 20l-6 7M27 20l6 7" stroke="#F8D6B6" stroke-width="3.500" stroke-linecap="round"/><path d="M22 33l-4 9M26 33l5 8" stroke="#4E5F78" stroke-width="4.500" stroke-linecap="round"/></symbol>
+  <symbol id="i-group" viewBox="0 0 48 48"><path d="M9 21h30v20H9z" fill="#FFF8E6" stroke="#8B6B4A" stroke-width="2"/><path d="M5 22L24 7l19 15z" fill="#B88AB8"/><g><circle cx="17" cy="28" r="3.600" fill="#F8D6B6"/><circle cx="24" cy="26.500" r="3.600" fill="#F8D6B6"/><circle cx="31" cy="28" r="3.600" fill="#F8D6B6"/><path d="M13.800 27a3.400 3.400 0 0 1 6.400 0zM27.800 27a3.400 3.400 0 0 1 6.400 0z" fill="#C9CCD1"/><path d="M20.800 25.500a3.400 3.400 0 0 1 6.400 0z" fill="#5B4636"/><path d="M12.500 40a4.500 6.500 0 0 1 9 0z" fill="#E8708F"/><path d="M19.500 40a4.500 8 0 0 1 9 0z" fill="#5E8F77"/><path d="M26.500 40a4.500 6.500 0 0 1 9 0z" fill="#E0A93A"/></g></symbol>
+  <symbol id="i-list" viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="34" rx="4" fill="#FFF8E6" stroke="#8B6B4A" stroke-width="2"/><rect x="18" y="4.500" width="12" height="7" rx="2.500" fill="#5E8F77"/><path d="M15.500 20l2.500 2.500 4-4.500M15.500 31l2.500 2.500 4-4.500" fill="none" stroke="#E8708F" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 20.500h8M26 31.500h8" stroke="#8B6B4A" stroke-width="2.600" stroke-linecap="round"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 48 48"><path d="M6 12v28M42 26v14" stroke="#8B6B4A" stroke-width="4" stroke-linecap="round"/><path d="M6 33h36" stroke="#8B6B4A" stroke-width="4"/><rect x="9" y="20" width="11" height="8" rx="3" fill="#fff" stroke="#B9C9B2" stroke-width="1.600"/><path d="M8 32v-4h14l3-4h13a4 4 0 0 1 4 4v4z" fill="#F3A9BC"/></symbol>
+</svg>
+
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></span>特養 入りやすさマップ</a>
+    <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="28" height="28"><use href="#fl-0"/></svg></span>特養 入りやすさマップ</a>
     <nav class="site-nav" aria-label="サイト内">
       <a href="../">困りごと総合商社</a>
       <a href="#coverage">全国の公表状況</a>
@@ -24,6 +39,7 @@
 </header>
 
 <main>
+<div class="garden">
 <section class="wrap hero">
   <div class="badges"><span class="badge solid">全国版</span><span class="badge">公的データのみ</span><span class="badge">自治体の公表にあわせて更新</span></div>
   <h1>特養 入りやすさマップ</h1>
@@ -35,13 +51,53 @@
   </ol>
   <p class="lead-sm">老健（リハビリをして家に戻ることをめざす施設）と認知症グループホームの空きも探せます。はじめての方は <a href="#guide">特養・老健の基本と申し込みの流れ</a> もどうぞ（3分で読めます）。</p>
 </section>
+  <svg class="ground" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62Q170 6 380 44T760 34T1200 40V120H0z" fill="#D3E6C8"/><path d="M0 84Q300 52 620 70T1200 62V120H0z" fill="#B7DA9B"/><path d="M0 100Q340 74 700 90T1200 84V120H0z" fill="#9CCB7C"/></svg>
+  <svg class="scene" viewBox="0 0 520 330" aria-hidden="true" focusable="false">
+    <!-- 施設の建物 -->
+    <path d="M262 300V186h238v114z" fill="#FFFBF0"/><path d="M262 284h238v16H262z" fill="#E4D3B2"/>
+    <path d="M244 190l38-46h200l38 46z" fill="#5E8F77"/><path d="M244 190h276v8H244z" fill="#467360"/><path d="M282 144h200v-7H282z" fill="#467360"/>
+    <g fill="#D6ECF0" stroke="#A07C55" stroke-width="3"><rect x="276" y="212" width="54" height="46" rx="4"/><rect x="432" y="212" width="54" height="46" rx="4"/></g>
+    <g fill="#FBD3DC"><path d="M278 214h14q-1 22-14 34zM328 214h-14q1 22 14 34zM434 214h14q-1 22-14 34zM484 214h-14q1 22 14 34z"/></g>
+    <path d="M303 213v44M459 213v44" stroke="#A07C55" stroke-width="2.400"/>
+    <path d="M346 206h70v10h-70z" fill="#5E8F77"/><rect x="352" y="216" width="58" height="84" fill="#A9D3DB" stroke="#A07C55" stroke-width="3"/><path d="M381 216v84" stroke="#A07C55" stroke-width="3"/><path d="M376 256v12M386 256v12" stroke="#7A5A3A" stroke-width="3" stroke-linecap="round"/>
+    <rect x="338" y="158" width="86" height="25" rx="5" fill="#C99A63"/><text x="381" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#fff" letter-spacing="1">とくよう</text>
+    <path d="M424 300v-24h72M448 276v24M472 276v24M496 276v24" fill="none" stroke="#B98B57" stroke-width="4" stroke-linecap="round"/>
+    <!-- 桜の木 -->
+    <path d="M92 304q8-58-4-112M90 236q22-18 38-42M88 224q-20-14-34-34" fill="none" stroke="#8A6248" stroke-width="13" stroke-linecap="round"/>
+    <g fill="#F4B3C3"><circle cx="46" cy="172" r="34"/><circle cx="92" cy="138" r="44"/><circle cx="142" cy="170" r="36"/></g><g fill="#F9CDD8"><circle cx="66" cy="148" r="28"/><circle cx="118" cy="150" r="30"/><circle cx="92" cy="180" r="28"/></g><g fill="#FDE4EA"><circle cx="78" cy="126" r="14"/><circle cx="130" cy="140" r="11"/><circle cx="48" cy="164" r="11"/></g>
+    <g fill="#F08BA5"><path class="petal" d="M60 150q8-5 11 3-8 4-11-3z"/><path class="petal" d="M120 140q8-5 11 3-8 4-11-3z"/><path class="petal" d="M150 120q7-6 11 1-7 6-11-1z"/><path class="petal" d="M90 160q8-5 11 3-8 4-11-3z"/><path class="petal" d="M170 100q7-6 11 1-7 6-11-1z"/></g>
+    <!-- 縁台でお茶を飲むおじいさんと、ねこ -->
+    <path d="M22 276h100" stroke="#B98B57" stroke-width="9" stroke-linecap="round"/><path d="M32 280v24M112 280v24" stroke="#9A6F42" stroke-width="7" stroke-linecap="round"/>
+    <path d="M48 270v26M62 270v26" stroke="#5A6A80" stroke-width="9" stroke-linecap="round"/><path d="M46 301h7M60 301h7" stroke="#4A3A30" stroke-width="7" stroke-linecap="round"/>
+    <rect x="39" y="232" width="33" height="44" rx="13" fill="#7FA08C"/><path d="M50 233l5.500 9 5.500-9z" fill="#fff"/>
+    <circle cx="55.500" cy="216" r="15" fill="#F8D6B6"/><path d="M40.500 216a6 8 0 0 1 4-10q1 6-1 13zM70.500 216a6 8 0 0 0-4-10q-1 6 1 13z" fill="#D5D8DC"/>
+    <g fill="none" stroke="#5B4A40" stroke-width="1.500"><circle cx="50" cy="216" r="4"/><circle cx="61" cy="216" r="4"/><path d="M54 216h3"/></g><path d="M48.500 216q1.500-1.500 3 0M59.500 216q1.500-1.500 3 0" fill="none" stroke="#2B3A31" stroke-width="1.500" stroke-linecap="round"/><path d="M51 223.500q4.500 3.500 9 0" fill="none" stroke="#2B3A31" stroke-width="1.600" stroke-linecap="round"/>
+    <path d="M42 246q2 13 12 12M69 246q-2 13-11 12" fill="none" stroke="#6B8C78" stroke-width="7" stroke-linecap="round"/><path d="M50 250h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z" fill="#fff" stroke="#B98B57" stroke-width="1.500"/><path d="M53 246q-2-3 0-6M58 246q-2-3 0-6" fill="none" stroke="#B9AFA6" stroke-width="1.500" stroke-linecap="round"/>
+    <path d="M88 272q-2-18 9-20 13 0 12 20z" fill="#F2B661"/><circle cx="93" cy="250" r="8.500" fill="#F2B661"/><path d="M86 246l0-8 6 4zM100 246l0-8-6 4z" fill="#F2B661"/><path d="M89 250q1.300-1.300 2.600 0M94.500 250q1.300-1.300 2.600 0" fill="none" stroke="#4A3A30" stroke-width="1.300" stroke-linecap="round"/><path d="M108 270q10 0 8-10" fill="none" stroke="#F2B661" stroke-width="5" stroke-linecap="round"/>
+    <!-- 介護の人 -->
+    <path d="M166 268l-5 31M176 268l7 30" stroke="#4E6E8E" stroke-width="9" stroke-linecap="round"/><path d="M159 303h9M181 302h9" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M157 236a14 14 0 0 1 28 0v36h-28z" fill="#F08BA5"/><path d="M164 240h18v30h-18z" fill="#fff" opacity=".35"/>
+    <circle cx="172" cy="211" r="14" fill="#F8D6B6"/><path d="M158 214a14 14.500 0 0 1 24-12q-9 3-13 10l-3 9q-7-1-8-7z" fill="#5B4032"/><circle cx="157" cy="215" r="6" fill="#5B4032"/>
+    <circle cx="180" cy="212" r="1.700" fill="#2B3A31"/><path d="M177 218.500q3 2.200 5.500.2" fill="none" stroke="#2B3A31" stroke-width="1.500" stroke-linecap="round"/><circle cx="175" cy="217" r="2.600" fill="#F2A58E" opacity=".7"/>
+    <path d="M173 240l20 8" stroke="#F8D6B6" stroke-width="6" stroke-linecap="round"/>
+    <!-- 車いすのおばあさん -->
+    <path d="M194 248h8v30h30l6 22h10" fill="none" stroke="#6A7883" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="203" y="238" width="25" height="40" rx="11" fill="#B79AD0"/><path d="M212 274h20l5 20" fill="none" stroke="#F6D58A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M239 301h8" stroke="#8C5A6A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M217 250l13 13" stroke="#A384C0" stroke-width="6.500" stroke-linecap="round"/><circle cx="232" cy="264" r="3.400" fill="#F8D6B6"/>
+    <circle cx="217" cy="224" r="13.500" fill="#F8D6B6"/><path d="M203.500 226a13.500 14 0 0 1 23-11q-8 2-12 8l-3 7q-7 1-8-4z" fill="#E1E3E7"/><circle cx="206" cy="210" r="6.500" fill="#E1E3E7"/>
+    <path d="M223 225q1.500-1.600 3 0" fill="none" stroke="#2B3A31" stroke-width="1.600" stroke-linecap="round"/><path d="M221.500 231q3 2.300 5.500.2" fill="none" stroke="#2B3A31" stroke-width="1.500" stroke-linecap="round"/><circle cx="219.500" cy="229.500" r="2.600" fill="#F2A58E" opacity=".75"/>
+    <circle cx="211" cy="285" r="18" fill="none" stroke="#4F5C66" stroke-width="4"/><path d="M211 268v34M194 285h34" stroke="#9AA6AE" stroke-width="1.800"/><circle cx="211" cy="285" r="3.400" fill="#4F5C66"/><circle cx="240" cy="299" r="5" fill="none" stroke="#4F5C66" stroke-width="3"/>
+    <!-- 花壇 -->
+    <g><path d="M268 300v-10M284 300v-12M300 300v-9M318 300v-11" stroke="#5E9A4E" stroke-width="3" stroke-linecap="round"/><g fill="#E8708F"><circle cx="268" cy="287" r="5"/><circle cx="300" cy="288" r="5"/></g><g fill="#F6C544"><circle cx="284" cy="285" r="5"/><circle cx="318" cy="286" r="5"/></g></g>
+  </svg>
+</div>
 
 <section class="wrap" style="padding-top:20px">
   <div class="card">
     <div class="kind" role="group" aria-label="施設の種類">
-      <button type="button" class="kind-btn" id="kTokuyo" aria-pressed="true"><b>特養</b><span>長く暮らす</span></button>
-      <button type="button" class="kind-btn" id="kRoken" aria-pressed="false"><b>老健</b><span>リハビリして家へ</span></button>
-      <button type="button" class="kind-btn" id="kGh" aria-pressed="false"><b>グループホーム</b><span>認知症の方の住まい</span></button>
+      <button type="button" class="kind-btn" id="kTokuyo" aria-pressed="true"><svg class="kind-ico" aria-hidden="true"><use href="#i-home"/></svg><span><b>特養</b><small>長く暮らす</small></span></button>
+      <button type="button" class="kind-btn" id="kRoken" aria-pressed="false"><svg class="kind-ico" aria-hidden="true"><use href="#i-walk"/></svg><span><b>老健</b><small>リハビリして家へ</small></span></button>
+      <button type="button" class="kind-btn" id="kGh" aria-pressed="false"><svg class="kind-ico" aria-hidden="true"><use href="#i-group"/></svg><span><b>グループホーム</b><small>認知症の方の住まい</small></span></button>
     </div>
     <p class="kind-note" id="kindNote"></p>
     <div class="row">
@@ -50,10 +106,10 @@
     </div>
   </div>
   <div class="stats">
-    <div class="card stat"><div class="k"><span id="prefName"></span>の<span id="kindName">特養</span></div><div class="v"><span id="stN">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k">空き状況がわかる</div><div class="v"><span id="stPub">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k">いま空きがある</div><div class="v brand"><span id="stVacN">—</span><small> 施設</small></div></div>
-    <div class="card stat"><div class="k" id="stVacK">空きベッドの合計</div><div class="v"><span id="stVacSum">—</span><small> <span id="stVacU">床</span></small></div></div>
+    <div class="card stat"><svg class="ico" aria-hidden="true"><use id="stIco" href="#i-home"/></svg><div><div class="k"><span id="prefName"></span>の<span id="kindName">特養</span></div><div class="v"><span id="stN">—</span><small> 施設</small></div></div></div>
+    <div class="card stat"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg><div><div class="k">空き状況がわかる</div><div class="v"><span id="stPub">—</span><small> 施設</small></div></div></div>
+    <div class="card stat open"><svg class="ico" aria-hidden="true"><use href="#fl-0"/></svg><div><div class="k">いま空きがある</div><div class="v"><span id="stVacN">—</span><small> 施設</small></div></div></div>
+    <div class="card stat"><svg class="ico" aria-hidden="true"><use href="#i-bed"/></svg><div><div class="k" id="stVacK">空きベッドの合計</div><div class="v"><span id="stVacSum">—</span><small> <span id="stVacU">床</span></small></div></div></div>
   </div>
   <p class="note-warn" id="noData" hidden></p>
 </section>
@@ -144,13 +200,14 @@
 <section class="wrap section">
   <div class="info">
     <div class="card">
-      <h2>「目安」の決め方</h2>
-      <ul>
-        <li><b style="color:var(--brand-ink)">空きあり</b>：空いているベッドが1つ以上</li>
-        <li><b style="color:var(--brand-ink)">待ち少なめ</b>：待っている人が定員の3割未満（定員100床なら30人未満）</li>
-        <li><b>待ち中くらい</b>：定員の3割以上、定員未満</li>
-        <li><b style="color:var(--warn)">待ち多め</b>：定員以上の人数が待っている</li>
-        <li><b>公表なし</b>：その施設の空き状況の公表が見つかっていない</li>
+      <h2>花びらマークの決め方</h2>
+      <p>花びらが多いほど、入りやすそうな目安です。</p>
+      <ul class="fl-list">
+        <li><svg class="fl" aria-hidden="true"><use href="#fl-0"/></svg><span><b>空きあり</b>：空いているベッドが1つ以上</span></li>
+        <li><svg class="fl" aria-hidden="true"><use href="#fl-1"/></svg><span><b>待ち少なめ</b>：待っている人が定員の3割未満（定員100床なら30人未満）</span></li>
+        <li><svg class="fl" aria-hidden="true"><use href="#fl-2"/></svg><span><b>待ち中くらい</b>：定員の3割以上、定員未満</span></li>
+        <li><svg class="fl" aria-hidden="true"><use href="#fl-3"/></svg><span><b>待ち多め</b>：定員以上の人数が待っている</span></li>
+        <li><svg class="fl" aria-hidden="true"><use href="#fl-4"/></svg><span><b>公表なし</b>：その施設の空き状況の公表が見つかっていない</span></li>
       </ul>
     </div>
     <div class="card">
@@ -171,6 +228,8 @@
 </section>
 </main>
 
+<div class="lawn">
+<svg class="edge" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24Q300 0 620 16T1200 10V44H0z" fill="#B7DA9B"/><path d="M0 38Q340 16 700 30T1200 26V44H0z" fill="#E3F0D6"/></svg>
 <footer class="wrap site-footer">
   <details class="src-box">
   <summary>データの出典<span id="srcN"></span></summary>
@@ -180,6 +239,7 @@
   <div style="margin-top:8px">各自治体の公表資料から数値を自動で読み取り、加工して作成しています。掲載元の自治体が作成・監修したものではありません。読み取りの誤りがある場合があります。誤りに気づいた方は<a href="../about.html#contact">お問い合わせ</a>ください。</div>
   <div style="margin-top:8px"><a href="../about.html">このサイトについて</a> ・ <a href="../about.html#ads">広告について</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
 </footer>
-<script src="app.js"></script>
+</div>
+<script src="app.js?v=2"></script>
 </body>
 </html>
