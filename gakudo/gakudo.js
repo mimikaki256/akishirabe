@@ -116,7 +116,6 @@
     $('muni').innerHTML = ps.map(function (p) {
       return '<optgroup label="' + esc(p) + '">' + D.munis.filter(function (x) { return x.pref === p; }).map(function (x) { return '<option value="' + esc(x.key) + '">' + esc(x.muni) + '（' + x.n + 'クラブ）</option>'; }).join('') + '</optgroup>';
     }).join('');
-    $('munis').innerHTML = D.munis.map(function (x) { return '<button type="button" class="chip-btn" data-k="' + esc(x.key) + '">' + esc(x.muni) + '（' + x.n + '）</button>'; }).join('');
     $('cov').innerHTML = D.munis.map(function (x) {
       var known = x.many + x.few + x.none, pct = known ? Math.round((x.many + x.few) / known * 100) : 0;
       var ok = known >= x.n / 2;  // 空き状況がわからないクラブが多い市（郡山市など）は割合を出さない

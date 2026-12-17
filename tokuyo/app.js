@@ -97,11 +97,6 @@
     $('prefName').textContent = cur.pref;
     var sel = $('pref'); if (sel.value !== S.pc) sel.value = S.pc;
 
-    // データのある地域のボタン
-    $('dataPrefs').innerHTML = prefs.filter(function (p) { return p.pub > 0; }).map(function (p) {
-      return '<button type="button" class="chip-btn" data-pc="' + p.pc + '" aria-pressed="' + (p.pc === S.pc) + '">' + esc(p.pref) + '（' + p.pub + '）</button>';
-    }).join('');
-
     // 市区町村
     var cities = []; all.forEach(function (x) { if (x.city && cities.indexOf(x.city) < 0) cities.push(x.city); });
     if (ready && S.city && cities.indexOf(S.city) < 0) S.city = '';  // 読み込み中に消さない（共有URLの市区町村を保つ）

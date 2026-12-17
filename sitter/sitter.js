@@ -5,7 +5,7 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (n) { return Math.round(n).toLocaleString('ja-JP'); };
   var safe = function (u) { return /^https?:\/\//.test(u || '') ? u : '#'; };
-  var D = null, S = { pf: '東京都', m: '', a: 0, w: '', s: '', p: 3000, h: 8, t: 4, ok: false, sm: '', all: false };
+  var D = null, S = { pf: '東京都', m: '', a: 0, w: '', s: '', p: 3000, h: 8, t: 4, ok: false, sm: '', all: false, more: false };
   var SH = null;
   var PREF = '北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
   var AGE = ['小学校に入る前', '小学1年生', '小学2年生', '小学3年生', '小学4年生', '小学5年生', '小学6年生'];
@@ -176,7 +176,9 @@
     $('sitBox').hidden = S.a === 0; $('tOk').setAttribute('aria-pressed', S.ok);
     $('sOk').textContent = n.ok; $('sCond').textContent = n.cond; $('sNo').textContent = n.no; $('hit').textContent = xs.length;
     $('cond').textContent = AGE[S.a] + (S.w ? '・' + WHO[S.w] : '') + (S.a && S.s ? '・' + { sick: '病気のとき', gaku: '学童に入れなかったとき' }[S.s] : '') + '・1時間' + fmt(S.p) + '円・月' + S.h + '時間の場合';
-    $('list').innerHTML = xs.map(card).join('');
+    var top = S.more || xs.length <= 14 ? xs : xs.slice(0, 12);
+    $('list').innerHTML = top.map(card).join('');
+    $('more').hidden = top.length === xs.length; $('more').textContent = 'ほかの' + (xs.length - top.length) + '区市も見る';
     answer();
   }
   function readHash() {
@@ -202,7 +204,7 @@
     $('zenL').addEventListener('click', function (ev) { var b = ev.target.closest('[data-p]'); if (!b) return; S.pf = b.dataset.p; S.all = false; $('pref').value = S.pf; render(); $('mine').scrollIntoView({ block: 'start' }); });
     on('muni', 'change', function (e) { S.m = e.value; }); on('age', 'change', function (e) { S.a = +e.value; }); on('who', 'change', function (e) { S.w = e.value; }); on('sit', 'change', function (e) { S.s = e.value; });
     on('price', 'input', function (e) { S.p = Math.min(20000, Math.max(0, Math.round(+e.value) || 0)); }); on('hours', 'input', function (e) { S.h = Math.min(200, Math.max(1, Math.round(+e.value) || 1)); });
-    on('tOk', 'click', function () { S.ok = !S.ok; });
+    on('tOk', 'click', function () { S.ok = !S.ok; S.more = false; }); on('more', 'click', function () { S.more = true; });
     window.addEventListener('hashchange', function () { if (location.hash && location.hash.indexOf('=') < 0) return; readHash(); render(); });   // #guide などの飛び先は無視
     render();
     fetch('data/shops.json').then(function (r) { return r.json(); }).then(function (s) { SH = s; shops(); }).catch(function () { $('shops').hidden = true; });
