@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.a8.net; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>シッター補助くらべ｜全国のベビーシッター補助を、年齢と自己負担でくらべる</title>
 <meta name="description" content="ベビーシッター代の補助を、東京の33区市と、青森県・福井県・奈良県・神奈川県・千葉県・大阪府・兵庫県などから集めました。都道府県と子どもの年齢を選ぶと、使えるかどうかと自己負担がわかります。国の制度も案内します。">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <link rel="stylesheet" href="sitter.css?v=2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23A8325A'/%3E%3Cpath d='M4 12l8-7 8 7v8H4z' fill='%23fff'/%3E%3Cpath d='M12 18s-4-2.5-4-5a2.2 2.2 0 0 1 4-1.2A2.2 2.2 0 0 1 16 13c0 2.5-4 5-4 5z' fill='%23F0B23C'/%3E%3C/svg%3E">
 </head>
@@ -43,7 +43,7 @@
       <li><b>2</b><span>自己負担がわかります</span></li>
       <li><b>3</b><span>事業者に直接頼む</span></li>
     </ol>
-    <p class="lead-sm">補助がない地域の方は <a href="#other">国の制度（全国どこでも）</a> をどうぞ。</p>
+    <p class="lead-sm">補助がない地域の方は <a href="#other">国の制度（全国どこでも）</a> をどうぞ。料理や掃除の手伝いは <a href="../kaji/">家事支援の補助くらべ</a> で探せます。</p>
   </section>
   <svg class="scene" viewBox="0 0 470 330" aria-hidden="true" focusable="false">
     <!-- 窓と夕空 -->
@@ -81,12 +81,6 @@
     <p class="q-sub">料金は事業者によって違います。3,000円は計算用の仮の額なので、見積もりの額に書きかえてください。</p>
   </div>
   <div class="card ans" id="ans" aria-live="polite" hidden></div>
-  <aside class="pr" id="pr" hidden aria-label="広告">
-    <span class="pr-label">PR</span>
-    <h2>シッター・家事代行をさがす</h2>
-    <p>以下は広告です。掲載の有無や順番は、自治体の並びや計算には影響しません。補助の対象になるかは、契約の前に事業者へ確かめてください。<a href="../about.html#ads">広告について</a></p>
-    <ul id="prList"></ul>
-  </aside>
 </section>
 
 <section class="wrap section" id="mine" hidden>
@@ -102,6 +96,7 @@
   <ul class="shops" id="shopL"></ul>
   <div style="margin-top:12px;text-align:center"><button type="button" class="more" id="shopMore" hidden></button></div>
   <div id="shopN"></div>
+  <aside class="pr" id="pr" data-ad="sitter" hidden aria-label="広告"></aside>
 </section>
 
 <section class="wrap section tk" id="all">
@@ -170,6 +165,7 @@
   <div style="margin-top:8px"><a href="../">困りごと総合商社</a> ・ <a href="../about.html">このサイトについて</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
 </footer>
 </div>
-<script src="sitter.js?v=2"></script>
+<script src="sitter.js?v=3"></script>
+<script src="../ads.js?v=1"></script>
 </body>
 </html>

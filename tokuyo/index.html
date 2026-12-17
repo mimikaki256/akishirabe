@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.a8.net; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>特養 入りやすさマップ｜全国の特別養護老人ホーム・老健・グループホームの空床・入所待ち</title>
 <meta name="description" content="全国の特別養護老人ホーム・介護老人保健施設（老健）・認知症グループホームを掲載。自治体がばらばらに公表している空床数・入所待ち人数を読み取り、施設ごとに比べられます。">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <link rel="stylesheet" href="tokuyo.css?v=2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%232C6E49'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(0 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(72 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(144 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(216 24 25)' fill='%23F08BA5'/%3E%3Cpath d='M24 22C17 18 16.500 9 21 5.500L24 8.500L27 5.500C31.500 9 31 18 24 22Z' transform='rotate(288 24 25)' fill='%23F08BA5'/%3E%3Ccircle cx='24' cy='25' r='3.600' fill='%23FFD95A'/%3E%3C/svg%3E">
 </head>
@@ -139,13 +139,8 @@
     <div class="cards" id="rows"></div>
     <button type="button" class="more" id="more" hidden></button>
   </div>
-  <!-- 広告枠：site/ads.json に案件を入れたときだけ表示（順位や目安の判定には一切影響しない） -->
-  <aside class="pr" id="pr" hidden aria-label="広告">
-    <span class="pr-label">PR</span>
-    <h2>特養の待ちが長いときの、ほかの選択肢</h2>
-    <p>以下は広告です。掲載の有無や順番は、上の一覧の並びや目安には影響しません。<a href="../about.html#ads">広告について</a></p>
-    <ul id="prList"></ul>
-  </aside>
+  <!-- 広告枠：site/ads.json に広告を入れたときだけ表示（順位や目安の判定には一切影響しない） -->
+  <aside class="pr" id="pr" data-ad="tokuyo" hidden aria-label="広告"></aside>
 </section>
 
 <section class="wrap section" id="guide">
@@ -241,6 +236,7 @@
   <div style="margin-top:8px"><a href="../about.html">このサイトについて</a> ・ <a href="../about.html#ads">広告について</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
 </footer>
 </div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
+<script src="../ads.js?v=1"></script>
 </body>
 </html>

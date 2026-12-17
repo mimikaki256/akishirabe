@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.a8.net; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ケアマネ 空きさがし｜新しく頼めるケアマネジャーの事業所をまとめて</title>
 <meta name="description" content="市区町がばらばらに公表している、ケアマネジャー（居宅介護支援事業所）の空き状況を読み取り、いま新しく頼める事業所から順に並べました。">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <link rel="stylesheet" href="caremane.css?v=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23B0461C'/%3E%3Crect x='5' y='5' width='14' height='15' rx='2' fill='%23fff'/%3E%3Crect x='9' y='3.5' width='6' height='3.500' rx='1.200' fill='%23FFD9A8'/%3E%3Cpath d='M8 12l2.500 2.500L16 9.500' stroke='%234E9B5E' stroke-width='2.200' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
@@ -91,6 +91,7 @@
   <div class="loading" id="loading">データを読み込んでいます…</div>
   <div class="cards" id="list"></div>
   <button type="button" class="more" id="more" hidden></button>
+  <aside class="pr" id="pr" data-ad="caremane" hidden aria-label="広告"></aside>
 </section>
 
 <section class="wrap section" id="guide">
@@ -144,5 +145,6 @@
 </footer>
 </div>
 <script src="caremane.js?v=2"></script>
+<script src="../ads.js?v=1"></script>
 </body>
 </html>

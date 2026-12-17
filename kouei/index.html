@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.a8.net; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>公営住宅 倍率くらべ｜応募が少なかった都営・県営・市営住宅をさがす</title>
 <meta name="description" content="都営・県営・市営住宅の募集で、どの住宅に何人が応募したかを1件ずつ読み取り、倍率の低い順に並べました。1人で申し込める住宅だけにしぼれます。">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <link rel="stylesheet" href="kouei.css?v=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%235A459B'/%3E%3Cpath d='M6 5h12v15H6z' fill='%23fff'/%3E%3Cpath d='M8 8h3v3H8zM13 8h3v3h-3zM8 13h3v3H8z' fill='%23F0B92B'/%3E%3Cpath d='M13 13h3v3h-3z' fill='%235A459B'/%3E%3C/svg%3E">
 </head>
@@ -96,6 +96,7 @@
   <div class="loading" id="loading">データを読み込んでいます…</div>
   <div class="cards" id="list"></div>
   <button type="button" class="more" id="more" hidden></button>
+  <aside class="pr" id="pr" data-ad="kouei" hidden aria-label="広告"></aside>
 </section>
 
 <section class="wrap section" id="coverage">
@@ -148,5 +149,6 @@
 </footer>
 </div>
 <script src="kouei.js?v=3"></script>
+<script src="../ads.js?v=1"></script>
 </body>
 </html>

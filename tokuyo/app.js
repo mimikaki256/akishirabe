@@ -184,15 +184,6 @@
     }).join('');
   }
 
-  function loadAds() {
-    fetch('ads.json').then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (a) {
-      var items = (a && a.items) || [];
-      if (!items.length) return;
-      $('prList').innerHTML = items.map(function (it) { return '<li><a href="' + esc(safeUrl(it.url)) + '" rel="sponsored noopener">' + esc(it.label) + '</a>' + (it.note ? ' — ' + esc(it.note) : '') + '</li>'; }).join('');
-      $('pr').hidden = false;
-    }).catch(function () {});
-  }
-
   // 操作
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-pc]');
@@ -220,7 +211,6 @@
   fetch('data/index.json').then(function (r) { return r.json(); }).then(function (idx) {
     S.index = idx; renderStatic(); loadPref(S.pc, true);
   }).catch(function () { S.err = true; $('loading').textContent = '読み込みに失敗しました。時間をおいて再度お試しください。'; });
-  loadAds();
 
   // テスト用（本番でも害はない）
   window.__tokuyo = { state: S, cache: cache, render: render };

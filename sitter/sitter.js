@@ -207,9 +207,5 @@
     render();
     fetch('data/shops.json').then(function (r) { return r.json(); }).then(function (s) { SH = s; shops(); }).catch(function () { $('shops').hidden = true; });
     fetch('../gakudo/data/gakudo.json').then(function (r) { return r.json(); }).then(function (g) { g.munis.forEach(function (m) { if (m.pref === '東京都') GAKUDO[m.muni] = m.key; }); answer(); }).catch(function () {});
-    fetch('ads.json').then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (a) {
-      if (!a.items || !a.items.length) return;
-      $('prList').innerHTML = a.items.map(function (t) { return '<li><a href="' + esc(safe(t.url)) + '" rel="sponsored noopener">' + esc(t.label) + '</a>' + (t.note ? ' — ' + esc(t.note) : '') + '</li>'; }).join(''); $('pr').hidden = false;
-    }).catch(function () {});
   }).catch(function () { $('loading').textContent = '読み込みに失敗しました。時間をおいて再度お試しください。'; });
 })();
