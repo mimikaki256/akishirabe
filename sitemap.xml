@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://akishirabe.com/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/tokuyo/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/gakudo/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/caremane/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/kouei/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/sitter/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/kaji/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://akishirabe.com/about.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://akishirabe.com/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/gakudo/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/caremane/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/sitter/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/kaji/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://akishirabe.com/about.html</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/hokkaido/%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/hokkaido/%E6%9C%AD%E5%B9%8C%E5%B8%82%E5%8C%97%E5%8C%BA/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/hokkaido/%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%9D%B1%E5%8C%BA/</loc><lastmod>2026-12-01</lastmod></url>
@@ -192,8 +192,11 @@
 <url><loc>https://akishirabe.com/tokuyo/area/saitama/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/saitama/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/chiba/%E6%9D%BE%E6%88%B8%E5%B8%82/</loc><lastmod>2026-06-30</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/chiba/%E6%9D%B1%E9%87%91%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/chiba/%E6%B5%A6%E5%AE%89%E5%B8%82/</loc><lastmod>2026-08-01</lastmod></url>
-<url><loc>https://akishirabe.com/tokuyo/area/chiba/</loc><lastmod>2026-08-01</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/chiba/%E5%8C%9D%E7%91%B3%E5%B8%82/</loc><lastmod>2026-12-09</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/chiba/%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%E5%B8%82/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/chiba/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/tokyo/%E6%96%87%E4%BA%AC%E5%8C%BA/</loc><lastmod>2026-10-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/tokyo/%E5%A2%A8%E7%94%B0%E5%8C%BA/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/tokyo/%E5%A4%A7%E7%94%B0%E5%8C%BA/</loc><lastmod>2026-11-01</lastmod></url>
@@ -211,8 +214,12 @@
 <url><loc>https://akishirabe.com/tokuyo/area/tokyo/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/kanagawa/%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/kanagawa/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/niigata/%E9%95%B7%E5%B2%A1%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/niigata/%E8%A6%8B%E9%99%84%E5%B8%82/</loc><lastmod>2026-10-06</lastmod></url>
-<url><loc>https://akishirabe.com/tokuyo/area/niigata/</loc><lastmod>2026-10-06</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/niigata/%E6%9D%91%E4%B8%8A%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/niigata/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/yamanashi/%E7%94%B2%E5%BA%9C%E5%B8%82/</loc><lastmod>2026-11-01</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/yamanashi/</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/gifu/%E5%B2%90%E9%98%9C%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/gifu/%E9%96%A2%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/gifu/%E7%BE%BD%E5%B3%B6%E5%B8%82/</loc><lastmod>2026-12-01</lastmod></url>
@@ -284,7 +291,8 @@
 <url><loc>https://akishirabe.com/tokuyo/area/hyogo/%E4%B8%89%E7%94%B0%E5%B8%82/</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/hyogo/</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/wakayama/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82/</loc><lastmod>2026-10-31</lastmod></url>
-<url><loc>https://akishirabe.com/tokuyo/area/wakayama/</loc><lastmod>2026-10-31</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/wakayama/%E7%99%BD%E6%B5%9C%E7%94%BA/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://akishirabe.com/tokuyo/area/wakayama/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/okayama/%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/okayama/%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%8C%BA/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://akishirabe.com/tokuyo/area/okayama/%E5%B2%A1%E5%B1%B1%E5%B8%82%E6%9D%B1%E5%8C%BA/</loc><lastmod>2026-10-31</lastmod></url>
@@ -374,10 +382,11 @@
 <url><loc>https://akishirabe.com/gakudo/area/fussa/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/hamura/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/yokosuka/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://akishirabe.com/gakudo/area/azumino/</loc><lastmod>2026-09-02</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/ichinomiya/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/minamichita/</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/omihachiman/</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://akishirabe.com/gakudo/area/suita/</loc><lastmod>2026-11-01</lastmod></url>
+<url><loc>https://akishirabe.com/gakudo/area/suita/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/hirakata/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/amagasaki/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://akishirabe.com/gakudo/area/nishinomiya/</loc><lastmod>2026-12-01</lastmod></url>
@@ -405,6 +414,7 @@
 <url><loc>https://akishirabe.com/kouei/area/saitamak/</loc><lastmod>2026-10</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/saitamashi/</loc><lastmod>2026-08</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/chibak/</loc><lastmod>2026-10</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/area/matsudo/</loc><lastmod>2026-10</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/tokyo/</loc><lastmod>2026-08</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/tokyo/%E4%B8%AD%E5%A4%AE%E5%8C%BA/</loc><lastmod>2026-08</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/tokyo/%E6%B8%AF%E5%8C%BA/</loc><lastmod>2026-08</lastmod></url>
@@ -450,6 +460,10 @@
 <url><loc>https://akishirabe.com/kouei/area/tokyo/%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82/</loc><lastmod>2026-08</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/tokyo/%E8%A5%BF%E6%9D%B1%E4%BA%AC%E5%B8%82%28%E4%BF%9D%E8%B0%B7%29/</loc><lastmod>2026-08</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/tokyo/%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82%28%E5%A4%9A%E6%91%A9%29/</loc><lastmod>2026-08</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/area/suginami/</loc><lastmod>2026-07</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/area/meguro/</loc><lastmod>2025-10</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/area/nerima/</loc><lastmod>2026-11</lastmod></url>
+<url><loc>https://akishirabe.com/kouei/area/hachioji/</loc><lastmod>2026-10</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/yokohama/</loc><lastmod>2026-04</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/yokohama/%E6%97%AD%E5%8C%BA/</loc><lastmod>2026-04</lastmod></url>
 <url><loc>https://akishirabe.com/kouei/area/yokohama/%E6%B3%89%E5%8C%BA/</loc><lastmod>2026-04</lastmod></url>
