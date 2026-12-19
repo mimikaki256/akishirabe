@@ -147,7 +147,7 @@
       var nums = '<div class="fc-nums">' + num('定員', x.cap, K.cu) + (x.src ? (x.vm ? '<span>空き <b>あり</b></span>' : num('空き', x.v, K.vu)) + (S.kind === 'gh' && x.w == null ? '' : num('待っている人', x.w, '人')) : '') + '</div>';
       var q = encodeURIComponent((x.name || '') + ' ' + (x.addr || x.city || ''));
       return '<article class="fc c' + d.c + '">' +
-        '<div class="fc-top"><span class="fc-cat"><svg class="fl" aria-hidden="true"><use href="#fl-' + d.c + '"/></svg>' + CATS[d.c] + '</span><span class="asof">' + (x.asof ? esc(x.asof.replace(/-/g, '/')) + ' 時点の公表' : '') + '</span></div>' +
+        '<div class="fc-top"><span class="fc-cat"><svg class="fl" aria-hidden="true"><use href="#fl-' + d.c + '"/></svg>' + (d.c === 4 && x.src && x.v === 0 ? '空きなし' : CATS[d.c]) + '</span><span class="asof">' + (x.asof ? esc(x.asof.replace(/-/g, '/')) + ' 時点の公表' : '') + '</span></div>' +
         '<div class="fc-head"><h3 class="fc-name">' + esc(x.name) + '</h3>' + (x.url ? '<a class="fc-web" href="' + esc(safeUrl(x.url)) + '" rel="noopener nofollow" target="_blank" aria-label="' + esc(x.name) + 'のWebサイト">Webサイト</a>' : '') + '</div>' +
         '<div class="fc-verdict">' + esc(d.head) + '</div><div class="fc-sub">' + esc(d.sub) + '</div>' + tr + nums + ss +
         '<div class="fc-meta">' + esc(x.city || '') + (x.addr ? ' ・ ' + esc(x.addr) : '') + '</div>' +
