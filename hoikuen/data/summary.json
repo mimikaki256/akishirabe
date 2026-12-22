@@ -1,0 +1,164 @@
+{
+ "asof": "2026-12-01",
+ "cities": 2,
+ "facilities": 1783,
+ "open": 1004,
+ "accept": 4301,
+ "wait": 24484,
+ "by_city": [
+  {
+   "city": "横浜市",
+   "asof": "2026-12-01",
+   "facilities": 1243,
+   "accept": 2627
+  },
+  {
+   "city": "さいたま市",
+   "asof": "2026-12-01",
+   "facilities": 540,
+   "accept": 1674
+  }
+ ],
+ "pages": [
+  {
+   "ward": "横浜市鶴見区",
+   "url": "hoikuen/yokohama/tsurumi/",
+   "n": 110
+  },
+  {
+   "ward": "横浜市神奈川区",
+   "url": "hoikuen/yokohama/kanagawa/",
+   "n": 92
+  },
+  {
+   "ward": "横浜市西区",
+   "url": "hoikuen/yokohama/nishi/",
+   "n": 41
+  },
+  {
+   "ward": "横浜市中区",
+   "url": "hoikuen/yokohama/naka/",
+   "n": 43
+  },
+  {
+   "ward": "横浜市南区",
+   "url": "hoikuen/yokohama/minami/",
+   "n": 49
+  },
+  {
+   "ward": "横浜市港南区",
+   "url": "hoikuen/yokohama/konan/",
+   "n": 69
+  },
+  {
+   "ward": "横浜市保土ケ谷区",
+   "url": "hoikuen/yokohama/hodogaya/",
+   "n": 58
+  },
+  {
+   "ward": "横浜市旭区",
+   "url": "hoikuen/yokohama/asahi/",
+   "n": 76
+  },
+  {
+   "ward": "横浜市磯子区",
+   "url": "hoikuen/yokohama/isogo/",
+   "n": 51
+  },
+  {
+   "ward": "横浜市金沢区",
+   "url": "hoikuen/yokohama/kanazawa/",
+   "n": 45
+  },
+  {
+   "ward": "横浜市港北区",
+   "url": "hoikuen/yokohama/kohoku/",
+   "n": 164
+  },
+  {
+   "ward": "横浜市緑区",
+   "url": "hoikuen/yokohama/midori/",
+   "n": 64
+  },
+  {
+   "ward": "横浜市青葉区",
+   "url": "hoikuen/yokohama/aoba/",
+   "n": 92
+  },
+  {
+   "ward": "横浜市都筑区",
+   "url": "hoikuen/yokohama/tsuzuki/",
+   "n": 69
+  },
+  {
+   "ward": "横浜市戸塚区",
+   "url": "hoikuen/yokohama/totsuka/",
+   "n": 105
+  },
+  {
+   "ward": "横浜市栄区",
+   "url": "hoikuen/yokohama/sakae/",
+   "n": 32
+  },
+  {
+   "ward": "横浜市泉区",
+   "url": "hoikuen/yokohama/izumi/",
+   "n": 47
+  },
+  {
+   "ward": "横浜市瀬谷区",
+   "url": "hoikuen/yokohama/seya/",
+   "n": 36
+  },
+  {
+   "ward": "さいたま市西区",
+   "url": "hoikuen/saitama/nishi/",
+   "n": 37
+  },
+  {
+   "ward": "さいたま市北区",
+   "url": "hoikuen/saitama/kita/",
+   "n": 60
+  },
+  {
+   "ward": "さいたま市大宮区",
+   "url": "hoikuen/saitama/omiya/",
+   "n": 52
+  },
+  {
+   "ward": "さいたま市見沼区",
+   "url": "hoikuen/saitama/minuma/",
+   "n": 51
+  },
+  {
+   "ward": "さいたま市中央区",
+   "url": "hoikuen/saitama/chuo/",
+   "n": 47
+  },
+  {
+   "ward": "さいたま市桜区",
+   "url": "hoikuen/saitama/sakura/",
+   "n": 25
+  },
+  {
+   "ward": "さいたま市浦和区",
+   "url": "hoikuen/saitama/urawa/",
+   "n": 84
+  },
+  {
+   "ward": "さいたま市南区",
+   "url": "hoikuen/saitama/minami/",
+   "n": 93
+  },
+  {
+   "ward": "さいたま市緑区",
+   "url": "hoikuen/saitama/midori/",
+   "n": 65
+  },
+  {
+   "ward": "さいたま市岩槻区",
+   "url": "hoikuen/saitama/iwatsuki/",
+   "n": 26
+  }
+ ]
+}
