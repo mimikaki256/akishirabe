@@ -29,6 +29,7 @@
 .tool.c { --brand: #B0461C; --brand-ink: #8A3412; border-color: #F0D3BC; } .tool.c .tool-art { background: linear-gradient(#FFE0C2, #FFF3E4); }
 .tool.k { --brand: #5A459B; --brand-ink: #45337D; border-color: #D3CAEC; } .tool.k .tool-art { background: linear-gradient(#CFC6F2, #F5E6F0); }
 .tool.j { --brand: #7A5A00; --brand-ink: #5C4300; border-color: #E6D6A2; } .tool.j .tool-art { background: linear-gradient(#D6EEF0, #FFF7DC); }
+.tool.b { --brand: #1F6F68; --brand-ink: #165750; border-color: #BFDDD6; } .tool.b .tool-art { background: linear-gradient(#CDEBF2, #F2FAF6); }
 .tool.s { --brand: #A8325A; --brand-ink: #842245; border-color: #EFC9D5; } .tool.s .tool-art { background: linear-gradient(#FBD5DE, #FFF0E4); }
 .tool:hover .pic { transform: translateX(-50%) translateY(-3px); }
 .tool .pic { transition: transform .25s; }

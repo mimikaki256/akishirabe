@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>都営住宅の家賃と介護施設の食費・居住費のめやす｜料金のめやす</title>
+<meta name="description" content="都営住宅の使用料を間取りごとに（{{TOEI_ASOF}}の{{TOEI_N}}住宅）、特養・老健の食費と居住費を所得の段階ごとに、公式の資料から表にしました。">
+<link rel="canonical" href="https://akishirabe.com/ryokin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="困りごと総合商社">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="都営住宅の家賃と介護施設の食費・居住費のめやす｜料金のめやす">
+<meta property="og:description" content="都営住宅の使用料を間取りごとに（{{TOEI_ASOF}}の{{TOEI_N}}住宅）、特養・老健の食費と居住費を所得の段階ごとに、公式の資料から表にしました。">
+<meta property="og:url" content="https://akishirabe.com/ryokin/">
+<meta property="og:image" content="https://akishirabe.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "困りごと総合商社", "item": "https://akishirabe.com/"}, {"@type": "ListItem", "position": 2, "name": "料金のめやす", "item": "https://akishirabe.com/ryokin/"}]}</script>
+<link rel="stylesheet" href="../style.css?v=7">
+<link rel="stylesheet" href="ryokin.css?v=1">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">料金のめやす</a>
+    <nav class="site-nav" aria-label="サイト内">
+      <a href="../">困りごと総合商社</a>
+      <a href="#toei">都営住宅の家賃</a>
+      <a href="#care">介護施設の食費・居住費</a>
+      <a href="../kouei/">公営住宅 倍率くらべ</a>
+      <a href="../tokuyo/">特養マップ</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="badges"><span class="badge solid">公的データのみ</span></div>
+  <h1>料金のめやす</h1>
+  <p class="lead">公営住宅の家賃と、介護施設の食費・居住費を、公式の資料から表にしました。</p>
+</section>
+
+<section class="wrap section" id="toei">
+  <h2 class="sec">都営住宅の家賃（間取りごと・月額）</h2>
+  <p class="q-sub">{{TOEI_ASOF}}の{{TOEI_N}}住宅の使用料です。家賃は世帯の所得で決まり、太字は真ん中の額（円）、下は安い所〜高い所です。</p>
+  <div class="tblw"><table class="rt">
+    <thead><tr><th>間取り</th><th>所得がいちばん低い区分</th><th>いちばん高い区分</th></tr></thead>
+    <tbody>
+{{TOEI_ROWS}}
+    </tbody>
+  </table></div>
+  <details class="fold"><summary>{{TOEI_N}}住宅をすべて見る（安い順）</summary>
+    <div class="tblw"><table class="rt">
+      <thead><tr><th>住宅</th><th>間取り</th><th>使用料（円）</th></tr></thead>
+      <tbody>{{TOEI_EACH}}</tbody>
+    </table></div>
+  </details>
+  <p class="src">出典: <a href="{{TOEI_URL}}" rel="noopener">東京都住宅供給公社「募集住宅一覧」</a>（<a href="{{TOEI_PAGE}}" rel="noopener">毎月募集</a>）</p>
+</section>
+
+<section class="wrap section" id="care">
+  <h2 class="sec">介護施設の食費・居住費（1日・令和8年8月から）</h2>
+  <p class="q-sub">特養・老健・ショートステイで、介護の費用（1〜3割）とは別にかかる額です。住民税がかからない世帯は「段階」に応じて安くなり、それ以外の方は施設との契約の額（基準費用額がめやす）です。</p>
+  <div class="tblw"><table class="rt">
+    <thead><tr>{{CARE_HEAD}}</tr></thead>
+    <tbody>
+{{CARE_ROWS}}
+    </tbody>
+  </table></div>
+  <p class="sum">基準費用額で30日なら、ユニット型個室は <b>{{MONTH_UNIT}}円</b>、特養の多床室は <b>{{MONTH_TAKO}}円</b>（食費と居住費だけ）。</p>
+  <p class="src">出典: <a href="{{CARE_URL}}" rel="noopener">厚生労働省「介護保険最新情報 Vol.1506」</a>（老健・介護医療院の多床室は資料を見てください）</p>
+</section>
+</main>
+<footer class="wrap site-footer">
+  <div style="margin-top:8px">公式の資料を読み、加工して作成しています。掲載元が作成・監修したものではありません。</div>
+  <div style="margin-top:8px"><a href="../">困りごと総合商社</a> ・ <a href="../about.html">このサイトについて</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.tblw { overflow-x: auto; margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.rt { width: 100%; border-collapse: collapse; font-size: 15px; }
+.rt th, .rt td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.rt th:first-child, .rt td:first-child { text-align: left; white-space: normal; }
+.rt thead th { font-size: 12px; color: var(--sub); background: var(--soft); white-space: normal; }
+.rt tbody tr:last-child th, .rt tbody tr:last-child td { border-bottom: 0; }
+.rt small { display: block; font-size: 12px; font-weight: 400; color: var(--mute); }
+.fold { margin-top: 10px; }
+.fold summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.sum { margin: 12px 0 0; font-size: 15px; }
+.src { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
+.rt b { font-size: 17px; }
+@media (max-width: 480px) {
+  .rt { font-size: 14px; }
+  .rt th, .rt td { padding: 9px 7px; }
+  .rt tbody th { min-width: 7em; }
+}

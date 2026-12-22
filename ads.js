@@ -22,12 +22,28 @@
     }
     box.hidden = false;
   }
+  // data-in="list" の枠は、結果の一覧（#list）の3件目の後に1行ぶん入れる（2026-12-22 ユーザー指示「目立たなすぎず、出しすぎず」）。
+  // 一覧は絞り込みのたびに描き直されるので、そのたびに入れ直す。3件以下なら、もとの場所（一覧の後）に置く
+  function place() {
+    var list = box.getAttribute('data-in') && document.getElementById(box.getAttribute('data-in'));
+    if (!list || !window.MutationObserver) return;
+    var home = document.createComment('pr'); box.parentNode.insertBefore(home, box);
+    var put = function () {
+      var c = [].filter.call(list.children, function (e) { return e !== box; });
+      if (c.length > 3) {
+        if (box.parentNode !== list || box.previousElementSibling !== c[2]) { box.classList.add('in-list'); list.insertBefore(box, c[3]); }
+      } else if (box.parentNode === list || box.previousSibling !== home) { box.classList.remove('in-list'); home.parentNode.insertBefore(box, home.nextSibling); }
+    };
+    new MutationObserver(put).observe(list, { childList: true });
+    put();
+  }
   fetch(new URL('ads.json', me)).then(function (r) { return r.json(); }).then(function (d) {
     A = d[box.getAttribute('data-ad')];
     if (!A) return;
     A.items = A.items.filter(function (x) { return ok(x.url); });
     if (!A.items.length) return;
     show();
+    place();
     document.addEventListener('change', function () { setTimeout(show, 0); });
     window.addEventListener('hashchange', show);
   }).catch(function () {});
