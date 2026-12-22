@@ -1,9 +1,9 @@
 {
- "asof": "2026-12-01",
- "cities": 2,
- "facilities": 1783,
- "open": 1004,
- "accept": 4301,
+ "asof": "2026-12-11",
+ "cities": 6,
+ "facilities": 2491,
+ "open": 1472,
+ "accept": 7602,
  "wait": 24484,
  "by_city": [
   {
@@ -17,6 +17,30 @@
    "asof": "2026-12-01",
    "facilities": 540,
    "accept": 1674
+  },
+  {
+   "city": "堺市",
+   "asof": "2026-12-01",
+   "facilities": 269,
+   "accept": 352
+  },
+  {
+   "city": "杉並区",
+   "asof": "2026-10-30",
+   "facilities": 233,
+   "accept": 1257
+  },
+  {
+   "city": "目黒区",
+   "asof": "2026-11-20",
+   "facilities": 112,
+   "accept": 914
+  },
+  {
+   "city": "中央区",
+   "asof": "2026-12-11",
+   "facilities": 94,
+   "accept": 778
   }
  ],
  "pages": [
@@ -159,6 +183,86 @@
    "ward": "さいたま市岩槻区",
    "url": "hoikuen/saitama/iwatsuki/",
    "n": 26
+  },
+  {
+   "ward": "堺市堺区",
+   "url": "hoikuen/sakai/sakai/",
+   "n": 53
+  },
+  {
+   "ward": "堺市中区",
+   "url": "hoikuen/sakai/naka/",
+   "n": 34
+  },
+  {
+   "ward": "堺市東区",
+   "url": "hoikuen/sakai/higashi/",
+   "n": 24
+  },
+  {
+   "ward": "堺市西区",
+   "url": "hoikuen/sakai/nishi/",
+   "n": 44
+  },
+  {
+   "ward": "堺市南区",
+   "url": "hoikuen/sakai/minami/",
+   "n": 37
+  },
+  {
+   "ward": "堺市北区",
+   "url": "hoikuen/sakai/kita/",
+   "n": 70
+  },
+  {
+   "ward": "堺市美原区",
+   "url": "hoikuen/sakai/mihara/",
+   "n": 7
+  },
+  {
+   "ward": "杉並区（梅里・高円寺北・高円寺南・堀ノ内・和田）",
+   "url": "hoikuen/suginami/koenji/",
+   "n": 35
+  },
+  {
+   "ward": "杉並区（阿佐谷北・阿佐谷南・成田西・成田東・松ノ木）",
+   "url": "hoikuen/suginami/asagaya/",
+   "n": 35
+  },
+  {
+   "ward": "杉並区（井草・今川・上井草・清水・下井草・桃井）",
+   "url": "hoikuen/suginami/igusa/",
+   "n": 31
+  },
+  {
+   "ward": "杉並区（荻窪・本天沼・天沼・南荻窪）",
+   "url": "hoikuen/suginami/ogikubo/",
+   "n": 26
+  },
+  {
+   "ward": "杉並区（上荻・松庵・善福寺・西荻北・西荻南）",
+   "url": "hoikuen/suginami/nishiogi/",
+   "n": 35
+  },
+  {
+   "ward": "杉並区（上高井戸・久我山・下高井戸・高井戸西・高井戸東・宮前）",
+   "url": "hoikuen/suginami/takaido/",
+   "n": 29
+  },
+  {
+   "ward": "杉並区（和泉・永福・大宮・浜田山・方南）",
+   "url": "hoikuen/suginami/eifuku/",
+   "n": 42
+  },
+  {
+   "ward": "目黒区",
+   "url": "hoikuen/meguro/all/",
+   "n": 112
+  },
+  {
+   "ward": "中央区",
+   "url": "hoikuen/chuo/all/",
+   "n": 94
   }
  ]
 }
