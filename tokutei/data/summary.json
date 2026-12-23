@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-16",
  "cities": [
   {
    "key": "kitamoto",
@@ -14,10 +14,46 @@
    "key": "tomakomai",
    "city": "苫小牧市",
    "pref": "北海道",
-   "asof": "2026-12-07",
-   "rows": 7,
-   "open": 2,
+   "asof": "2026-12-11",
+   "rows": 9,
+   "open": 3,
    "aki": null
+  },
+  {
+   "key": "ushiku",
+   "city": "牛久市",
+   "pref": "茨城県",
+   "asof": "2026-12-01",
+   "rows": 2,
+   "open": 2,
+   "aki": 4
+  },
+  {
+   "key": "sanda",
+   "city": "三田市",
+   "pref": "兵庫県",
+   "asof": "2026-12-10",
+   "rows": 1,
+   "open": 0,
+   "aki": null
+  },
+  {
+   "key": "kure",
+   "city": "呉市",
+   "pref": "広島県",
+   "asof": "2026-12-16",
+   "rows": 6,
+   "open": 0,
+   "aki": 0
+  },
+  {
+   "key": "iizuka",
+   "city": "飯塚市",
+   "pref": "福岡県",
+   "asof": "2026-09-30",
+   "rows": 2,
+   "open": 2,
+   "aki": 5
   }
  ]
 }

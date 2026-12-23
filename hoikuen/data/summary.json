@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-11",
- "cities": 10,
- "facilities": 3694,
- "open": 2116,
- "accept": 11772,
+ "cities": 17,
+ "facilities": 4604,
+ "open": 2793,
+ "accept": 15663,
  "wait": 24484,
  "by_city": [
   {
@@ -65,6 +65,48 @@
    "asof": "2026-11-19",
    "facilities": 110,
    "accept": 1454
+  },
+  {
+   "city": "豊島区",
+   "asof": "2026-11-18",
+   "facilities": 97,
+   "accept": 542
+  },
+  {
+   "city": "東京都北区",
+   "asof": "2026-11-20",
+   "facilities": 122,
+   "accept": 739
+  },
+  {
+   "city": "墨田区",
+   "asof": "2026-12-01",
+   "facilities": 98,
+   "accept": 553
+  },
+  {
+   "city": "台東区",
+   "asof": "2026-11-20",
+   "facilities": 65,
+   "accept": 392
+  },
+  {
+   "city": "江戸川区",
+   "asof": "2026-12-01",
+   "facilities": 193,
+   "accept": 348
+  },
+  {
+   "city": "足立区",
+   "asof": "2026-11-27",
+   "facilities": 185,
+   "accept": 930
+  },
+  {
+   "city": "葛飾区",
+   "asof": "2026-11-25",
+   "facilities": 150,
+   "accept": 387
   }
  ],
  "pages": [
@@ -407,6 +449,136 @@
    "ward": "港区芝浦港南地区",
    "url": "hoikuen/minato/shibaura/",
    "n": 27
+  },
+  {
+   "ward": "豊島区",
+   "url": "hoikuen/toshima/all/",
+   "n": 97
+  },
+  {
+   "ward": "東京都北区",
+   "url": "hoikuen/kita/all/",
+   "n": 122
+  },
+  {
+   "ward": "墨田区",
+   "url": "hoikuen/sumida/all/",
+   "n": 98
+  },
+  {
+   "ward": "台東区",
+   "url": "hoikuen/taito/all/",
+   "n": 65
+  },
+  {
+   "ward": "江戸川区（小松川地区）",
+   "url": "hoikuen/edogawa/komatsugawa/",
+   "n": 18
+  },
+  {
+   "ward": "江戸川区（小岩地区）",
+   "url": "hoikuen/edogawa/koiwa/",
+   "n": 27
+  },
+  {
+   "ward": "江戸川区（中央地区）",
+   "url": "hoikuen/edogawa/chuo/",
+   "n": 36
+  },
+  {
+   "ward": "江戸川区（鹿骨地区）",
+   "url": "hoikuen/edogawa/shishibone/",
+   "n": 13
+  },
+  {
+   "ward": "江戸川区（東部地区）",
+   "url": "hoikuen/edogawa/tobu/",
+   "n": 24
+  },
+  {
+   "ward": "江戸川区（船堀地区）",
+   "url": "hoikuen/edogawa/funabori/",
+   "n": 15
+  },
+  {
+   "ward": "江戸川区（葛西地区①）",
+   "url": "hoikuen/edogawa/kasai1/",
+   "n": 24
+  },
+  {
+   "ward": "江戸川区（葛西地区②）",
+   "url": "hoikuen/edogawa/kasai2/",
+   "n": 36
+  },
+  {
+   "ward": "足立区（千住地域）",
+   "url": "hoikuen/adachi/senju/",
+   "n": 25
+  },
+  {
+   "ward": "足立区（江北・興野・本木地域）",
+   "url": "hoikuen/adachi/kohoku/",
+   "n": 28
+  },
+  {
+   "ward": "足立区（梅田・中央本町地域）",
+   "url": "hoikuen/adachi/umeda/",
+   "n": 31
+  },
+  {
+   "ward": "足立区（綾瀬・佐野地域）",
+   "url": "hoikuen/adachi/ayase/",
+   "n": 38
+  },
+  {
+   "ward": "足立区（保塚・六町・花畑・保木間・竹の塚地域）",
+   "url": "hoikuen/adachi/takenotsuka/",
+   "n": 35
+  },
+  {
+   "ward": "足立区（伊興・西新井・鹿浜・舎人地域）",
+   "url": "hoikuen/adachi/nishiarai/",
+   "n": 28
+  },
+  {
+   "ward": "葛飾区（水元）",
+   "url": "hoikuen/katsushika/mizumoto/",
+   "n": 14
+  },
+  {
+   "ward": "葛飾区（金町・東金町）",
+   "url": "hoikuen/katsushika/kanamachi/",
+   "n": 19
+  },
+  {
+   "ward": "葛飾区（新宿・柴又）",
+   "url": "hoikuen/katsushika/niijuku/",
+   "n": 10
+  },
+  {
+   "ward": "葛飾区（高砂・鎌倉）",
+   "url": "hoikuen/katsushika/takasago/",
+   "n": 15
+  },
+  {
+   "ward": "葛飾区（亀有・白鳥）",
+   "url": "hoikuen/katsushika/kameari/",
+   "n": 19
+  },
+  {
+   "ward": "葛飾区（四つ木・堀切）",
+   "url": "hoikuen/katsushika/yotsugi/",
+   "n": 19
+  },
+  {
+   "ward": "葛飾区（立石・青戸・東四つ木）",
+   "url": "hoikuen/katsushika/tateishi/",
+   "n": 25
+  },
+  {
+   "ward": "葛飾区（新小岩・奥戸）",
+   "url": "hoikuen/katsushika/shinkoiwa/",
+   "n": 29
   }
  ]
 }

@@ -1,0 +1,50 @@
+{
+ "asof": "2026-12-16",
+ "cities": [
+  {
+   "key": "oita",
+   "city": "大分市",
+   "pref": "大分県",
+   "asof": "2026-11-30",
+   "rows": 3,
+   "open": 1,
+   "aki": 2
+  },
+  {
+   "key": "kure",
+   "city": "呉市",
+   "pref": "広島県",
+   "asof": "2026-12-16",
+   "rows": 5,
+   "open": 3,
+   "aki": null
+  },
+  {
+   "key": "sanda",
+   "city": "三田市",
+   "pref": "兵庫県",
+   "asof": "2026-12-10",
+   "rows": 1,
+   "open": 0,
+   "aki": 0
+  },
+  {
+   "key": "fuji",
+   "city": "富士市",
+   "pref": "静岡県",
+   "asof": "2026-12-01",
+   "rows": 1,
+   "open": 1,
+   "aki": 1
+  },
+  {
+   "key": "tomakomai",
+   "city": "苫小牧市",
+   "pref": "北海道",
+   "asof": "2026-12-07",
+   "rows": 3,
+   "open": 0,
+   "aki": null
+  }
+ ]
+}
