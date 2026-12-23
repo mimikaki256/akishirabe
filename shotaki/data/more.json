@@ -1,0 +1,101 @@
+[
+ {
+  "key": "togane",
+  "city": "東金市",
+  "pref": "千葉県",
+  "asof": "2026-12-01",
+  "rows": 5,
+  "open": 5,
+  "aki": 29
+ },
+ {
+  "key": "tachikawa",
+  "city": "立川市",
+  "pref": "東京都",
+  "asof": "2026-12-01",
+  "rows": 7,
+  "open": 5,
+  "aki": 31
+ },
+ {
+  "key": "tomakomai",
+  "city": "苫小牧市",
+  "pref": "北海道",
+  "asof": "2026-12-11",
+  "rows": 5,
+  "open": 1,
+  "aki": null
+ },
+ {
+  "key": "oami",
+  "city": "大網白里市",
+  "pref": "千葉県",
+  "asof": "2026-11-30",
+  "rows": 5,
+  "open": 4,
+  "aki": null
+ },
+ {
+  "key": "isesaki",
+  "city": "伊勢崎市",
+  "pref": "群馬県",
+  "asof": "2026-12-01",
+  "rows": 10,
+  "open": 10,
+  "aki": 66
+ },
+ {
+  "key": "iizuka",
+  "city": "飯塚市",
+  "pref": "福岡県",
+  "asof": "2026-09-30",
+  "rows": 7,
+  "open": 7,
+  "aki": 48
+ },
+ {
+  "key": "hikari",
+  "city": "光市",
+  "pref": "山口県",
+  "asof": "2026-12-01",
+  "rows": 7,
+  "open": 6,
+  "aki": 44
+ },
+ {
+  "key": "fujioka",
+  "city": "藤岡市",
+  "pref": "群馬県",
+  "asof": "2026-12-16",
+  "rows": 3,
+  "open": 1,
+  "aki": 9
+ },
+ {
+  "key": "seki",
+  "city": "関市",
+  "pref": "岐阜県",
+  "asof": "2026-12-01",
+  "rows": 3,
+  "open": 3,
+  "aki": 37
+ },
+ {
+  "key": "setagaya",
+  "city": "世田谷区",
+  "pref": "東京都",
+  "asof": "2026-11-10",
+  "rows": 25,
+  "open": 23,
+  "aki": 199
+ },
+ {
+  "key": "kure",
+  "city": "呉市",
+  "pref": "広島県",
+  "asof": "2026-12-16",
+  "rows": 6,
+  "open": 3,
+  "aki": 19
+ }
+]

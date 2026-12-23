@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ショートステイとデイサービスの1日の費用（要介護度・部屋ごと）｜料金のめやす</title>
+<meta name="description" content="ショートステイ（特養・老健）とデイサービス・デイケアの1日の自己負担（1割）を、要介護度と部屋の種類ごとに表にしました。食費・部屋代の額も。">
+<link rel="canonical" href="https://akishirabe.com/ryokin/short/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="困りごと総合商社">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ショートステイとデイサービスの1日の費用（要介護度・部屋ごと）｜料金のめやす">
+<meta property="og:description" content="ショートステイ（特養・老健）とデイサービス・デイケアの1日の自己負担（1割）を、要介護度と部屋の種類ごとに表にしました。食費・部屋代の額も。">
+<meta property="og:url" content="https://akishirabe.com/ryokin/short/">
+<meta property="og:image" content="https://akishirabe.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "困りごと総合商社", "item": "https://akishirabe.com/"}, {"@type": "ListItem", "position": 2, "name": "料金のめやす", "item": "https://akishirabe.com/ryokin/"}, {"@type": "ListItem", "position": 3, "name": "ショートステイとデイサービスの1日の費用", "item": "https://akishirabe.com/ryokin/short/"}]}</script>
+<link rel="stylesheet" href="../../style.css?v=7">
+<link rel="stylesheet" href="../ryokin.css?v=1">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../">料金のめやす</a>
+    <nav class="site-nav" aria-label="サイト内">
+      <a href="../../">困りごと総合商社</a>
+      <a href="../#care">介護施設の食費・居住費</a>
+      <a href="../kaigo/">在宅サービスの利用限度額</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="badges"><span class="badge solid">公的データのみ</span></div>
+  <h1>ショートステイとデイサービスの1日の費用</h1>
+  <p class="lead">介護サービス費の自己負担（1割の方）の1日のめやすです（円）。</p>
+</section>
+
+<section class="wrap section" id="seikatsu">
+  <h2 class="sec">ショートステイ（特養など福祉施設）</h2>
+  <p class="q-sub">短期入所生活介護。このほか食費1日{{SHOKUHI}}円と、部屋代1日{{HEYA_SE}}円（左の列から順に）がかかります。</p>
+  <div class="tblw"><table class="rt">
+    <thead><tr><th>要介護度</th><th>多床室</th><th>従来型個室</th><th>ユニット型個室</th></tr></thead>
+    <tbody>
+{{SE_ROWS}}
+    </tbody>
+  </table></div>
+</section>
+
+<section class="wrap section" id="ryoyo">
+  <h2 class="sec">ショートステイ（老健・病院など）</h2>
+  <p class="q-sub">短期入所療養介護。医師・看護師のいる施設です。食費1日{{SHOKUHI}}円と、部屋代1日{{HEYA_RY}}円が別にかかります。</p>
+  <div class="tblw"><table class="rt">
+    <thead><tr><th>要介護度</th><th>多床室</th><th>従来型個室</th><th>ユニット型個室</th></tr></thead>
+    <tbody>
+{{RY_ROWS}}
+    </tbody>
+  </table></div>
+  <p class="src">食費・部屋代は国が示す標準的な額で、施設ごとに違います。収入の少ない方は<a href="../gendo/">負担限度額認定</a>で安くなります。</p>
+</section>
+
+<section class="wrap section" id="day">
+  <h2 class="sec">デイサービス・デイケア（1日）</h2>
+  <p class="q-sub">送迎を含み、食費は別です。デイケア（通所リハビリ）は7〜8時間、ほかは8〜9時間使った日の額です。</p>
+  <div class="tblw"><table class="rt">
+    <thead><tr><th>要介護度</th><th>デイサービス</th><th>地域密着型（定員18人以下）</th><th>認知症対応型</th><th>デイケア</th></tr></thead>
+    <tbody>
+{{DAY_ROWS}}
+    </tbody>
+  </table></div>
+  <p class="src">金額は横浜市の例です（地域で少し違います）。出典: <a href="{{SS_URL}}" rel="noopener">横浜市「介護保険総合案内パンフレット（ハートページ）」利用できるサービス</a>（{{SS_ASOF}}、<a href="{{SS_PAGE}}" rel="noopener">案内のページ</a>）</p>
+</section>
+</main>
+<footer class="wrap site-footer">
+  <div style="margin-top:8px">公式の資料を読み、加工して作成しています。掲載元が作成・監修したものではありません。</div>
+  <div style="margin-top:8px"><a href="../../">困りごと総合商社</a> ・ <a href="../../about.html">このサイトについて</a> ・ <a href="../../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
+</footer>
+</body>
+</html>

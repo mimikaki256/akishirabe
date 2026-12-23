@@ -1,0 +1,23 @@
+{
+ "asof": "2026-12-07",
+ "cities": [
+  {
+   "key": "kitamoto",
+   "city": "北本市",
+   "pref": "埼玉県",
+   "asof": "2026-11-10",
+   "rows": 7,
+   "open": 5,
+   "aki": 31
+  },
+  {
+   "key": "tomakomai",
+   "city": "苫小牧市",
+   "pref": "北海道",
+   "asof": "2026-12-07",
+   "rows": 7,
+   "open": 2,
+   "aki": null
+  }
+ ]
+}

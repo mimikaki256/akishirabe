@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-11",
- "cities": 6,
- "facilities": 2491,
- "open": 1472,
- "accept": 7602,
+ "cities": 10,
+ "facilities": 3694,
+ "open": 2116,
+ "accept": 11772,
  "wait": 24484,
  "by_city": [
   {
@@ -25,6 +25,12 @@
    "accept": 352
   },
   {
+   "city": "大阪市",
+   "asof": "2026-12-01",
+   "facilities": 647,
+   "accept": 912
+  },
+  {
    "city": "杉並区",
    "asof": "2026-10-30",
    "facilities": 233,
@@ -41,6 +47,24 @@
    "asof": "2026-12-11",
    "facilities": 94,
    "accept": 778
+  },
+  {
+   "city": "板橋区",
+   "asof": "2026-12-01",
+   "facilities": 193,
+   "accept": 925
+  },
+  {
+   "city": "練馬区",
+   "asof": "2026-10-26",
+   "facilities": 253,
+   "accept": 879
+  },
+  {
+   "city": "港区",
+   "asof": "2026-11-19",
+   "facilities": 110,
+   "accept": 1454
   }
  ],
  "pages": [
@@ -220,6 +244,91 @@
    "n": 7
   },
   {
+   "ward": "大阪市北区",
+   "url": "hoikuen/osaka/kita/",
+   "n": 52
+  },
+  {
+   "ward": "大阪市都島区",
+   "url": "hoikuen/osaka/miyakojima/",
+   "n": 36
+  },
+  {
+   "ward": "大阪市福島区",
+   "url": "hoikuen/osaka/fukushima/",
+   "n": 37
+  },
+  {
+   "ward": "大阪市此花区",
+   "url": "hoikuen/osaka/konohana/",
+   "n": 23
+  },
+  {
+   "ward": "大阪市西区",
+   "url": "hoikuen/osaka/nishi/",
+   "n": 45
+  },
+  {
+   "ward": "大阪市港区",
+   "url": "hoikuen/osaka/minato/",
+   "n": 23
+  },
+  {
+   "ward": "大阪市天王寺区",
+   "url": "hoikuen/osaka/tennoji/",
+   "n": 38
+  },
+  {
+   "ward": "大阪市西淀川区",
+   "url": "hoikuen/osaka/nishiyodogawa/",
+   "n": 31
+  },
+  {
+   "ward": "大阪市淀川区",
+   "url": "hoikuen/osaka/yodogawa/",
+   "n": 59
+  },
+  {
+   "ward": "大阪市東成区",
+   "url": "hoikuen/osaka/higashinari/",
+   "n": 21
+  },
+  {
+   "ward": "大阪市生野区",
+   "url": "hoikuen/osaka/ikuno/",
+   "n": 38
+  },
+  {
+   "ward": "大阪市旭区",
+   "url": "hoikuen/osaka/asahi/",
+   "n": 26
+  },
+  {
+   "ward": "大阪市鶴見区",
+   "url": "hoikuen/osaka/tsurumi/",
+   "n": 45
+  },
+  {
+   "ward": "大阪市阿倍野区",
+   "url": "hoikuen/osaka/abeno/",
+   "n": 46
+  },
+  {
+   "ward": "大阪市住吉区",
+   "url": "hoikuen/osaka/sumiyoshi/",
+   "n": 49
+  },
+  {
+   "ward": "大阪市東住吉区",
+   "url": "hoikuen/osaka/higashisumiyoshi/",
+   "n": 35
+  },
+  {
+   "ward": "大阪市平野区",
+   "url": "hoikuen/osaka/hirano/",
+   "n": 43
+  },
+  {
    "ward": "杉並区（梅里・高円寺北・高円寺南・堀ノ内・和田）",
    "url": "hoikuen/suginami/koenji/",
    "n": 35
@@ -263,6 +372,41 @@
    "ward": "中央区",
    "url": "hoikuen/chuo/all/",
    "n": 94
+  },
+  {
+   "ward": "板橋区",
+   "url": "hoikuen/itabashi/all/",
+   "n": 193
+  },
+  {
+   "ward": "練馬区",
+   "url": "hoikuen/nerima/all/",
+   "n": 253
+  },
+  {
+   "ward": "港区芝地区",
+   "url": "hoikuen/minato/shiba/",
+   "n": 18
+  },
+  {
+   "ward": "港区麻布地区",
+   "url": "hoikuen/minato/azabu/",
+   "n": 23
+  },
+  {
+   "ward": "港区赤坂地区",
+   "url": "hoikuen/minato/akasaka/",
+   "n": 15
+  },
+  {
+   "ward": "港区高輪地区",
+   "url": "hoikuen/minato/takanawa/",
+   "n": 27
+  },
+  {
+   "ward": "港区芝浦港南地区",
+   "url": "hoikuen/minato/shibaura/",
+   "n": 27
   }
  ]
 }
