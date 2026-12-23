@@ -24,12 +24,13 @@
   }
 
   /* 施設のカード */
-  var cards = all(main, '.hk-card, .hd-card, .sk-card, .bj-card').map(function (el) {
+  var CARD = '.hk-card, .hd-card, .sk-card, .bj-card';
+  var cards = all(main, CARD).map(function (el) {
     var ages = all(el, '.hk-ages td').map(function (d) { return d.classList.contains('ok'); });
-    var days = all(el, '.hd-wk > span').map(function (d) { return /[○△℡]/.test(d.textContent); });
+    var days = all(el, '.hd-wk > span').map(function (d) { return d.matches('.s-o, .s-t, .s-l'); });
     var st = el.querySelector('.sk-st'), free = null;
     if (el.matches('.many, .few')) free = true; else if (el.matches('.none')) free = false;
-    else if (days.length) free = days.indexOf(true) >= 0;
+    else if (days.length && !st) free = days.indexOf(true) >= 0;
     else if (st && st.matches('.sk-ok, .sk-few')) free = true; else if (st && st.matches('.sk-ng')) free = false;
     return { el: el, text: norm(el.textContent), free: free, pick: ages.length === 6 ? ages : days.length === 7 ? days : null };
   });
@@ -60,6 +61,9 @@
       var busy = q || only || nth;
       kids.forEach(function (k) { if (k.dataset.g) { k.hidden = false; delete k.dataset.g; } });
       lists.forEach(function (l) { l.hidden = !!busy && !l.querySelector('li:not([hidden])'); });
+      if (busy) kids.forEach(function (k) {               // たたんだ一覧も、当てはまる施設がなければ隠す
+        if (k.tagName === 'DETAILS' && k.querySelector(CARD) && !k.querySelector('li:not([hidden])')) { k.hidden = true; k.dataset.g = '1'; }
+      });
       if (busy) blocks.forEach(function (b) {
         if (b.cards.length && !b.cards.some(function (c) { return c.on; })) b.els.forEach(function (k) { k.hidden = true; k.dataset.g = '1'; });
       });
