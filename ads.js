@@ -1,11 +1,11 @@
 // 広告（PR）の枠。ads.json の、ページの種類（data-ad）に広告が1件もないあいだは、何も表示しない
-// 広告の画像・文字・計測用の画像は、広告会社（A8.net）のコードのとおりに出す。大きさや文字を変えるのは規約で禁止されている
+// 広告の画像・文字・計測用の画像は、広告会社（A8.net・バリューコマース）のコードのとおりに出す。大きさや文字を変えるのは規約で禁止されている
 (function () {
   'use strict';
   var box = document.getElementById('pr'), me = document.currentScript.src, A = null, done = false;
   if (!box) return;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var ok = function (u) { return /^https:\/\/(\w+\.)*a8\.net\//.test(u || ''); };
+  var ok = function (u) { return /^https:\/\/(\w+\.)*(a8\.net|valuecommerce\.com)\//.test(u || ''); };
   function item(x) {
     var pic = ok(x.img), a = '<a href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank"' + (pic ? ' class="pic" aria-label="' + esc(x.name) + '（広告）"' : '') + '>';
     return '<li>' + a + (pic ? '<img border="0" width="' + (+x.w) + '" height="' + (+x.h) + '" alt="" src="' + esc(x.img) + '">' : esc(x.text)) + '</a>' +

@@ -1,7 +1,8 @@
 {
- "_説明": "PR枠に出す広告。items が空のページには、広告枠を表示しない。A8.net のコードから url（リンク）、img・w・h（画像と大きさ。文字の広告なら text）、count（1×1の計測用の画像）を、変えずに写す。name と note は、広告の下に出すこのサイトの説明。off は、選んでいるあいだ広告を出さない自治体",
+ "_説明": "PR枠に出す広告。items が空のページには、広告枠を表示しない。A8.net・バリューコマースのコードから url（リンク）、img・w・h（画像と大きさ。文字の広告なら text）、count（1×1の計測用の画像）を、変えずに写す。name と note は、広告の下に出すこのサイトの説明。off は、選んでいるあいだ広告を出さない自治体",
  "tokuyo": {"title": "特養の待ちが長いときの、ほかの選択肢", "note": "", "items": []},
- "gakudo": {"title": "お迎えのあとの、夕食づくりを楽にする", "note": "", "items": [
+ "gakudo": {"title": "放課後の学びと、夕食づくりを楽にする", "note": "", "items": [
+  {"name": "Z会の通信教育", "note": "幼児から大学受験までの通信教育です。資料を取り寄せて、教材の内容や料金を確かめられます。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIWSJ+BYGHGQ+E0Q+C164Y", "text": "Ｚ会の通信教育　資料請求", "count": "https://www11.a8.net/0.gif?a8mat=4BIWSJ+BYGHGQ+E0Q+C164Y"},
   {"name": "Oisix（オイシックス）", "note": "野菜などの食材が自宅に届くサービスです。はじめての方向けの、おためしセットがあります。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+3O6BE2+3RK+2TV9LT", "img": "https://www22.a8.net/svt/bgt?aid=261216685222&wid=004&eno=01&mid=s00000000488017110000&mc=1", "w": 200, "h": 200, "count": "https://www10.a8.net/0.gif?a8mat=4BIS31+3O6BE2+3RK+2TV9LT"}
  ]},
  "sitter": {"title": "料理や掃除も、人や宅配に頼る", "note": "家事代行と食材の宅配は、シッターの補助の対象ではありません。", "off": ["世田谷区", "三鷹市", "狛江市", "小平市"], "items": [
