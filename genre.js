@@ -21,6 +21,7 @@
       g.appendChild(b); return b;
     });
     box.insertBefore(g, before);
+    return bs;
   }
 
   /* 施設のカード */
@@ -85,13 +86,24 @@
     if (rows.length < 7) return;
     var head = all(t, 'thead th').map(function (h) { return h.textContent; });
     if (!/^(市|区|都)/.test(head[0] || '')) return;
-    var ui = bar(t.parentNode, '市の名前でさがす', '例: ' + rows[0].cells[0].firstChild.textContent);
+    var ui = bar(t.parentNode, head[0] + 'の名前でさがす', '例: ' + rows[0].cells[0].firstChild.textContent);
     var run = function () {
       var q = norm(ui.input.value), n = 0;
       rows.forEach(function (r) { r.hidden = !!q && norm(r.cells[0].textContent).indexOf(q) < 0; if (!r.hidden) n++; });
       ui.count.textContent = !q ? '' : n ? n + '件が当てはまります' : 'この表にはまだない市です。市区町村の窓口にたずねてください';
     };
     ui.input.addEventListener('input', run);
+    if (t.hasAttribute('data-cols')) {                    // 職種を1つ選ぶと、その列を高い順に並べて目立たせる（スマホはその列だけにする）
+      var pick = chips(ui.box, ui.count, '職種をえらぶ（高い順）', ['すべて'].concat(head.slice(1)), function (o) {
+        var val = function (r) { var m = r.cells[o].textContent.match(/^([\d,]+)円/); return m ? +m[1].replace(/,/g, '') : -1; };
+        var list = rows.slice(); if (o) list.sort(function (a, b) { return val(b) - val(a); });
+        list.forEach(function (r) { body.appendChild(r); });
+        t.classList.toggle('one', o > 0);
+        rows.concat(Array.prototype.slice.call(t.tHead.rows)).forEach(function (r) { all(r, 'th, td').forEach(function (c, i) { c.classList.toggle('on', o > 0 && i === o); }); });
+      });
+      if (window.matchMedia('(max-width: 600px)').matches) pick[1].click();
+      return;
+    }
     for (var k = 1; k < head.length; k++) {                // 全部の行が「金額か無料」で始まる最初の列だけ並べ替えられる
       var v = rows.map(function (r) {
         var x = r.cells[k] ? r.cells[k].textContent.trim() : '', m = x.match(/^(?:上限\s*)?([\d,]+)円(?!\/|／|〜|～)/);
