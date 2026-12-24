@@ -30,3 +30,10 @@
 .area h2.sec + .hojo, .area h2.sec + .table-wrap { margin-top: 14px; }
 .hojo { max-width: 820px; } .hojo h3 { margin: 22px 0 8px; font-size: 16px; } .hojo .ans-btns { margin-top: 18px; } .hojo .fc-list b { text-align: right; } .hojo .fc-list li:first-child { border-top: 0; }
 .area h1 { word-break: auto-phrase; }
+/* スマホでは、列の多い表を1行ずつのカードにする */
+@media (max-width: 600px) {
+  .area table.cards-sp, .area table.cards-sp tbody, .area table.cards-sp tr { display: block; } .area table.cards-sp thead { display: none; }
+  .area table.cards-sp tr { padding: 12px 14px; border-bottom: 1px solid var(--line); } .area table.cards-sp tr:last-child { border-bottom: 0; }
+  .area table.cards-sp td, .area table.cards-sp td:first-child { display: block; padding: 3px 0; border: 0; text-align: left; white-space: normal; }
+  .area table.cards-sp td + td::before { content: attr(data-k); display: block; margin-top: 4px; font-size: 12.5px; font-weight: 400; color: var(--sub); }
+}

@@ -187,3 +187,7 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .fc-head .fc-name { flex: 1; min-width: 0; padding-top: 3px; overflow-wrap: anywhere; }
 .fc-web { flex: none; min-height: 36px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid var(--brand-line); border-radius: 999px; background: #fff; color: var(--brand-ink); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .fc-web:hover { background: var(--brand-soft); color: var(--brand-ink); }
+/* 見出し・ボタン・表の見出しが、最後の1文字だけ折れないようにする */
+h1, h2, h3, h4, th, summary, button, .btn, .logo, .fc-name, .area-jump a, .area-links a, .g-menu a { text-wrap: balance; }
+button, .btn { word-break: auto-phrase; overflow-wrap: anywhere; }
+td { text-wrap: pretty; }
