@@ -32,3 +32,4 @@
 }
 @media (max-width: 480px) { .rt-narrow tbody th { min-width: 0; } }
 @media (max-width: 480px) { .rt-tight th, .rt-tight td { padding-left: 5px; padding-right: 5px; } .rt-tight th[style] { min-width: 5em !important; } .rt-tight td[style] { min-width: 0 !important; } }
+@media (max-width: 480px) { .rt-narrow tbody th:first-child { white-space: nowrap; } }

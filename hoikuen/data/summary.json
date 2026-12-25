@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-25",
- "cities": 19,
- "facilities": 5138,
- "open": 3150,
- "accept": 17970,
+ "cities": 22,
+ "facilities": 5674,
+ "open": 3375,
+ "accept": 18426,
  "wait": 27445,
  "by_city": [
   {
@@ -119,6 +119,24 @@
    "asof": "2026-12-01",
    "facilities": 334,
    "accept": 1648
+  },
+  {
+   "city": "相模原市",
+   "asof": "2026-12-03",
+   "facilities": 225,
+   "accept": 456
+  },
+  {
+   "city": "長野市",
+   "asof": "2026-11-25",
+   "facilities": 100,
+   "accept": null
+  },
+  {
+   "city": "静岡市",
+   "asof": "2026-12-16",
+   "facilities": 211,
+   "accept": null
   }
  ],
  "pages": [
@@ -681,6 +699,41 @@
    "ward": "広島市佐伯区",
    "url": "hoikuen/hiroshima/saeki/",
    "n": 44
+  },
+  {
+   "ward": "相模原市緑区",
+   "url": "hoikuen/sagamihara/midori/",
+   "n": 59
+  },
+  {
+   "ward": "相模原市中央区",
+   "url": "hoikuen/sagamihara/chuo/",
+   "n": 79
+  },
+  {
+   "ward": "相模原市南区",
+   "url": "hoikuen/sagamihara/minami/",
+   "n": 87
+  },
+  {
+   "ward": "長野市",
+   "url": "hoikuen/nagano/all/",
+   "n": 100
+  },
+  {
+   "ward": "静岡市葵区",
+   "url": "hoikuen/shizuoka/aoi/",
+   "n": 84
+  },
+  {
+   "ward": "静岡市駿河区",
+   "url": "hoikuen/shizuoka/suruga/",
+   "n": 60
+  },
+  {
+   "ward": "静岡市清水区",
+   "url": "hoikuen/shizuoka/shimizu/",
+   "n": 67
   }
  ]
 }

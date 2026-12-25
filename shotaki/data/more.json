@@ -115,5 +115,86 @@
   "rows": 47,
   "open": 41,
   "aki": 155
+ },
+ {
+  "key": "takamatsu",
+  "city": "高松市",
+  "pref": "香川県",
+  "asof": "2026-12-01",
+  "rows": 10,
+  "open": 5,
+  "aki": 45
+ },
+ {
+  "key": "fuji",
+  "city": "富士市",
+  "pref": "静岡県",
+  "asof": "2026-12-01",
+  "rows": 22,
+  "open": 20,
+  "aki": 150
+ },
+ {
+  "key": "kitami",
+  "city": "北見市",
+  "pref": "北海道",
+  "asof": "2026-11-30",
+  "rows": 9,
+  "open": 6,
+  "aki": 35
+ },
+ {
+  "key": "koganei",
+  "city": "小金井市",
+  "pref": "東京都",
+  "asof": "2026-11-30",
+  "rows": 3,
+  "open": 3,
+  "aki": 13
+ },
+ {
+  "key": "murakami",
+  "city": "村上市",
+  "pref": "新潟県",
+  "asof": "2026-12-01",
+  "rows": 4,
+  "open": 1,
+  "aki": 6
+ },
+ {
+  "key": "chofu",
+  "city": "調布市",
+  "pref": "東京都",
+  "asof": "2026-12-18",
+  "rows": 3,
+  "open": 2,
+  "aki": 2
+ },
+ {
+  "key": "kasukabe",
+  "city": "春日部市",
+  "pref": "埼玉県",
+  "asof": "2026-12-01",
+  "rows": 5,
+  "open": 5,
+  "aki": 23
+ },
+ {
+  "key": "chigasaki",
+  "city": "茅ヶ崎市",
+  "pref": "神奈川県",
+  "asof": "2026-12-01",
+  "rows": 10,
+  "open": 10,
+  "aki": 40
+ },
+ {
+  "key": "kagamino",
+  "city": "鏡野町",
+  "pref": "岡山県",
+  "asof": "2026-12-01",
+  "rows": 5,
+  "open": 5,
+  "aki": 23
  }
 ]

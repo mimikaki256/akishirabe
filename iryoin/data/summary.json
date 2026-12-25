@@ -74,6 +74,24 @@
    "aki": 11
   },
   {
+   "key": "wakayama",
+   "city": "和歌山市",
+   "pref": "和歌山県",
+   "asof": "2026-10-31",
+   "rows": 4,
+   "open": 0,
+   "aki": null
+  },
+  {
+   "key": "takamatsu",
+   "city": "高松市",
+   "pref": "香川県",
+   "asof": "2026-12-01",
+   "rows": 4,
+   "open": 2,
+   "aki": null
+  },
+  {
    "key": "tomakomai",
    "city": "苫小牧市",
    "pref": "北海道",

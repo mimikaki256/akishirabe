@@ -101,6 +101,24 @@
    "aki": 9
   },
   {
+   "key": "nishitokyo",
+   "city": "西東京市",
+   "pref": "東京都",
+   "asof": "2026-09-30",
+   "rows": 16,
+   "open": 3,
+   "aki": null
+  },
+  {
+   "key": "fuji",
+   "city": "富士市",
+   "pref": "静岡県",
+   "asof": "2026-12-01",
+   "rows": 11,
+   "open": 4,
+   "aki": 19
+  },
+  {
    "key": "tondabayashi",
    "city": "富田林市",
    "pref": "大阪府",
