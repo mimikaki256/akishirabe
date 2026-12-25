@@ -38,6 +38,42 @@
    "aki": 1
   },
   {
+   "key": "gifu",
+   "city": "岐阜市",
+   "pref": "岐阜県",
+   "asof": "2026-12-01",
+   "rows": 3,
+   "open": 3,
+   "aki": null
+  },
+  {
+   "key": "shirahama",
+   "city": "白浜町",
+   "pref": "和歌山県",
+   "asof": "2026-11-30",
+   "rows": 2,
+   "open": 2,
+   "aki": 9
+  },
+  {
+   "key": "okayama",
+   "city": "岡山市",
+   "pref": "岡山県",
+   "asof": "2026-11-30",
+   "rows": 5,
+   "open": 3,
+   "aki": 6
+  },
+  {
+   "key": "kurashiki",
+   "city": "倉敷市",
+   "pref": "岡山県",
+   "asof": "2026-12-01",
+   "rows": 4,
+   "open": 2,
+   "aki": 11
+  },
+  {
    "key": "tomakomai",
    "city": "苫小牧市",
    "pref": "北海道",

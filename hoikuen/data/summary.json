@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-25",
- "cities": 18,
- "facilities": 4804,
- "open": 2936,
- "accept": 16322,
- "wait": 24484,
+ "cities": 19,
+ "facilities": 5138,
+ "open": 3150,
+ "accept": 17970,
+ "wait": 27445,
  "by_city": [
   {
    "city": "横浜市",
@@ -113,6 +113,12 @@
    "asof": "2026-12-25",
    "facilities": 200,
    "accept": 649
+  },
+  {
+   "city": "広島市",
+   "asof": "2026-12-01",
+   "facilities": 334,
+   "accept": 1648
   }
  ],
  "pages": [
@@ -635,6 +641,46 @@
    "ward": "川口市鳩ヶ谷地区",
    "url": "hoikuen/kawaguchi/hatogaya/",
    "n": 26
+  },
+  {
+   "ward": "広島市中区",
+   "url": "hoikuen/hiroshima/naka/",
+   "n": 41
+  },
+  {
+   "ward": "広島市東区",
+   "url": "hoikuen/hiroshima/higashi/",
+   "n": 23
+  },
+  {
+   "ward": "広島市南区",
+   "url": "hoikuen/hiroshima/minami/",
+   "n": 38
+  },
+  {
+   "ward": "広島市西区",
+   "url": "hoikuen/hiroshima/nishi/",
+   "n": 62
+  },
+  {
+   "ward": "広島市安佐南区",
+   "url": "hoikuen/hiroshima/asaminami/",
+   "n": 72
+  },
+  {
+   "ward": "広島市安佐北区",
+   "url": "hoikuen/hiroshima/asakita/",
+   "n": 33
+  },
+  {
+   "ward": "広島市安芸区",
+   "url": "hoikuen/hiroshima/aki/",
+   "n": 21
+  },
+  {
+   "ward": "広島市佐伯区",
+   "url": "hoikuen/hiroshima/saeki/",
+   "n": 44
   }
  ]
 }

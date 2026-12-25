@@ -97,5 +97,23 @@
   "rows": 6,
   "open": 3,
   "aki": 19
+ },
+ {
+  "key": "nagaoka",
+  "city": "長岡市",
+  "pref": "新潟県",
+  "asof": "2026-12-01",
+  "rows": 16,
+  "open": 15,
+  "aki": 49
+ },
+ {
+  "key": "kurashiki",
+  "city": "倉敷市",
+  "pref": "岡山県",
+  "asof": "2026-12-01",
+  "rows": 47,
+  "open": 41,
+  "aki": 155
  }
 ]

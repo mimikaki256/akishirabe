@@ -54,6 +54,60 @@
    "rows": 2,
    "open": 2,
    "aki": 5
+  },
+  {
+   "key": "okayama",
+   "city": "岡山市",
+   "pref": "岡山県",
+   "asof": "2026-11-30",
+   "rows": 44,
+   "open": 22,
+   "aki": null
+  },
+  {
+   "key": "kurashiki",
+   "city": "倉敷市",
+   "pref": "岡山県",
+   "asof": "2026-12-01",
+   "rows": 37,
+   "open": 26,
+   "aki": 154
+  },
+  {
+   "key": "otagunma",
+   "city": "太田市",
+   "pref": "群馬県",
+   "asof": "2026-12-01",
+   "rows": 10,
+   "open": 7,
+   "aki": 54
+  },
+  {
+   "key": "iwamizawa",
+   "city": "岩見沢市",
+   "pref": "北海道",
+   "asof": "2026-11-01",
+   "rows": 9,
+   "open": 9,
+   "aki": 48
+  },
+  {
+   "key": "akaiwa",
+   "city": "赤磐市",
+   "pref": "岡山県",
+   "asof": "2026-11-30",
+   "rows": 3,
+   "open": 1,
+   "aki": 9
+  },
+  {
+   "key": "tondabayashi",
+   "city": "富田林市",
+   "pref": "大阪府",
+   "asof": "2026-12-01",
+   "rows": 1,
+   "open": 1,
+   "aki": 3
   }
  ]
 }
