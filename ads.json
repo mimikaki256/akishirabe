@@ -9,11 +9,16 @@
   {"name": "CaSy（カジー）", "note": "掃除や料理を頼める家事代行です。頼めるのは、首都圏・大阪・兵庫・京都・福岡など14都府県の中の地域です（宮城・福井・愛知は掃除だけ）。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+1C873E+3CIM+BYT9D", "count": "https://www17.a8.net/0.gif?a8mat=4BIS31+1C873E+3CIM+BYT9D", "img": "https://www27.a8.net/svt/bgt?aid=261216685081&wid=004&eno=01&mid=s00000015619002010000&mc=1", "w": 300, "h": 250},
   {"name": "Oisix（オイシックス）", "note": "野菜などの食材が自宅に届くサービスです。はじめての方向けの、おためしセットがあります。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+3O6BE2+3RK+2TV9LT", "img": "https://www22.a8.net/svt/bgt?aid=261216685222&wid=004&eno=01&mid=s00000000488017110000&mc=1", "w": 200, "h": 200, "count": "https://www10.a8.net/0.gif?a8mat=4BIS31+3O6BE2+3RK+2TV9LT"}
  ]},
- "kaji": {"title": "補助がないとき・足りないときに、家事代行を頼む", "note": "ここから申し込んでも、自治体の補助の対象になるとは限りません。補助を使いたいときは、先に自治体へ確かめてください。", "off": ["東京都三鷹市"], "items": [
-  {"name": "CaSy（カジー）", "note": "掃除や料理を頼める家事代行です。頼めるのは、首都圏・大阪・兵庫・京都・福岡など14都府県の中の地域です（宮城・福井・愛知は掃除だけ）。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+1C873E+3CIM+BYT9D", "count": "https://www17.a8.net/0.gif?a8mat=4BIS31+1C873E+3CIM+BYT9D", "img": "https://www27.a8.net/svt/bgt?aid=261216685081&wid=004&eno=01&mid=s00000015619002010000&mc=1", "w": 300, "h": 250}
+ "kaji": {"title": "補助がないとき・足りないときに、家事代行や掃除を頼む", "note": "ここから申し込んでも、自治体の補助の対象になるとは限りません。補助を使いたいときは、先に自治体へ確かめてください。", "off": ["東京都三鷹市"], "items": [
+  {"name": "CaSy（カジー）", "note": "掃除や料理を頼める家事代行です。頼めるのは、首都圏・大阪・兵庫・京都・福岡など14都府県の中の地域です（宮城・福井・愛知は掃除だけ）。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+1C873E+3CIM+BYT9D", "count": "https://www17.a8.net/0.gif?a8mat=4BIS31+1C873E+3CIM+BYT9D", "img": "https://www27.a8.net/svt/bgt?aid=261216685081&wid=004&eno=01&mid=s00000015619002010000&mc=1", "w": 300, "h": 250},
+  {"name": "カジタクのハウスクリーニング", "note": "浴室・換気扇・エアコンなどの掃除を、1回から場所ごとに頼めます。ほぼ全国に対応し、料金は全国一律です。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+1F7D4A+4UCY+5YJRM", "text": "イオングループのカジタク", "count": "https://www15.a8.net/0.gif?a8mat=4BIS31+1F7D4A+4UCY+5YJRM"}
  ]},
- "caremane": {"title": "自宅での食事の用意を楽にする", "note": "市区町村によっては、見守りを兼ねた配食サービスもあります。ケアマネジャーか地域包括支援センターにもたずねてください。", "items": [
-  {"name": "タイヘイ ヘルシー御膳", "note": "エネルギーと塩分を調整した食事が、自宅に届くサービスです。食事の制限がある方は、先に主治医に相談してください。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+28DLRE+4OFW+67Z9T", "count": "https://www15.a8.net/0.gif?a8mat=4BIS31+28DLRE+4OFW+67Z9T", "img": "https://www23.a8.net/svt/bgt?aid=261216685135&wid=004&eno=01&mid=s00000021830001045000&mc=1", "w": 300, "h": 250}
+ "caremane": {"title": "自宅での食事の用意や、水まわりの掃除を楽にする", "note": "市区町村によっては、見守りを兼ねた配食サービスもあります。ケアマネジャーか地域包括支援センターにもたずねてください。", "items": [
+  {"name": "タイヘイ ヘルシー御膳", "note": "エネルギーと塩分を調整した食事が、自宅に届くサービスです。食事の制限がある方は、先に主治医に相談してください。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+28DLRE+4OFW+67Z9T", "count": "https://www15.a8.net/0.gif?a8mat=4BIS31+28DLRE+4OFW+67Z9T", "img": "https://www23.a8.net/svt/bgt?aid=261216685135&wid=004&eno=01&mid=s00000021830001045000&mc=1", "w": 300, "h": 250},
+  {"name": "カジタクのハウスクリーニング", "note": "浴室・換気扇・エアコンなどの掃除を、1回から場所ごとに頼めます。ほぼ全国に対応し、料金は全国一律です。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIS31+1F7D4A+4UCY+5YJRM", "text": "イオングループのカジタク", "count": "https://www15.a8.net/0.gif?a8mat=4BIS31+1F7D4A+4UCY+5YJRM"}
  ]},
- "kouei": {"title": "引っ越しが決まったら、費用をくらべる", "note": "", "items": []}
+ "kouei": {"title": "引っ越しが決まったら、費用をくらべる", "note": "", "items": [
+  {"name": "引越しポルタ", "note": "引越し業者選びと、電気・ガス・水道・ネットの手続きをまとめて頼めます。全国対応で、手数料は無料です（引越し代や、電気などの料金は別にかかります）。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIWSJ+BNQOKQ+5W8K+5YZ75", "count": "https://www18.a8.net/0.gif?a8mat=4BIWSJ+BNQOKQ+5W8K+5YZ75", "img": "https://www26.a8.net/svt/bgt?aid=261222787705&wid=004&eno=01&mid=s00000027506001003000&mc=1", "w": 300, "h": 250},
+  {"name": "引越しラクっとNAVI", "note": "担当者が電話で荷物の量を聞き、複数の引越し会社の見積もりを集めてくれます。見積もりは無料です。", "url": "https://px.a8.net/svt/ejp?a8mat=4BIWSJ+BOC46I+3CP0+5YJRM", "text": "【引越しラクっとNAVI】", "count": "https://www17.a8.net/0.gif?a8mat=4BIWSJ+BOC46I+3CP0+5YJRM"}
+ ]}
 }

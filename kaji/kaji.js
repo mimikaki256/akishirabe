@@ -4,7 +4,8 @@
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (n) { return Math.round(n).toLocaleString('ja-JP'); };
-  var safe = function (u) { return /^https?:\/\//.test(u || '') ? u : '#'; };
+  var TOPS = /^https:\/\/www\.(city\.fukuoka\.lg\.jp|nishi\.or\.jp)\/./;   // 規約により、リンク先を市のトップページにする市（scripts/toplink.py と同じ）
+  var safe = function (u) { u = u || ''; var t = TOPS.exec(u); return t ? 'https://www.' + t[1] + '/' : /^https?:\/\//.test(u) ? u : '#'; };
   var AGE = ['妊娠中', '0歳', '1歳', '2歳', '3歳〜小学校に入る前', '小学1年生', '小学2〜6年生'];
   var LABEL = { ok: '使えます', cond: '条件つきで使えます', no: '対象外です' }, O = { ok: 0, cond: 1, no: 2 };
   var DAY = ['平日だけ', '土曜も', '土日も'], HOME = ['', '家にいるときだけ', '家にいるときだけ（在宅の仕事中は不可）'];

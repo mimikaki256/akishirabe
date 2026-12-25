@@ -40,6 +40,14 @@
   "asof": "2026-12-01"
  },
  {
+  "key": "bungotakada",
+  "pref": "大分県",
+  "city": "豊後高田市",
+  "n": 5,
+  "open": 2,
+  "asof": "2026-11-30"
+ },
+ {
   "key": "yuzawa",
   "pref": "秋田県",
   "city": "湯沢市",

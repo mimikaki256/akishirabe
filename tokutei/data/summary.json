@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-23",
  "cities": [
   {
    "key": "kitamoto",
    "city": "北本市",
    "pref": "埼玉県",
-   "asof": "2026-11-10",
+   "asof": "2026-12-10",
    "rows": 7,
-   "open": 5,
-   "aki": 31
+   "open": 7,
+   "aki": 37
   },
   {
    "key": "tomakomai",
@@ -41,7 +41,7 @@
    "key": "kure",
    "city": "呉市",
    "pref": "広島県",
-   "asof": "2026-12-16",
+   "asof": "2026-12-23",
    "rows": 6,
    "open": 0,
    "aki": 0

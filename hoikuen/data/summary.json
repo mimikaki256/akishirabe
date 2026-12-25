@@ -1,9 +1,9 @@
 {
- "asof": "2026-12-11",
- "cities": 17,
- "facilities": 4604,
- "open": 2793,
- "accept": 15663,
+ "asof": "2026-12-25",
+ "cities": 18,
+ "facilities": 4804,
+ "open": 2936,
+ "accept": 16322,
  "wait": 24484,
  "by_city": [
   {
@@ -44,9 +44,9 @@
   },
   {
    "city": "中央区",
-   "asof": "2026-12-11",
+   "asof": "2026-12-25",
    "facilities": 94,
-   "accept": 778
+   "accept": 788
   },
   {
    "city": "板橋区",
@@ -107,6 +107,12 @@
    "asof": "2026-11-25",
    "facilities": 150,
    "accept": 387
+  },
+  {
+   "city": "川口市",
+   "asof": "2026-12-25",
+   "facilities": 200,
+   "accept": 649
   }
  ],
  "pages": [
@@ -579,6 +585,56 @@
    "ward": "葛飾区（新小岩・奥戸）",
    "url": "hoikuen/katsushika/shinkoiwa/",
    "n": 29
+  },
+  {
+   "ward": "川口市中央地区",
+   "url": "hoikuen/kawaguchi/chuo/",
+   "n": 29
+  },
+  {
+   "ward": "川口市横曽根地区",
+   "url": "hoikuen/kawaguchi/yokozone/",
+   "n": 25
+  },
+  {
+   "ward": "川口市青木地区",
+   "url": "hoikuen/kawaguchi/aoki/",
+   "n": 17
+  },
+  {
+   "ward": "川口市南平地区",
+   "url": "hoikuen/kawaguchi/minamidaira/",
+   "n": 17
+  },
+  {
+   "ward": "川口市新郷地区",
+   "url": "hoikuen/kawaguchi/shingo/",
+   "n": 6
+  },
+  {
+   "ward": "川口市神根地区",
+   "url": "hoikuen/kawaguchi/kamine/",
+   "n": 13
+  },
+  {
+   "ward": "川口市芝地区",
+   "url": "hoikuen/kawaguchi/shiba/",
+   "n": 20
+  },
+  {
+   "ward": "川口市安行地区",
+   "url": "hoikuen/kawaguchi/angyo/",
+   "n": 9
+  },
+  {
+   "ward": "川口市戸塚地区",
+   "url": "hoikuen/kawaguchi/totsuka/",
+   "n": 38
+  },
+  {
+   "ward": "川口市鳩ヶ谷地区",
+   "url": "hoikuen/kawaguchi/hatogaya/",
+   "n": 26
   }
  ]
 }
