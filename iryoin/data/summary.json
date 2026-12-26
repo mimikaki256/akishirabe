@@ -83,6 +83,24 @@
    "aki": null
   },
   {
+   "key": "nishitokyo",
+   "city": "西東京市",
+   "pref": "東京都",
+   "asof": "2026-09-30",
+   "rows": 1,
+   "open": 0,
+   "aki": null
+  },
+  {
+   "key": "saitama",
+   "city": "埼玉県",
+   "pref": "埼玉県",
+   "asof": "2026-11-30",
+   "rows": 18,
+   "open": 2,
+   "aki": null
+  },
+  {
    "key": "takamatsu",
    "city": "高松市",
    "pref": "香川県",

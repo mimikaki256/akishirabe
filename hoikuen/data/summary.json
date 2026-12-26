@@ -1,10 +1,10 @@
 {
  "asof": "2026-12-25",
- "cities": 22,
- "facilities": 5674,
- "open": 3375,
- "accept": 18426,
- "wait": 27445,
+ "cities": 26,
+ "facilities": 6172,
+ "open": 3605,
+ "accept": 19227,
+ "wait": 31864,
  "by_city": [
   {
    "city": "横浜市",
@@ -136,6 +136,30 @@
    "city": "静岡市",
    "asof": "2026-12-16",
    "facilities": 211,
+   "accept": null
+  },
+  {
+   "city": "柏市",
+   "asof": "2026-12-18",
+   "facilities": 123,
+   "accept": 215
+  },
+  {
+   "city": "千代田区",
+   "asof": "2026-11-09",
+   "facilities": 34,
+   "accept": 344
+  },
+  {
+   "city": "那覇市",
+   "asof": "2026-11-09",
+   "facilities": 121,
+   "accept": 242
+  },
+  {
+   "city": "鹿児島市",
+   "asof": "2026-12-24",
+   "facilities": 220,
    "accept": null
   }
  ],
@@ -734,6 +758,106 @@
    "ward": "静岡市清水区",
    "url": "hoikuen/shizuoka/shimizu/",
    "n": 67
+  },
+  {
+   "ward": "柏市",
+   "url": "hoikuen/kashiwa/all/",
+   "n": 123
+  },
+  {
+   "ward": "千代田区",
+   "url": "hoikuen/chiyoda/all/",
+   "n": 34
+  },
+  {
+   "ward": "那覇市（本庁）",
+   "url": "hoikuen/naha/honcho/",
+   "n": 36
+  },
+  {
+   "ward": "那覇市（真和志）",
+   "url": "hoikuen/naha/mawashi/",
+   "n": 39
+  },
+  {
+   "ward": "那覇市（首里）",
+   "url": "hoikuen/naha/shuri/",
+   "n": 21
+  },
+  {
+   "ward": "那覇市（小禄）",
+   "url": "hoikuen/naha/oroku/",
+   "n": 25
+  },
+  {
+   "ward": "鹿児島市（中央）",
+   "url": "hoikuen/kagoshima/chuo/",
+   "n": 12
+  },
+  {
+   "ward": "鹿児島市（上町）",
+   "url": "hoikuen/kagoshima/kanmachi/",
+   "n": 15
+  },
+  {
+   "ward": "鹿児島市（鴨池）",
+   "url": "hoikuen/kagoshima/kamoike/",
+   "n": 33
+  },
+  {
+   "ward": "鹿児島市（城西）",
+   "url": "hoikuen/kagoshima/josei/",
+   "n": 15
+  },
+  {
+   "ward": "鹿児島市（武・田上）",
+   "url": "hoikuen/kagoshima/take-tagami/",
+   "n": 18
+  },
+  {
+   "ward": "鹿児島市（谷山北部）",
+   "url": "hoikuen/kagoshima/taniyama-hokubu/",
+   "n": 30
+  },
+  {
+   "ward": "鹿児島市（谷山）",
+   "url": "hoikuen/kagoshima/taniyama/",
+   "n": 35
+  },
+  {
+   "ward": "鹿児島市（伊敷）",
+   "url": "hoikuen/kagoshima/ishiki/",
+   "n": 13
+  },
+  {
+   "ward": "鹿児島市（吉野）",
+   "url": "hoikuen/kagoshima/yoshino/",
+   "n": 23
+  },
+  {
+   "ward": "鹿児島市（桜島）",
+   "url": "hoikuen/kagoshima/sakurajima/",
+   "n": 1
+  },
+  {
+   "ward": "鹿児島市（吉田）",
+   "url": "hoikuen/kagoshima/yoshida/",
+   "n": 6
+  },
+  {
+   "ward": "鹿児島市（喜入）",
+   "url": "hoikuen/kagoshima/kiire/",
+   "n": 6
+  },
+  {
+   "ward": "鹿児島市（松元）",
+   "url": "hoikuen/kagoshima/matsumoto/",
+   "n": 11
+  },
+  {
+   "ward": "鹿児島市（郡山）",
+   "url": "hoikuen/kagoshima/koriyama/",
+   "n": 2
   }
  ]
 }

@@ -110,6 +110,26 @@
    "aki": null
   },
   {
+   "key": "minokamo",
+   "city": "美濃加茂市",
+   "pref": "岐阜県",
+   "asof": "2026-12-01",
+   "rows": 1,
+   "open": 0,
+   "aki": null,
+   "nopub": true
+  },
+  {
+   "key": "seki",
+   "city": "関市",
+   "pref": "岐阜県",
+   "asof": "2026-12-01",
+   "rows": 4,
+   "open": 0,
+   "aki": null,
+   "nopub": true
+  },
+  {
    "key": "fuji",
    "city": "富士市",
    "pref": "静岡県",
@@ -126,6 +146,15 @@
    "rows": 1,
    "open": 1,
    "aki": 3
+  },
+  {
+   "key": "kitami",
+   "city": "北見市",
+   "pref": "北海道",
+   "asof": "2026-11-30",
+   "rows": 7,
+   "open": 6,
+   "aki": 19
   }
  ]
 }
