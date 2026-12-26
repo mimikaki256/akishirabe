@@ -78,7 +78,7 @@
       (x.now.length > 3 ? '<details><summary>同じ回のほかの区分（' + (x.now.length - 3) + '件）</summary>' + lines(x.now.slice(3), only) + '</details>' : '') +
       (ord.length ? '<details><summary>前の募集の結果（' + ord.length + '回分）</summary><ul class="lines">' + ord.map(function (o) { return '<li><span>' + esc(m.rounds[o].label) + '</span><b>' + esc(result(old[o][0], old[o][1], only, old[o][2])) + '</b></li>'; }).join('') + '</ul></details>' : '') +
       (year ? '<div class="fc-meta">' + year + '</div>' : '') +
-      (free ? '' : '<div class="fc-actions"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(m.pref + ' ' + (h.wd || (m.muni === m.pref ? '' : m.muni)) + ' ' + h.nm + ' ' + m.kind) + '" target="_blank" rel="noopener">地図で見る</a></div>') + '</article>';
+      (free ? '' : '<div class="fc-actions"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=' + encodeURIComponent(m.pref + ' ' + (h.wd || (m.muni === m.pref ? '' : m.muni)) + ' ' + h.nm + ' ' + m.kind.replace(/[（・].*/, '')) + '" target="_blank" rel="noopener">地図で見る</a></div>') + '</article>';
   }
 
   function render() {
@@ -138,7 +138,7 @@
     }).join('');
     $('nMuni').textContent = D.munis.length; $('nHouse').textContent = fmt(D.rows.length);
     $('srcN').textContent = '（' + D.munis.length + '自治体）';
-    $('srcs').innerHTML = D.munis.map(function (x) { return '<div>' + esc(x.muni) + 'の' + esc(x.kind) + '：' + x.rounds.map(function (r) { return esc(r.label.replace('の募集', '')); }).join('、') + '。' + esc(x.note) + ' <a href="' + esc(safeUrl(x.page)) + '" target="_blank" rel="noopener">公表ページ</a></div>'; }).join('');
+    $('srcs').innerHTML = D.munis.map(function (x) { return '<div>' + esc(x.muni) + 'の' + esc(x.kind) + '：' + x.rounds.map(function (r) { return esc(r.label.replace('の募集', '')); }).join('、') + '。' + esc(x.note) + ' <a href="' + esc(safeUrl(x.page)) + '" target="_blank" rel="noopener">' + (x.src ? esc(x.src) + ' <img src="kanagawa.png" width="88" height="31" alt="" style="vertical-align:middle">' : '公表ページ') + '</a></div>'; }).join('');
   }
   function fromHash() { var h = new URLSearchParams(location.hash.slice(1)), k = h.get('m'), w = h.get('who'); S.key = M[k] ? k : ''; S.who = WHO[w] ? w : ''; S.q = h.get('q') || ''; $('q').value = S.q; }
   function change(f) { return function (e) { f(e); S.limit = PAGE; render(); }; }

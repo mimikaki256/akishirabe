@@ -155,6 +155,24 @@
    "rows": 7,
    "open": 6,
    "aki": 19
+  },
+  {
+   "key": "kitakyushu",
+   "city": "北九州市",
+   "pref": "福岡県",
+   "asof": "2026-04-01",
+   "rows": 25,
+   "open": 21,
+   "aki": null
+  },
+  {
+   "key": "kumamotoken",
+   "city": "熊本県",
+   "pref": "熊本県",
+   "asof": "2026-10-15",
+   "rows": 49,
+   "open": 30,
+   "aki": null
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-25",
- "cities": 26,
- "facilities": 6172,
- "open": 3605,
- "accept": 19227,
+ "cities": 72,
+ "facilities": 10785,
+ "open": 5729,
+ "accept": 22834,
  "wait": 31864,
  "by_city": [
   {
@@ -161,6 +161,282 @@
    "asof": "2026-12-24",
    "facilities": 220,
    "accept": null
+  },
+  {
+   "city": "岐阜市",
+   "asof": "2026-12-01",
+   "facilities": 87,
+   "accept": null
+  },
+  {
+   "city": "岡山市",
+   "asof": "2026-12-18",
+   "facilities": 203,
+   "accept": null
+  },
+  {
+   "city": "川崎市",
+   "asof": "2026-12-24",
+   "facilities": 570,
+   "accept": 1093
+  },
+  {
+   "city": "横須賀市",
+   "asof": "2026-12-01",
+   "facilities": 87,
+   "accept": 51
+  },
+  {
+   "city": "高松市",
+   "asof": "2026-12-01",
+   "facilities": 119,
+   "accept": null
+  },
+  {
+   "city": "久留米市",
+   "asof": "2026-12-03",
+   "facilities": 99,
+   "accept": null
+  },
+  {
+   "city": "宮崎市",
+   "asof": "2026-12-25",
+   "facilities": 152,
+   "accept": null
+  },
+  {
+   "city": "長崎市",
+   "asof": "2026-12-18",
+   "facilities": 126,
+   "accept": null
+  },
+  {
+   "city": "松山市",
+   "asof": "2026-11-10",
+   "facilities": 121,
+   "accept": 36
+  },
+  {
+   "city": "高知市",
+   "asof": "2026-12-09",
+   "facilities": 124,
+   "accept": 1092
+  },
+  {
+   "city": "一宮市",
+   "asof": "2026-12-01",
+   "facilities": 82,
+   "accept": 479
+  },
+  {
+   "city": "和歌山市",
+   "asof": "2026-12-01",
+   "facilities": 60,
+   "accept": null
+  },
+  {
+   "city": "佐世保市",
+   "asof": "2026-12-15",
+   "facilities": 97,
+   "accept": null
+  },
+  {
+   "city": "京都市",
+   "asof": "2026-12-01",
+   "facilities": 399,
+   "accept": null
+  },
+  {
+   "city": "仙台市",
+   "asof": "2026-12-16",
+   "facilities": 391,
+   "accept": 347
+  },
+  {
+   "city": "新潟市",
+   "asof": "2026-12-16",
+   "facilities": 273,
+   "accept": null
+  },
+  {
+   "city": "茨木市",
+   "asof": "2026-12-25",
+   "facilities": 93,
+   "accept": null
+  },
+  {
+   "city": "佐賀市",
+   "asof": "2026-12-01",
+   "facilities": 100,
+   "accept": null
+  },
+  {
+   "city": "宝塚市",
+   "asof": "2026-12-01",
+   "facilities": 41,
+   "accept": 114
+  },
+  {
+   "city": "茅ヶ崎市",
+   "asof": "2026-12-23",
+   "facilities": 88,
+   "accept": null
+  },
+  {
+   "city": "伊勢崎市",
+   "asof": "2026-12-01",
+   "facilities": 54,
+   "accept": null
+  },
+  {
+   "city": "宇部市",
+   "asof": "2026-12-10",
+   "facilities": 39,
+   "accept": null
+  },
+  {
+   "city": "青森市",
+   "asof": "2026-12-07",
+   "facilities": 111,
+   "accept": null
+  },
+  {
+   "city": "鎌倉市",
+   "asof": "2026-12-22",
+   "facilities": 50,
+   "accept": 62
+  },
+  {
+   "city": "草津市",
+   "asof": "2026-12-18",
+   "facilities": 64,
+   "accept": null
+  },
+  {
+   "city": "四日市市",
+   "asof": "2026-12-24",
+   "facilities": 87,
+   "accept": null
+  },
+  {
+   "city": "習志野市",
+   "asof": "2026-12-25",
+   "facilities": 47,
+   "accept": null
+  },
+  {
+   "city": "日立市",
+   "asof": "2026-12-14",
+   "facilities": 36,
+   "accept": null
+  },
+  {
+   "city": "周南市",
+   "asof": "2026-12-24",
+   "facilities": 32,
+   "accept": null
+  },
+  {
+   "city": "宇治市",
+   "asof": "2026-12-01",
+   "facilities": 30,
+   "accept": null
+  },
+  {
+   "city": "我孫子市",
+   "asof": "2026-12-24",
+   "facilities": 27,
+   "accept": null
+  },
+  {
+   "city": "鳥取市",
+   "asof": "2026-12-01",
+   "facilities": 64,
+   "accept": null
+  },
+  {
+   "city": "西東京市",
+   "asof": "2026-12-01",
+   "facilities": 65,
+   "accept": 59
+  },
+  {
+   "city": "東広島市",
+   "asof": "2026-12-08",
+   "facilities": 66,
+   "accept": null
+  },
+  {
+   "city": "昭島市",
+   "asof": "2026-12-01",
+   "facilities": 34,
+   "accept": 48
+  },
+  {
+   "city": "沖縄市",
+   "asof": "2026-12-01",
+   "facilities": 90,
+   "accept": 110
+  },
+  {
+   "city": "米子市",
+   "asof": "2026-12-23",
+   "facilities": 59,
+   "accept": 91
+  },
+  {
+   "city": "出雲市",
+   "asof": "2026-12-07",
+   "facilities": 57,
+   "accept": null
+  },
+  {
+   "city": "摂津市",
+   "asof": "2026-12-01",
+   "facilities": 32,
+   "accept": null
+  },
+  {
+   "city": "小松市",
+   "asof": "2026-12-25",
+   "facilities": 39,
+   "accept": null
+  },
+  {
+   "city": "亀岡市",
+   "asof": "2026-12-01",
+   "facilities": 23,
+   "accept": null
+  },
+  {
+   "city": "山口市",
+   "asof": "2026-12-22",
+   "facilities": 56,
+   "accept": null
+  },
+  {
+   "city": "成田市",
+   "asof": "2026-11-02",
+   "facilities": 44,
+   "accept": null
+  },
+  {
+   "city": "守山市",
+   "asof": "2026-12-23",
+   "facilities": 39,
+   "accept": null
+  },
+  {
+   "city": "鳥栖市",
+   "asof": "2026-12-04",
+   "facilities": 28,
+   "accept": null
+  },
+  {
+   "city": "東松山市",
+   "asof": "2026-12-16",
+   "facilities": 28,
+   "accept": 25
   }
  ],
  "pages": [
@@ -858,6 +1134,646 @@
    "ward": "鹿児島市（郡山）",
    "url": "hoikuen/kagoshima/koriyama/",
    "n": 2
+  },
+  {
+   "ward": "岐阜市（中央地区）",
+   "url": "hoikuen/gifu/chuo/",
+   "n": 20
+  },
+  {
+   "ward": "岐阜市（南東地区）",
+   "url": "hoikuen/gifu/nanto/",
+   "n": 12
+  },
+  {
+   "ward": "岐阜市（南西地区）",
+   "url": "hoikuen/gifu/nansei/",
+   "n": 23
+  },
+  {
+   "ward": "岐阜市（北西地区）",
+   "url": "hoikuen/gifu/hokusei/",
+   "n": 17
+  },
+  {
+   "ward": "岐阜市（北東地区）",
+   "url": "hoikuen/gifu/hokuto/",
+   "n": 15
+  },
+  {
+   "ward": "岡山市北区",
+   "url": "hoikuen/okayama/kita/",
+   "n": 95
+  },
+  {
+   "ward": "岡山市中区",
+   "url": "hoikuen/okayama/naka/",
+   "n": 33
+  },
+  {
+   "ward": "岡山市東区",
+   "url": "hoikuen/okayama/higashi/",
+   "n": 26
+  },
+  {
+   "ward": "岡山市南区",
+   "url": "hoikuen/okayama/minami/",
+   "n": 49
+  },
+  {
+   "ward": "川崎市川崎区",
+   "url": "hoikuen/kawasaki/kawasaki/",
+   "n": 69
+  },
+  {
+   "ward": "川崎市幸区",
+   "url": "hoikuen/kawasaki/saiwai/",
+   "n": 80
+  },
+  {
+   "ward": "川崎市中原区",
+   "url": "hoikuen/kawasaki/nakahara/",
+   "n": 122
+  },
+  {
+   "ward": "川崎市高津区",
+   "url": "hoikuen/kawasaki/takatsu/",
+   "n": 92
+  },
+  {
+   "ward": "川崎市宮前区",
+   "url": "hoikuen/kawasaki/miyamae/",
+   "n": 80
+  },
+  {
+   "ward": "川崎市多摩区",
+   "url": "hoikuen/kawasaki/tama/",
+   "n": 74
+  },
+  {
+   "ward": "川崎市麻生区",
+   "url": "hoikuen/kawasaki/asao/",
+   "n": 53
+  },
+  {
+   "ward": "横須賀市（追浜地区）",
+   "url": "hoikuen/yokosuka/oppama/",
+   "n": 8
+  },
+  {
+   "ward": "横須賀市（田浦地区）",
+   "url": "hoikuen/yokosuka/taura/",
+   "n": 6
+  },
+  {
+   "ward": "横須賀市（逸見地区）",
+   "url": "hoikuen/yokosuka/hemi/",
+   "n": 2
+  },
+  {
+   "ward": "横須賀市（本庁地区）",
+   "url": "hoikuen/yokosuka/honcho/",
+   "n": 20
+  },
+  {
+   "ward": "横須賀市（衣笠地区）",
+   "url": "hoikuen/yokosuka/kinugasa/",
+   "n": 8
+  },
+  {
+   "ward": "横須賀市（大津地区）",
+   "url": "hoikuen/yokosuka/otsu/",
+   "n": 11
+  },
+  {
+   "ward": "横須賀市（浦賀地区）",
+   "url": "hoikuen/yokosuka/uraga/",
+   "n": 4
+  },
+  {
+   "ward": "横須賀市（久里浜地区）",
+   "url": "hoikuen/yokosuka/kurihama/",
+   "n": 18
+  },
+  {
+   "ward": "横須賀市（北下浦地区）",
+   "url": "hoikuen/yokosuka/kitashitaura/",
+   "n": 3
+  },
+  {
+   "ward": "横須賀市（西地区）",
+   "url": "hoikuen/yokosuka/nishi/",
+   "n": 7
+  },
+  {
+   "ward": "高松市（都心）",
+   "url": "hoikuen/takamatsu/toshin/",
+   "n": 35
+  },
+  {
+   "ward": "高松市（中部）",
+   "url": "hoikuen/takamatsu/chubu/",
+   "n": 36
+  },
+  {
+   "ward": "高松市（東部北）",
+   "url": "hoikuen/takamatsu/tobu-kita/",
+   "n": 17
+  },
+  {
+   "ward": "高松市（東部南）",
+   "url": "hoikuen/takamatsu/tobu-minami/",
+   "n": 9
+  },
+  {
+   "ward": "高松市（西部北）",
+   "url": "hoikuen/takamatsu/seibu-kita/",
+   "n": 6
+  },
+  {
+   "ward": "高松市（西部南）",
+   "url": "hoikuen/takamatsu/seibu-minami/",
+   "n": 8
+  },
+  {
+   "ward": "高松市（南部）",
+   "url": "hoikuen/takamatsu/nanbu/",
+   "n": 8
+  },
+  {
+   "ward": "久留米市",
+   "url": "hoikuen/kurume/all/",
+   "n": 99
+  },
+  {
+   "ward": "宮崎市（中央東）",
+   "url": "hoikuen/miyazaki/chuo-higashi/",
+   "n": 9
+  },
+  {
+   "ward": "宮崎市（中央西）",
+   "url": "hoikuen/miyazaki/chuo-nishi/",
+   "n": 7
+  },
+  {
+   "ward": "宮崎市（小戸）",
+   "url": "hoikuen/miyazaki/odo/",
+   "n": 5
+  },
+  {
+   "ward": "宮崎市（大宮）",
+   "url": "hoikuen/miyazaki/omiya/",
+   "n": 8
+  },
+  {
+   "ward": "宮崎市（東大宮）",
+   "url": "hoikuen/miyazaki/higashi-omiya/",
+   "n": 8
+  },
+  {
+   "ward": "宮崎市（大淀）",
+   "url": "hoikuen/miyazaki/oyodo/",
+   "n": 8
+  },
+  {
+   "ward": "宮崎市（大塚）",
+   "url": "hoikuen/miyazaki/otsuka/",
+   "n": 7
+  },
+  {
+   "ward": "宮崎市（大塚台）",
+   "url": "hoikuen/miyazaki/otsukadai/",
+   "n": 3
+  },
+  {
+   "ward": "宮崎市（檍）",
+   "url": "hoikuen/miyazaki/aoki/",
+   "n": 13
+  },
+  {
+   "ward": "宮崎市（生目台）",
+   "url": "hoikuen/miyazaki/ikimedai/",
+   "n": 3
+  },
+  {
+   "ward": "宮崎市（小松台）",
+   "url": "hoikuen/miyazaki/komatsudai/",
+   "n": 1
+  },
+  {
+   "ward": "宮崎市（赤江）",
+   "url": "hoikuen/miyazaki/akae/",
+   "n": 13
+  },
+  {
+   "ward": "宮崎市（本郷）",
+   "url": "hoikuen/miyazaki/hongo/",
+   "n": 7
+  },
+  {
+   "ward": "宮崎市（木花）",
+   "url": "hoikuen/miyazaki/kibana/",
+   "n": 4
+  },
+  {
+   "ward": "宮崎市（青島）",
+   "url": "hoikuen/miyazaki/aoshima/",
+   "n": 2
+  },
+  {
+   "ward": "宮崎市（住吉）",
+   "url": "hoikuen/miyazaki/sumiyoshi/",
+   "n": 8
+  },
+  {
+   "ward": "宮崎市（生目）",
+   "url": "hoikuen/miyazaki/ikime/",
+   "n": 7
+  },
+  {
+   "ward": "宮崎市（北）",
+   "url": "hoikuen/miyazaki/kita/",
+   "n": 4
+  },
+  {
+   "ward": "宮崎市（佐土原）",
+   "url": "hoikuen/miyazaki/sadowara/",
+   "n": 11
+  },
+  {
+   "ward": "宮崎市（田野）",
+   "url": "hoikuen/miyazaki/tano/",
+   "n": 7
+  },
+  {
+   "ward": "宮崎市（高岡）",
+   "url": "hoikuen/miyazaki/takaoka/",
+   "n": 6
+  },
+  {
+   "ward": "宮崎市（清武）",
+   "url": "hoikuen/miyazaki/kiyotake/",
+   "n": 11
+  },
+  {
+   "ward": "長崎市（中央）",
+   "url": "hoikuen/nagasaki/chuo/",
+   "n": 26
+  },
+  {
+   "ward": "長崎市（西部）",
+   "url": "hoikuen/nagasaki/seibu/",
+   "n": 30
+  },
+  {
+   "ward": "長崎市（北部）",
+   "url": "hoikuen/nagasaki/hokubu/",
+   "n": 38
+  },
+  {
+   "ward": "長崎市（東部）",
+   "url": "hoikuen/nagasaki/tobu/",
+   "n": 13
+  },
+  {
+   "ward": "長崎市（南部）",
+   "url": "hoikuen/nagasaki/nanbu/",
+   "n": 19
+  },
+  {
+   "ward": "松山市（中心部）",
+   "url": "hoikuen/matsuyama/chushinbu/",
+   "n": 32
+  },
+  {
+   "ward": "松山市（北東部）",
+   "url": "hoikuen/matsuyama/hokutobu/",
+   "n": 6
+  },
+  {
+   "ward": "松山市（東部）",
+   "url": "hoikuen/matsuyama/tobu/",
+   "n": 19
+  },
+  {
+   "ward": "松山市（南部）",
+   "url": "hoikuen/matsuyama/nanbu/",
+   "n": 19
+  },
+  {
+   "ward": "松山市（西部）",
+   "url": "hoikuen/matsuyama/seibu/",
+   "n": 15
+  },
+  {
+   "ward": "松山市（北西部）",
+   "url": "hoikuen/matsuyama/hokuseibu/",
+   "n": 6
+  },
+  {
+   "ward": "松山市（北部）",
+   "url": "hoikuen/matsuyama/hokubu/",
+   "n": 13
+  },
+  {
+   "ward": "松山市（北条）",
+   "url": "hoikuen/matsuyama/hojo/",
+   "n": 10
+  },
+  {
+   "ward": "松山市（中島）",
+   "url": "hoikuen/matsuyama/nakajima/",
+   "n": 1
+  },
+  {
+   "ward": "高知市",
+   "url": "hoikuen/kochi/all/",
+   "n": 124
+  },
+  {
+   "ward": "一宮市",
+   "url": "hoikuen/ichinomiya/all/",
+   "n": 82
+  },
+  {
+   "ward": "和歌山市",
+   "url": "hoikuen/wakayama/all/",
+   "n": 60
+  },
+  {
+   "ward": "佐世保市",
+   "url": "hoikuen/sasebo/all/",
+   "n": 97
+  },
+  {
+   "ward": "京都市北区",
+   "url": "hoikuen/kyoto/kita/",
+   "n": 30
+  },
+  {
+   "ward": "京都市上京区",
+   "url": "hoikuen/kyoto/kamigyo/",
+   "n": 20
+  },
+  {
+   "ward": "京都市左京区",
+   "url": "hoikuen/kyoto/sakyo/",
+   "n": 48
+  },
+  {
+   "ward": "京都市中京区",
+   "url": "hoikuen/kyoto/nakagyo/",
+   "n": 30
+  },
+  {
+   "ward": "京都市東山区",
+   "url": "hoikuen/kyoto/higashiyama/",
+   "n": 8
+  },
+  {
+   "ward": "京都市山科区",
+   "url": "hoikuen/kyoto/yamashina/",
+   "n": 31
+  },
+  {
+   "ward": "京都市下京区",
+   "url": "hoikuen/kyoto/shimogyo/",
+   "n": 26
+  },
+  {
+   "ward": "京都市南区",
+   "url": "hoikuen/kyoto/minami/",
+   "n": 34
+  },
+  {
+   "ward": "京都市右京区",
+   "url": "hoikuen/kyoto/ukyo/",
+   "n": 55
+  },
+  {
+   "ward": "京都市西京区",
+   "url": "hoikuen/kyoto/nishikyo/",
+   "n": 48
+  },
+  {
+   "ward": "京都市伏見区",
+   "url": "hoikuen/kyoto/fushimi/",
+   "n": 69
+  },
+  {
+   "ward": "仙台市青葉区",
+   "url": "hoikuen/sendai/aoba/",
+   "n": 103
+  },
+  {
+   "ward": "仙台市宮城野区",
+   "url": "hoikuen/sendai/miyagino/",
+   "n": 72
+  },
+  {
+   "ward": "仙台市若林区",
+   "url": "hoikuen/sendai/wakabayashi/",
+   "n": 61
+  },
+  {
+   "ward": "仙台市太白区",
+   "url": "hoikuen/sendai/taihaku/",
+   "n": 88
+  },
+  {
+   "ward": "仙台市泉区",
+   "url": "hoikuen/sendai/izumi/",
+   "n": 67
+  },
+  {
+   "ward": "新潟市北区",
+   "url": "hoikuen/niigata/kita/",
+   "n": 22
+  },
+  {
+   "ward": "新潟市東区",
+   "url": "hoikuen/niigata/higashi/",
+   "n": 47
+  },
+  {
+   "ward": "新潟市中央区",
+   "url": "hoikuen/niigata/chuo/",
+   "n": 60
+  },
+  {
+   "ward": "新潟市江南区",
+   "url": "hoikuen/niigata/konan/",
+   "n": 30
+  },
+  {
+   "ward": "新潟市秋葉区",
+   "url": "hoikuen/niigata/akiha/",
+   "n": 23
+  },
+  {
+   "ward": "新潟市南区",
+   "url": "hoikuen/niigata/minami/",
+   "n": 16
+  },
+  {
+   "ward": "新潟市西区",
+   "url": "hoikuen/niigata/nishi/",
+   "n": 55
+  },
+  {
+   "ward": "新潟市西蒲区",
+   "url": "hoikuen/niigata/nishikan/",
+   "n": 20
+  },
+  {
+   "ward": "茨木市",
+   "url": "hoikuen/ibaraki/all/",
+   "n": 93
+  },
+  {
+   "ward": "佐賀市",
+   "url": "hoikuen/saga/all/",
+   "n": 100
+  },
+  {
+   "ward": "宝塚市",
+   "url": "hoikuen/takarazuka/all/",
+   "n": 41
+  },
+  {
+   "ward": "茅ヶ崎市",
+   "url": "hoikuen/chigasaki/all/",
+   "n": 88
+  },
+  {
+   "ward": "伊勢崎市",
+   "url": "hoikuen/isesaki/all/",
+   "n": 54
+  },
+  {
+   "ward": "宇部市",
+   "url": "hoikuen/ube/all/",
+   "n": 39
+  },
+  {
+   "ward": "青森市",
+   "url": "hoikuen/aomori/all/",
+   "n": 111
+  },
+  {
+   "ward": "鎌倉市",
+   "url": "hoikuen/kamakura/all/",
+   "n": 50
+  },
+  {
+   "ward": "草津市",
+   "url": "hoikuen/kusatsu/all/",
+   "n": 64
+  },
+  {
+   "ward": "四日市市",
+   "url": "hoikuen/yokkaichi/all/",
+   "n": 87
+  },
+  {
+   "ward": "習志野市",
+   "url": "hoikuen/narashino/all/",
+   "n": 47
+  },
+  {
+   "ward": "日立市",
+   "url": "hoikuen/hitachi/all/",
+   "n": 36
+  },
+  {
+   "ward": "周南市",
+   "url": "hoikuen/shunan/all/",
+   "n": 32
+  },
+  {
+   "ward": "宇治市",
+   "url": "hoikuen/uji/all/",
+   "n": 30
+  },
+  {
+   "ward": "我孫子市",
+   "url": "hoikuen/abiko/all/",
+   "n": 27
+  },
+  {
+   "ward": "鳥取市",
+   "url": "hoikuen/tottori/all/",
+   "n": 64
+  },
+  {
+   "ward": "西東京市",
+   "url": "hoikuen/nishitokyo/all/",
+   "n": 65
+  },
+  {
+   "ward": "東広島市",
+   "url": "hoikuen/higashihiroshima/all/",
+   "n": 66
+  },
+  {
+   "ward": "昭島市",
+   "url": "hoikuen/akishima/all/",
+   "n": 34
+  },
+  {
+   "ward": "沖縄市",
+   "url": "hoikuen/okinawashi/all/",
+   "n": 90
+  },
+  {
+   "ward": "米子市",
+   "url": "hoikuen/yonago/all/",
+   "n": 59
+  },
+  {
+   "ward": "出雲市",
+   "url": "hoikuen/izumo/all/",
+   "n": 57
+  },
+  {
+   "ward": "摂津市",
+   "url": "hoikuen/settsu/all/",
+   "n": 32
+  },
+  {
+   "ward": "小松市",
+   "url": "hoikuen/komatsu/all/",
+   "n": 39
+  },
+  {
+   "ward": "亀岡市",
+   "url": "hoikuen/kameoka/all/",
+   "n": 23
+  },
+  {
+   "ward": "山口市",
+   "url": "hoikuen/yamaguchi/all/",
+   "n": 56
+  },
+  {
+   "ward": "成田市",
+   "url": "hoikuen/narita/all/",
+   "n": 44
+  },
+  {
+   "ward": "守山市",
+   "url": "hoikuen/moriyama/all/",
+   "n": 39
+  },
+  {
+   "ward": "鳥栖市",
+   "url": "hoikuen/tosu/all/",
+   "n": 28
+  },
+  {
+   "ward": "東松山市",
+   "url": "hoikuen/higashimatsuyama/all/",
+   "n": 28
   }
  ]
 }

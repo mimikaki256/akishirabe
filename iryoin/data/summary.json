@@ -92,6 +92,15 @@
    "aki": null
   },
   {
+   "key": "miyagi",
+   "city": "宮城県",
+   "pref": "宮城県",
+   "asof": "2026-10-01",
+   "rows": 3,
+   "open": 0,
+   "aki": null
+  },
+  {
    "key": "saitama",
    "city": "埼玉県",
    "pref": "埼玉県",
