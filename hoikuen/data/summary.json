@@ -1,9 +1,9 @@
 {
  "asof": "2026-12-25",
- "cities": 99,
- "facilities": 12031,
- "open": 6337,
- "accept": 25073,
+ "cities": 155,
+ "facilities": 13627,
+ "open": 7146,
+ "accept": 27072,
  "wait": 33114,
  "by_city": [
   {
@@ -598,6 +598,342 @@
    "city": "木津川市",
    "asof": "2026-12-15",
    "facilities": 22,
+   "accept": null
+  },
+  {
+   "city": "松阪市",
+   "asof": "2026-12-01",
+   "facilities": 35,
+   "accept": 299
+  },
+  {
+   "city": "木更津市",
+   "asof": "2026-12-01",
+   "facilities": 32,
+   "accept": null
+  },
+  {
+   "city": "春日部市",
+   "asof": "2026-12-22",
+   "facilities": 48,
+   "accept": null
+  },
+  {
+   "city": "阿南市",
+   "asof": "2026-12-04",
+   "facilities": 30,
+   "accept": null
+  },
+  {
+   "city": "茅野市",
+   "asof": "2026-12-01",
+   "facilities": 20,
+   "accept": null
+  },
+  {
+   "city": "蕨市",
+   "asof": "2026-12-01",
+   "facilities": 28,
+   "accept": 130
+  },
+  {
+   "city": "筑後市",
+   "asof": "2026-12-20",
+   "facilities": 22,
+   "accept": null
+  },
+  {
+   "city": "神栖市",
+   "asof": "2026-11-30",
+   "facilities": 34,
+   "accept": null
+  },
+  {
+   "city": "鹿沼市",
+   "asof": "2026-12-01",
+   "facilities": 33,
+   "accept": null
+  },
+  {
+   "city": "鶴ヶ島市",
+   "asof": "2026-11-24",
+   "facilities": 20,
+   "accept": null
+  },
+  {
+   "city": "滝沢市",
+   "asof": "2026-12-10",
+   "facilities": 17,
+   "accept": 109
+  },
+  {
+   "city": "香芝市",
+   "asof": "2026-12-24",
+   "facilities": 25,
+   "accept": null
+  },
+  {
+   "city": "三沢市",
+   "asof": "2026-12-23",
+   "facilities": 20,
+   "accept": null
+  },
+  {
+   "city": "二本松市",
+   "asof": "2026-12-15",
+   "facilities": 19,
+   "accept": null
+  },
+  {
+   "city": "村上市",
+   "asof": "2026-12-01",
+   "facilities": 19,
+   "accept": null
+  },
+  {
+   "city": "新発田市",
+   "asof": "2026-12-01",
+   "facilities": 32,
+   "accept": null
+  },
+  {
+   "city": "十和田市",
+   "asof": "2026-11-30",
+   "facilities": 27,
+   "accept": null
+  },
+  {
+   "city": "むつ市",
+   "asof": "2026-12-01",
+   "facilities": 18,
+   "accept": null
+  },
+  {
+   "city": "北斗市",
+   "asof": "2026-12-15",
+   "facilities": 8,
+   "accept": null
+  },
+  {
+   "city": "大網白里市",
+   "asof": "2026-12-21",
+   "facilities": 15,
+   "accept": null
+  },
+  {
+   "city": "阪南市",
+   "asof": "2026-12-01",
+   "facilities": 7,
+   "accept": null
+  },
+  {
+   "city": "苫小牧市",
+   "asof": "2026-12-01",
+   "facilities": 50,
+   "accept": null
+  },
+  {
+   "city": "長岡市",
+   "asof": "2026-12-01",
+   "facilities": 89,
+   "accept": null
+  },
+  {
+   "city": "新居浜市",
+   "asof": "2026-11-26",
+   "facilities": 35,
+   "accept": 30
+  },
+  {
+   "city": "塩尻市",
+   "asof": "2026-12-22",
+   "facilities": 23,
+   "accept": null
+  },
+  {
+   "city": "池田市",
+   "asof": "2026-12-25",
+   "facilities": 30,
+   "accept": null
+  },
+  {
+   "city": "浜田市",
+   "asof": "2026-12-14",
+   "facilities": 26,
+   "accept": null
+  },
+  {
+   "city": "常総市",
+   "asof": "2026-11-18",
+   "facilities": 15,
+   "accept": null
+  },
+  {
+   "city": "本庄市",
+   "asof": "2026-12-24",
+   "facilities": 24,
+   "accept": 100
+  },
+  {
+   "city": "加東市",
+   "asof": "2026-12-01",
+   "facilities": 14,
+   "accept": null
+  },
+  {
+   "city": "小林市",
+   "asof": "2026-12-01",
+   "facilities": 27,
+   "accept": null
+  },
+  {
+   "city": "島原市",
+   "asof": "2026-12-01",
+   "facilities": 23,
+   "accept": null
+  },
+  {
+   "city": "阿蘇市",
+   "asof": "2026-12-01",
+   "facilities": 14,
+   "accept": 59
+  },
+  {
+   "city": "日高市",
+   "asof": "2026-12-01",
+   "facilities": 13,
+   "accept": null
+  },
+  {
+   "city": "大竹市",
+   "asof": "2026-12-22",
+   "facilities": 8,
+   "accept": null
+  },
+  {
+   "city": "井原市",
+   "asof": "2026-11-26",
+   "facilities": 12,
+   "accept": null
+  },
+  {
+   "city": "奈良市",
+   "asof": "2026-12-25",
+   "facilities": 78,
+   "accept": null
+  },
+  {
+   "city": "近江八幡市",
+   "asof": "2026-12-18",
+   "facilities": 30,
+   "accept": 28
+  },
+  {
+   "city": "宇佐市",
+   "asof": "2026-12-01",
+   "facilities": 26,
+   "accept": null
+  },
+  {
+   "city": "秋田市",
+   "asof": "2026-12-15",
+   "facilities": 95,
+   "accept": 895
+  },
+  {
+   "city": "甲府市",
+   "asof": "2026-12-25",
+   "facilities": 65,
+   "accept": 75
+  },
+  {
+   "city": "みどり市",
+   "asof": "2026-12-11",
+   "facilities": 11,
+   "accept": 25
+  },
+  {
+   "city": "室蘭市",
+   "asof": "2026-12-01",
+   "facilities": 14,
+   "accept": null
+  },
+  {
+   "city": "豊中市",
+   "asof": "2026-11-25",
+   "facilities": 134,
+   "accept": 249
+  },
+  {
+   "city": "袖ケ浦市",
+   "asof": "2026-12-24",
+   "facilities": 24,
+   "accept": null
+  },
+  {
+   "city": "小美玉市",
+   "asof": "2026-12-21",
+   "facilities": 14,
+   "accept": null
+  },
+  {
+   "city": "直方市",
+   "asof": "2026-12-09",
+   "facilities": 15,
+   "accept": null
+  },
+  {
+   "city": "多久市",
+   "asof": "2026-12-17",
+   "facilities": 13,
+   "accept": null
+  },
+  {
+   "city": "嬉野市",
+   "asof": "2026-11-25",
+   "facilities": 14,
+   "accept": null
+  },
+  {
+   "city": "野洲市",
+   "asof": "2026-12-11",
+   "facilities": 15,
+   "accept": null
+  },
+  {
+   "city": "下妻市",
+   "asof": "2026-12-01",
+   "facilities": 11,
+   "accept": null
+  },
+  {
+   "city": "彦根市",
+   "asof": "2026-12-15",
+   "facilities": 39,
+   "accept": null
+  },
+  {
+   "city": "久喜市",
+   "asof": "2026-12-24",
+   "facilities": 43,
+   "accept": null
+  },
+  {
+   "city": "総社市",
+   "asof": "2026-12-25",
+   "facilities": 21,
+   "accept": null
+  },
+  {
+   "city": "玉野市",
+   "asof": "2026-12-21",
+   "facilities": 12,
+   "accept": null
+  },
+  {
+   "city": "葛城市",
+   "asof": "2026-12-03",
+   "facilities": 10,
    "accept": null
   }
  ],
@@ -2101,6 +2437,599 @@
    "ward": "木津川市",
    "url": "hoikuen/kizugawa/all/",
    "n": 22
+  },
+  {
+   "ward": "松阪市",
+   "url": "hoikuen/matsusaka/all/",
+   "n": 35
+  },
+  {
+   "ward": "木更津市",
+   "url": "hoikuen/kisarazu/all/",
+   "n": 32
+  },
+  {
+   "ward": "春日部市",
+   "url": "hoikuen/kasukabe/all/",
+   "n": 48
+  },
+  {
+   "ward": "阿南市",
+   "url": "hoikuen/anan/all/",
+   "n": 30
+  },
+  {
+   "ward": "茅野市",
+   "url": "hoikuen/chino/all/",
+   "n": 20
+  },
+  {
+   "ward": "蕨市",
+   "url": "hoikuen/warabi/all/",
+   "n": 28
+  },
+  {
+   "ward": "筑後市",
+   "url": "hoikuen/chikugo/all/",
+   "n": 22
+  },
+  {
+   "ward": "神栖市",
+   "url": "hoikuen/kamisu/all/",
+   "n": 34
+  },
+  {
+   "ward": "鹿沼市",
+   "url": "hoikuen/kanuma/all/",
+   "n": 33
+  },
+  {
+   "ward": "鶴ヶ島市",
+   "url": "hoikuen/tsurugashima/all/",
+   "n": 20
+  },
+  {
+   "ward": "滝沢市",
+   "url": "hoikuen/takizawa/all/",
+   "n": 17
+  },
+  {
+   "ward": "香芝市",
+   "url": "hoikuen/kashiba/all/",
+   "n": 25
+  },
+  {
+   "ward": "三沢市",
+   "url": "hoikuen/misawa/all/",
+   "n": 20
+  },
+  {
+   "ward": "二本松市",
+   "url": "hoikuen/nihonmatsu/all/",
+   "n": 19
+  },
+  {
+   "ward": "村上市",
+   "url": "hoikuen/murakami/all/",
+   "n": 19
+  },
+  {
+   "ward": "新発田市",
+   "url": "hoikuen/shibata/all/",
+   "n": 32
+  },
+  {
+   "ward": "十和田市",
+   "url": "hoikuen/towada/all/",
+   "n": 27
+  },
+  {
+   "ward": "むつ市",
+   "url": "hoikuen/mutsu/all/",
+   "n": 18
+  },
+  {
+   "ward": "北斗市",
+   "url": "hoikuen/hokuto/all/",
+   "n": 8
+  },
+  {
+   "ward": "大網白里市",
+   "url": "hoikuen/oamishirasato/all/",
+   "n": 15
+  },
+  {
+   "ward": "阪南市",
+   "url": "hoikuen/hannan/all/",
+   "n": 7
+  },
+  {
+   "ward": "苫小牧市",
+   "url": "hoikuen/tomakomai/all/",
+   "n": 50
+  },
+  {
+   "ward": "長岡市",
+   "url": "hoikuen/nagaoka/all/",
+   "n": 89
+  },
+  {
+   "ward": "新居浜市",
+   "url": "hoikuen/niihama/all/",
+   "n": 35
+  },
+  {
+   "ward": "塩尻市",
+   "url": "hoikuen/shiojiri/all/",
+   "n": 23
+  },
+  {
+   "ward": "池田市",
+   "url": "hoikuen/ikeda/all/",
+   "n": 30
+  },
+  {
+   "ward": "浜田市",
+   "url": "hoikuen/hamada/all/",
+   "n": 26
+  },
+  {
+   "ward": "常総市",
+   "url": "hoikuen/joso/all/",
+   "n": 15
+  },
+  {
+   "ward": "本庄市",
+   "url": "hoikuen/honjo/all/",
+   "n": 24
+  },
+  {
+   "ward": "加東市",
+   "url": "hoikuen/kato/all/",
+   "n": 14
+  },
+  {
+   "ward": "小林市",
+   "url": "hoikuen/kobayashi/all/",
+   "n": 27
+  },
+  {
+   "ward": "島原市",
+   "url": "hoikuen/shimabara/all/",
+   "n": 23
+  },
+  {
+   "ward": "阿蘇市",
+   "url": "hoikuen/aso/all/",
+   "n": 14
+  },
+  {
+   "ward": "日高市",
+   "url": "hoikuen/hidaka/all/",
+   "n": 13
+  },
+  {
+   "ward": "大竹市",
+   "url": "hoikuen/otake/all/",
+   "n": 8
+  },
+  {
+   "ward": "井原市",
+   "url": "hoikuen/ibara/all/",
+   "n": 12
+  },
+  {
+   "ward": "奈良市",
+   "url": "hoikuen/nara/all/",
+   "n": 78
+  },
+  {
+   "ward": "近江八幡市",
+   "url": "hoikuen/omihachiman/all/",
+   "n": 30
+  },
+  {
+   "ward": "宇佐市",
+   "url": "hoikuen/usa/all/",
+   "n": 26
+  },
+  {
+   "ward": "秋田市",
+   "url": "hoikuen/akita/all/",
+   "n": 95
+  },
+  {
+   "ward": "甲府市",
+   "url": "hoikuen/kofu/all/",
+   "n": 65
+  },
+  {
+   "ward": "みどり市",
+   "url": "hoikuen/midori/all/",
+   "n": 11
+  },
+  {
+   "ward": "室蘭市",
+   "url": "hoikuen/muroran/all/",
+   "n": 14
+  },
+  {
+   "ward": "豊中市",
+   "url": "hoikuen/toyonaka/all/",
+   "n": 134
+  },
+  {
+   "ward": "袖ケ浦市",
+   "url": "hoikuen/sodegaura/all/",
+   "n": 24
+  },
+  {
+   "ward": "小美玉市",
+   "url": "hoikuen/omitama/all/",
+   "n": 14
+  },
+  {
+   "ward": "直方市",
+   "url": "hoikuen/nogata/all/",
+   "n": 15
+  },
+  {
+   "ward": "多久市",
+   "url": "hoikuen/taku/all/",
+   "n": 13
+  },
+  {
+   "ward": "嬉野市",
+   "url": "hoikuen/ureshino/all/",
+   "n": 14
+  },
+  {
+   "ward": "野洲市",
+   "url": "hoikuen/yasu/all/",
+   "n": 15
+  },
+  {
+   "ward": "下妻市",
+   "url": "hoikuen/shimotsuma/all/",
+   "n": 11
+  },
+  {
+   "ward": "彦根市",
+   "url": "hoikuen/hikone/all/",
+   "n": 39
+  },
+  {
+   "ward": "久喜市",
+   "url": "hoikuen/kuki/all/",
+   "n": 43
+  },
+  {
+   "ward": "総社市",
+   "url": "hoikuen/soja/all/",
+   "n": 21
+  },
+  {
+   "ward": "玉野市",
+   "url": "hoikuen/tamano/all/",
+   "n": 12
+  },
+  {
+   "ward": "葛城市",
+   "url": "hoikuen/katsuragi/all/",
+   "n": 10
+  }
+ ],
+ "city": [
+  {
+   "key": "yokohama",
+   "ward": "横浜市",
+   "url": "hoikuen/yokohama/",
+   "n": 1243
+  },
+  {
+   "key": "saitama",
+   "ward": "さいたま市",
+   "url": "hoikuen/saitama/",
+   "n": 540
+  },
+  {
+   "key": "sakai",
+   "ward": "堺市",
+   "url": "hoikuen/sakai/",
+   "n": 269
+  },
+  {
+   "key": "osaka",
+   "ward": "大阪市",
+   "url": "hoikuen/osaka/",
+   "n": 647
+  },
+  {
+   "key": "suginami",
+   "ward": "杉並区",
+   "url": "hoikuen/suginami/",
+   "n": 233
+  },
+  {
+   "key": "minato",
+   "ward": "港区",
+   "url": "hoikuen/minato/",
+   "n": 110
+  },
+  {
+   "key": "edogawa",
+   "ward": "江戸川区",
+   "url": "hoikuen/edogawa/",
+   "n": 193
+  },
+  {
+   "key": "adachi",
+   "ward": "足立区",
+   "url": "hoikuen/adachi/",
+   "n": 185
+  },
+  {
+   "key": "katsushika",
+   "ward": "葛飾区",
+   "url": "hoikuen/katsushika/",
+   "n": 150
+  },
+  {
+   "key": "kawaguchi",
+   "ward": "川口市",
+   "url": "hoikuen/kawaguchi/",
+   "n": 200
+  },
+  {
+   "key": "hiroshima",
+   "ward": "広島市",
+   "url": "hoikuen/hiroshima/",
+   "n": 334
+  },
+  {
+   "key": "sagamihara",
+   "ward": "相模原市",
+   "url": "hoikuen/sagamihara/",
+   "n": 225
+  },
+  {
+   "key": "shizuoka",
+   "ward": "静岡市",
+   "url": "hoikuen/shizuoka/",
+   "n": 211
+  },
+  {
+   "key": "naha",
+   "ward": "那覇市",
+   "url": "hoikuen/naha/",
+   "n": 121
+  },
+  {
+   "key": "kagoshima",
+   "ward": "鹿児島市",
+   "url": "hoikuen/kagoshima/",
+   "n": 220
+  },
+  {
+   "key": "gifu",
+   "ward": "岐阜市",
+   "url": "hoikuen/gifu/",
+   "n": 87
+  },
+  {
+   "key": "okayama",
+   "ward": "岡山市",
+   "url": "hoikuen/okayama/",
+   "n": 203
+  },
+  {
+   "key": "kawasaki",
+   "ward": "川崎市",
+   "url": "hoikuen/kawasaki/",
+   "n": 570
+  },
+  {
+   "key": "yokosuka",
+   "ward": "横須賀市",
+   "url": "hoikuen/yokosuka/",
+   "n": 87
+  },
+  {
+   "key": "takamatsu",
+   "ward": "高松市",
+   "url": "hoikuen/takamatsu/",
+   "n": 119
+  },
+  {
+   "key": "miyazaki",
+   "ward": "宮崎市",
+   "url": "hoikuen/miyazaki/",
+   "n": 152
+  },
+  {
+   "key": "nagasaki",
+   "ward": "長崎市",
+   "url": "hoikuen/nagasaki/",
+   "n": 126
+  },
+  {
+   "key": "matsuyama",
+   "ward": "松山市",
+   "url": "hoikuen/matsuyama/",
+   "n": 121
+  },
+  {
+   "key": "kyoto",
+   "ward": "京都市",
+   "url": "hoikuen/kyoto/",
+   "n": 399
+  },
+  {
+   "key": "sendai",
+   "ward": "仙台市",
+   "url": "hoikuen/sendai/",
+   "n": 391
+  },
+  {
+   "key": "niigata",
+   "ward": "新潟市",
+   "url": "hoikuen/niigata/",
+   "n": 273
+  },
+  {
+   "key": "kitakyushu",
+   "ward": "北九州市",
+   "url": "hoikuen/kitakyushu/",
+   "n": 248
+  }
+ ],
+ "ken": [
+  {
+   "ken": "北海道",
+   "url": "hoikuen/ken/hokkaido/",
+   "cities": 4,
+   "n": 101,
+   "open": 59
+  },
+  {
+   "ken": "青森県",
+   "url": "hoikuen/ken/aomori/",
+   "cities": 5,
+   "n": 260,
+   "open": 202
+  },
+  {
+   "ken": "茨城県",
+   "url": "hoikuen/ken/ibaraki/",
+   "cities": 7,
+   "n": 177,
+   "open": 75
+  },
+  {
+   "ken": "埼玉県",
+   "url": "hoikuen/ken/saitama/",
+   "cities": 14,
+   "n": 1118,
+   "open": 630
+  },
+  {
+   "ken": "千葉県",
+   "url": "hoikuen/ken/chiba/",
+   "cities": 11,
+   "n": 501,
+   "open": 217
+  },
+  {
+   "ken": "東京都",
+   "url": "hoikuen/ken/tokyo/",
+   "cities": 21,
+   "n": 2175,
+   "open": 1636
+  },
+  {
+   "ken": "神奈川県",
+   "url": "hoikuen/ken/kanagawa/",
+   "cities": 6,
+   "n": 2263,
+   "open": 1182
+  },
+  {
+   "ken": "新潟県",
+   "url": "hoikuen/ken/niigata/",
+   "cities": 4,
+   "n": 413,
+   "open": 196
+  },
+  {
+   "ken": "長野県",
+   "url": "hoikuen/ken/nagano/",
+   "cities": 3,
+   "n": 143,
+   "open": 65
+  },
+  {
+   "ken": "滋賀県",
+   "url": "hoikuen/ken/shiga/",
+   "cities": 5,
+   "n": 187,
+   "open": 52
+  },
+  {
+   "ken": "京都府",
+   "url": "hoikuen/ken/kyoto/",
+   "cities": 4,
+   "n": 474,
+   "open": 181
+  },
+  {
+   "ken": "大阪府",
+   "url": "hoikuen/ken/osaka/",
+   "cities": 7,
+   "n": 1212,
+   "open": 381
+  },
+  {
+   "ken": "奈良県",
+   "url": "hoikuen/ken/nara/",
+   "cities": 3,
+   "n": 113,
+   "open": 53
+  },
+  {
+   "ken": "岡山県",
+   "url": "hoikuen/ken/okayama/",
+   "cities": 4,
+   "n": 248,
+   "open": 62
+  },
+  {
+   "ken": "広島県",
+   "url": "hoikuen/ken/hiroshima/",
+   "cities": 4,
+   "n": 448,
+   "open": 278
+  },
+  {
+   "ken": "山口県",
+   "url": "hoikuen/ken/yamaguchi/",
+   "cities": 4,
+   "n": 193,
+   "open": 81
+  },
+  {
+   "ken": "福岡県",
+   "url": "hoikuen/ken/fukuoka/",
+   "cities": 5,
+   "n": 414,
+   "open": 129
+  },
+  {
+   "ken": "佐賀県",
+   "url": "hoikuen/ken/saga/",
+   "cities": 4,
+   "n": 155,
+   "open": 95
+  },
+  {
+   "ken": "長崎県",
+   "url": "hoikuen/ken/nagasaki/",
+   "cities": 3,
+   "n": 246,
+   "open": 191
+  },
+  {
+   "ken": "宮崎県",
+   "url": "hoikuen/ken/miyazaki/",
+   "cities": 3,
+   "n": 224,
+   "open": 160
+  },
+  {
+   "ken": "沖縄県",
+   "url": "hoikuen/ken/okinawa/",
+   "cities": 4,
+   "n": 299,
+   "open": 132
   }
  ]
 }

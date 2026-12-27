@@ -98,5 +98,5 @@ main:not(.wrap) > .sky { margin: 0; }
 .g-chips button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
 .g-count { flex: 1 0 100%; margin: 0; font-size: 14px; font-weight: 700; color: var(--brand-ink); } .g-count:empty { display: none; }
 .g-nums { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: 760px; }
-@media (max-width: 480px) { .g-nums { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .g-nums .g-stat { padding: 12px 10px; } .g-nums .v { font-size: 23px; } .g-tool { padding: 14px; } }
+@media (max-width: 480px) { .g-stats .v { font-size: 24px; } .g-stats .v i { margin: 0 3px; } .g-nums { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .g-nums .g-stat { padding: 12px 10px; } .g-nums .v { font-size: 23px; } .g-tool { padding: 14px; } }
 @media (max-width: 480px) { .g-nums:has(> :nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

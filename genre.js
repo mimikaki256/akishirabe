@@ -109,10 +109,11 @@
         var x = r.cells[k] ? r.cells[k].textContent.trim() : '', m = x.match(/^(?:上限\s*)?([\d,]+)円(?!\/|／|〜|～)/);
         return /^無料/.test(x) ? 0 : m ? +m[1].replace(/,/g, '') : NaN;
       });
+      if (head[k] === '平均の所得') v = rows.map(function (r) { return parseFloat(r.cells[k].textContent.replace(/,/g, '')); });
       if (v.some(isNaN) || Math.min.apply(null, v) === Math.max.apply(null, v)) continue;
-      var get = /支給|助成|出す|上限/.test(head[k]);
+      var get = /支給|助成|出す|上限|所得/.test(head[k]);
       (function (v) {
-        chips(ui.box, ui.count, head[k] + 'の順', ['もとの順', get ? '多い順' : '安い順', get ? '少ない順' : '高い順'], function (o) {
+        chips(ui.box, ui.count, head[k] + 'の順', ['もとの順'].concat(head[k] === '平均の所得' ? ['高い順', '低い順'] : [get ? '多い順' : '安い順', get ? '少ない順' : '高い順']), function (o) {
           var idx = rows.map(function (_, i) { return i; }), s = (o === 1) === get ? -1 : 1;
           if (o) idx.sort(function (a, b) { return s * (v[a] - v[b]) || a - b; });
           idx.forEach(function (i) { body.appendChild(rows[i]); });
