@@ -81,16 +81,17 @@
   }
 
   /* 市をくらべる表 */
-  all(main, 'table.fs').forEach(function (t) {
+  all(main, 'table.fs, table.zj').forEach(function (t) {
     var body = t.tBodies[0], rows = body ? Array.prototype.slice.call(body.rows) : [];
     if (rows.length < 7) return;
     var head = all(t, 'thead th').map(function (h) { return h.textContent; });
-    if (!/^(市|区|都)/.test(head[0] || '')) return;
-    var ui = bar(t.parentNode, head[0] + 'の名前でさがす', '例: ' + rows[0].cells[0].firstChild.textContent);
+    var zj = t.classList.contains('zj'), nm = rows[0].cells[0].firstChild.textContent, ct = zj && nm.match(/（(.+)）$/);
+    if (zj ? rows.length < 30 : !/^(市|区|都)/.test(head[0] || '')) return;   // 先着順の部屋の表は、長いもの（30行から）だけ
+    var ui = bar(t.parentNode, (ct ? '市区町村か' : '') + head[0].replace('・', 'か') + 'の名前でさがす', '例: ' + (ct ? ct[1] : nm));
     var run = function () {
       var q = norm(ui.input.value), n = 0;
       rows.forEach(function (r) { r.hidden = !!q && norm(r.cells[0].textContent).indexOf(q) < 0; if (!r.hidden) n++; });
-      ui.count.textContent = !q ? '' : n ? n + '件が当てはまります' : 'この表にはまだない市です。市区町村の窓口にたずねてください';
+      ui.count.textContent = !q ? '' : n ? n + '件が当てはまります' : zj ? 'この表にはありません' : 'この表にはまだない市です。市区町村の窓口にたずねてください';
     };
     ui.input.addEventListener('input', run);
     if (t.hasAttribute('data-cols')) {                    // 職種を1つ選ぶと、その列を高い順に並べて目立たせる（スマホはその列だけにする）
