@@ -19,15 +19,20 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(n) { return Number(n).toLocaleString('ja-JP'); }
-  function ratio(x) { return x.src && x.w != null && x.cap ? x.w / x.cap : null; }
+  function ratio(x) { return x.src && !x.old && x.w != null && x.cap ? x.w / x.cap : null; }
   function cat(x) { if (!x.src) return 4; if (x.v > 0 || x.vm) return 0; var r = ratio(x); if (r == null) return 4; if (r < 0.3) return 1; if (r < 1) return 2; return 3; }
-  function hasNum(x) { return !!x.src && (x.w != null || x.v != null || !!x.vm); }
+  function hasNum(x) { return !!x.src && (x.w != null || x.v != null || !!x.vm || !!x.old); }
+  // 公表の時点が days 日以上前か。1年以上前の数字は、空き（v・vm）から外して別に持つ（build_area.py の past・czip と同じ決まり）
+  function past(x, days) { var t = new Date(); t.setDate(t.getDate() - days); var p = function (n) { return (n < 10 ? '0' : '') + n; }, d = x.asof || ''; return !!d && d < (t.getFullYear() + '-' + p(t.getMonth() + 1) + '-' + p(t.getDate())).slice(0, d.length); }
+  function aged(x) { if (hasNum(x) && past(x, 365)) { x.old = 1; x.ov = x.v; x.ovm = x.vm; x.v = null; x.vm = null; } return x; }
   // 施設ごとの結果を、ふだんの言葉で1〜2行にする
   function verdict(x, SRC) {
     var c = cat(x), w = x.w, v = x.v, cap = x.cap, U = KIND[S.kind].vu, CU = KIND[S.kind].cu;
     var noVacSrc = x.src && v == null && SRC[x.src] && SRC[x.src].noVac;
     if (!x.src) return { c: 4, head: '空き状況は公表されていません', sub: '施設に電話でたずねると教えてもらえます' };
     if (!hasNum(x)) return { c: 4, head: '自治体の一覧に載っていますが、数字の記入がありません', sub: '施設に電話でたずねてください' };
+    if (x.old) return { c: 4, head: [x.ov != null ? '空き' + x.ov + U : x.ovm ? '空きあり' : '', w != null ? '待っている人' + w + '人' : ''].filter(Boolean).join('・') + '（1年以上前の数字）', sub: 'いまの空きは、施設に電話でたずねてください' };
+    if (c === 0 && past(x, 120)) return { c: 0, head: (v ? v + U + ' あいていました' : '空きがありました') + '（4か月以上前の数字）', sub: 'まず電話で、いまも空いているか確認しましょう' };
     if (c === 0) return { c: 0, head: v == null ? 'いま空きがあります（' + U + '数の公表なし）' : 'いま ' + v + U + ' あいています', sub: 'まず電話で、申し込めるか・いつ入れるかを確認しましょう' + (w != null ? '（申し込んで待っている人 ' + w + '人）' : '') };
     if (w == null) return { c: 4, head: v === 0 ? 'いま空きはありません（0' + U + '）' : '待っている人数は公表されていません', sub: '施設に電話でたずねてください' };
     if (!cap) return { c: 4, head: w + '人が入所を待っています', sub: '定員がわからないため、待ちの多さは判断できません' };
@@ -55,6 +60,13 @@
   function ssOf(x) { if (x._ss === undefined) x._ss = x.sd ? ssInfo(x.sm, x.sd) : null; return x._ss; }
   function safeUrl(u) { return /^https?:\/\//.test(u || '') ? u : '#'; }
 
+  // 市だけに入っている施設の、住所に書かれた区（build_area.py の ward_of と同じ決まり）。区を選べばその区に、「市」を選べば区の分も合わせて出す
+  function wardOf(x) {
+    var c = x.city || '', a = x.addr || '';
+    if (!/市$/.test(c) || a.indexOf(c) !== 0) return '';
+    var m = /^[^\d\s]{1,4}?区/.exec(a.slice(c.length)); return m ? c + m[0] : '';
+  }
+  function inCity(x, c) { return x.city === c || wardOf(x) === c || (/市$/.test(c) && (x.city || '').indexOf(c) === 0 && /区$/.test(x.city)); }
   // URL の #pref=11&city=… で状態を共有できるようにする
   function readHash() {
     var h = new URLSearchParams(location.hash.replace(/^#/, ''));
@@ -75,7 +87,7 @@
     if (!p) return;
     S.loading = true; render();
     fetch(p.url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
-      cache[key] = j.rows.map(function (row) { var o = {}; j.cols.forEach(function (k, i) { o[k] = row[i]; }); return o; });
+      cache[key] = j.rows.map(function (row) { var o = {}; j.cols.forEach(function (k, i) { o[k] = row[i]; }); return aged(o); });
       S.loading = false; render(); writeHash();
     }).catch(function () { S.loading = false; S.err = true; render(); });
   }
@@ -110,7 +122,7 @@
 
     var q = S.q.trim();
     var list = all.filter(function (x) {
-      return (!S.city || x.city === S.city) && (!S.pubOnly || hasNum(x)) && (!S.vacOnly || x.v > 0 || x.vm) && (!S.ssOnly || (ssOf(x) && ssOf(x).any)) && (!S.hideLocal || !x.local) && (!q || ((x.name || '') + (x.addr || '')).indexOf(q) >= 0);
+      return (!S.city || inCity(x, S.city)) && (!S.pubOnly || hasNum(x)) && (!S.vacOnly || x.v > 0 || x.vm) && (!S.ssOnly || (ssOf(x) && ssOf(x).any)) && (!S.hideLocal || !x.local) && (!q || ((x.name || '') + (x.addr || '')).indexOf(q) >= 0);
     });
     var big = 1e9, R = function (x) { var r = ratio(x); return r == null ? big : r; };
     var cmp = {
@@ -144,10 +156,10 @@
       }
       var num = function (label, n, unit) { return '<span>' + label + ' ' + (n != null ? '<b>' + n + '</b>' + unit : '<i>公表なし</i>') + '</span>'; };
       var ss = ssOf(x) ? '<div class="fc-ss"><b>ショートステイ</b> ' + esc(ssOf(x).t) + (x.sa ? '<span class="ss-asof">（' + esc(md(x.sa)) + '時点の公表）</span>' : '') + '</div>' : '';
-      var nums = '<div class="fc-nums">' + num('定員', x.cap, K.cu) + (x.src ? (x.vm ? '<span>空き <b>あり</b></span>' : num('空き', x.v, K.vu)) + (S.kind === 'gh' && x.w == null ? '' : num('待っている人', x.w, '人')) : '') + '</div>';
+      var nums = '<div class="fc-nums">' + num('定員', x.cap, K.cu) + (x.src ? (x.vm ? '<span>空き <b>あり</b></span>' : num('空き', x.old ? x.ov : x.v, K.vu)) + (S.kind === 'gh' && x.w == null ? '' : num('待っている人', x.w, '人')) : '') + '</div>';
       var q = encodeURIComponent((x.name || '') + ' ' + (x.addr || x.city || ''));
       return '<article class="fc c' + d.c + '">' +
-        '<div class="fc-top"><span class="fc-cat"><svg class="fl" aria-hidden="true"><use href="#fl-' + d.c + '"/></svg>' + (d.c === 4 && x.src && x.v === 0 ? '空きなし' : CATS[d.c]) + '</span><span class="asof">' + (x.asof ? esc(x.asof.replace(/-/g, '/')) + ' 時点の公表' : '') + '</span></div>' +
+        '<div class="fc-top"><span class="fc-cat"><svg class="fl" aria-hidden="true"><use href="#fl-' + d.c + '"/></svg>' + (x.old ? '古い数字' : d.c === 4 && x.src && x.v === 0 ? '空きなし' : CATS[d.c]) + '</span><span class="asof">' + (x.asof ? esc(x.asof.replace(/-/g, '/')) + ' 時点の公表' : '') + '</span></div>' +
         '<div class="fc-head"><h3 class="fc-name">' + esc(x.name) + '</h3>' + (x.url ? '<a class="fc-web" href="' + esc(safeUrl(x.url)) + '" rel="noopener nofollow" target="_blank" aria-label="' + esc(x.name) + 'のWebサイト">Webサイト</a>' : '') + '</div>' +
         '<div class="fc-verdict">' + esc(d.head) + '</div><div class="fc-sub">' + esc(d.sub) + '</div>' + tr + nums + ss +
         '<div class="fc-meta">' + esc(x.city || '') + (x.addr ? ' ・ ' + esc(x.addr) : '') + '</div>' +

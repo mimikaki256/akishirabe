@@ -1,9 +1,9 @@
 {
- "asof": "2026-12-28",
+ "asof": "2027-01-01",
  "cities": 185,
- "facilities": 14853,
- "open": 7706,
- "accept": 28245,
+ "facilities": 14855,
+ "open": 7673,
+ "accept": 28219,
  "wait": 34079,
  "by_city": [
   {
@@ -194,7 +194,7 @@
   },
   {
    "city": "久留米市",
-   "asof": "2026-12-03",
+   "asof": "2026-12-28",
    "facilities": 99,
    "accept": null
   },
@@ -248,9 +248,9 @@
   },
   {
    "city": "仙台市",
-   "asof": "2026-12-16",
-   "facilities": 391,
-   "accept": 347
+   "asof": "2026-12-28",
+   "facilities": 392,
+   "accept": 324
   },
   {
    "city": "新潟市",
@@ -332,8 +332,8 @@
   },
   {
    "city": "周南市",
-   "asof": "2026-12-24",
-   "facilities": 32,
+   "asof": "2026-12-28",
+   "facilities": 33,
    "accept": null
   },
   {
@@ -500,9 +500,9 @@
   },
   {
    "city": "北九州市",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "facilities": 248,
-   "accept": 163
+   "accept": 161
   },
   {
    "city": "下関市",
@@ -644,7 +644,7 @@
   },
   {
    "city": "神栖市",
-   "asof": "2026-11-30",
+   "asof": "2026-12-28",
    "facilities": 34,
    "accept": null
   },
@@ -698,7 +698,7 @@
   },
   {
    "city": "十和田市",
-   "asof": "2026-11-30",
+   "asof": "2026-12-28",
    "facilities": 27,
    "accept": null
   },
@@ -740,9 +740,9 @@
   },
   {
    "city": "新居浜市",
-   "asof": "2026-11-26",
+   "asof": "2026-12-25",
    "facilities": 35,
-   "accept": 30
+   "accept": 19
   },
   {
    "city": "塩尻市",
@@ -836,9 +836,9 @@
   },
   {
    "city": "秋田市",
-   "asof": "2026-12-15",
+   "asof": "2026-12-28",
    "facilities": 95,
-   "accept": 895
+   "accept": 902
   },
   {
    "city": "甲府市",
@@ -992,9 +992,9 @@
   },
   {
    "city": "国立市",
-   "asof": "2026-11-30",
+   "asof": "2026-12-28",
    "facilities": 21,
-   "accept": 63
+   "accept": 66
   },
   {
    "city": "泉大津市",
@@ -1040,7 +1040,7 @@
   },
   {
    "city": "高島市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 13,
    "accept": null
   },
@@ -2246,7 +2246,7 @@
   {
    "ward": "仙台市宮城野区",
    "url": "hoikuen/sendai/miyagino/",
-   "n": 72
+   "n": 73
   },
   {
    "ward": "仙台市若林区",
@@ -2366,7 +2366,7 @@
   {
    "ward": "周南市",
    "url": "hoikuen/shunan/all/",
-   "n": 32
+   "n": 33
   },
   {
    "ward": "宇治市",
@@ -3223,7 +3223,7 @@
    "key": "sendai",
    "ward": "仙台市",
    "url": "hoikuen/sendai/",
-   "n": 391
+   "n": 392
   },
   {
    "key": "niigata",
@@ -3257,14 +3257,14 @@
    "url": "hoikuen/ken/aomori/",
    "cities": 5,
    "n": 260,
-   "open": 201
+   "open": 200
   },
   {
    "ken": "茨城県",
    "url": "hoikuen/ken/ibaraki/",
    "cities": 11,
    "n": 262,
-   "open": 121
+   "open": 119
   },
   {
    "ken": "埼玉県",
@@ -3285,7 +3285,7 @@
    "url": "hoikuen/ken/tokyo/",
    "cities": 25,
    "n": 2292,
-   "open": 1693
+   "open": 1692
   },
   {
    "ken": "神奈川県",
@@ -3368,7 +3368,7 @@
    "ken": "山口県",
    "url": "hoikuen/ken/yamaguchi/",
    "cities": 5,
-   "n": 227,
+   "n": 228,
    "open": 89
   },
   {
@@ -3376,7 +3376,7 @@
    "url": "hoikuen/ken/fukuoka/",
    "cities": 5,
    "n": 414,
-   "open": 129
+   "open": 115
   },
   {
    "ken": "佐賀県",

@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-31",
  "cities": [
   {
    "key": "kitami",
    "city": "北見市",
    "pref": "北海道",
-   "asof": "2026-11-30",
+   "asof": "2026-12-31",
    "rows": 3,
    "open": 3,
-   "aki": 12
+   "aki": 16
   },
   {
    "key": "miyagi",
@@ -32,10 +32,10 @@
    "key": "niigata",
    "city": "新潟県",
    "pref": "新潟県",
-   "asof": "2026-11-01",
+   "asof": "2026-12-01",
    "rows": 63,
-   "open": 14,
-   "aki": 81
+   "open": 19,
+   "aki": 75
   },
   {
    "key": "fuji",
