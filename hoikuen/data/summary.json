@@ -1,9 +1,9 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-04",
  "cities": 185,
- "facilities": 14855,
- "open": 7673,
- "accept": 28219,
+ "facilities": 14850,
+ "open": 7638,
+ "accept": 28187,
  "wait": 34079,
  "by_city": [
   {
@@ -20,9 +20,9 @@
   },
   {
    "city": "堺市",
-   "asof": "2026-12-01",
-   "facilities": 269,
-   "accept": 352
+   "asof": "2026-12-28",
+   "facilities": 268,
+   "accept": 322
   },
   {
    "city": "大阪市",
@@ -242,8 +242,8 @@
   },
   {
    "city": "京都市",
-   "asof": "2026-12-01",
-   "facilities": 399,
+   "asof": "2026-12-28",
+   "facilities": 395,
    "accept": null
   },
   {
@@ -356,9 +356,9 @@
   },
   {
    "city": "西東京市",
-   "asof": "2026-12-01",
+   "asof": "2026-12-28",
    "facilities": 65,
-   "accept": 59
+   "accept": 57
   },
   {
    "city": "東広島市",
@@ -776,7 +776,7 @@
   },
   {
    "city": "加東市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-04",
    "facilities": 14,
    "accept": null
   },
@@ -878,7 +878,7 @@
   },
   {
    "city": "直方市",
-   "asof": "2026-12-09",
+   "asof": "2026-12-28",
    "facilities": 15,
    "accept": null
   },
@@ -1261,7 +1261,7 @@
   {
    "ward": "堺市堺区",
    "url": "hoikuen/sakai/sakai/",
-   "n": 53
+   "n": 52
   },
   {
    "ward": "堺市中区",
@@ -2191,22 +2191,22 @@
   {
    "ward": "京都市上京区",
    "url": "hoikuen/kyoto/kamigyo/",
-   "n": 20
+   "n": 19
   },
   {
    "ward": "京都市左京区",
    "url": "hoikuen/kyoto/sakyo/",
-   "n": 48
+   "n": 42
   },
   {
    "ward": "京都市中京区",
    "url": "hoikuen/kyoto/nakagyo/",
-   "n": 30
+   "n": 32
   },
   {
    "ward": "京都市東山区",
    "url": "hoikuen/kyoto/higashiyama/",
-   "n": 8
+   "n": 9
   },
   {
    "ward": "京都市山科区",
@@ -3091,7 +3091,7 @@
    "key": "sakai",
    "ward": "堺市",
    "url": "hoikuen/sakai/",
-   "n": 269
+   "n": 268
   },
   {
    "key": "osaka",
@@ -3217,7 +3217,7 @@
    "key": "kyoto",
    "ward": "京都市",
    "url": "hoikuen/kyoto/",
-   "n": 399
+   "n": 395
   },
   {
    "key": "sendai",
@@ -3285,7 +3285,7 @@
    "url": "hoikuen/ken/tokyo/",
    "cities": 25,
    "n": 2292,
-   "open": 1692
+   "open": 1693
   },
   {
    "ken": "神奈川県",
@@ -3319,15 +3319,15 @@
    "ken": "京都府",
    "url": "hoikuen/ken/kyoto/",
    "cities": 4,
-   "n": 474,
-   "open": 181
+   "n": 470,
+   "open": 162
   },
   {
    "ken": "大阪府",
    "url": "hoikuen/ken/osaka/",
    "cities": 8,
-   "n": 1228,
-   "open": 388
+   "n": 1227,
+   "open": 374
   },
   {
    "ken": "兵庫県",
@@ -3376,7 +3376,7 @@
    "url": "hoikuen/ken/fukuoka/",
    "cities": 5,
    "n": 414,
-   "open": 115
+   "open": 112
   },
   {
    "ken": "佐賀県",
