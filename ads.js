@@ -6,10 +6,13 @@
   if (!box) return;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var ok = function (u) { return /^https:\/\/(\w+\.)*(a8\.net|valuecommerce\.com)\//.test(u || ''); };
+  // パソコンはバナー（pic）とボタン（文字の広告）、スマホはボタンだけ（2026-12-29 ユーザーの決定）。スマホではバナーを読み込まない
+  var wide = window.matchMedia('(min-width: 800px)');
+  var count = function (u) { return ok(u) ? '<img class="count" border="0" width="1" height="1" src="' + esc(u) + '" alt="">' : ''; };
   function item(x) {
-    var pic = ok(x.img), a = '<a href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank"' + (pic ? ' class="pic" aria-label="' + esc(x.name) + '（広告）"' : '') + '>';
-    return '<li>' + a + (pic ? '<img border="0" width="' + (+x.w) + '" height="' + (+x.h) + '" alt="" src="' + esc(x.img) + '">' : esc(x.text)) + '</a>' +
-      (ok(x.count) ? '<img class="count" border="0" width="1" height="1" src="' + esc(x.count) + '" alt="">' : '') +
+    var p = x.pic, rel = '" rel="sponsored nofollow noopener" target="_blank"';
+    return '<li>' + (wide.matches && p && ok(p.url) && ok(p.img) ? '<a href="' + esc(p.url) + rel + ' class="pic" aria-label="' + esc(x.name) + '（広告）"><img border="0" width="' + (+p.w) + '" height="' + (+p.h) + '" alt="" src="' + esc(p.img) + '"></a>' + count(p.count) : '') +
+      '<a href="' + esc(x.url) + rel + '>' + esc(x.text) + '</a>' + count(x.count) +
       '<span><b>' + esc(x.name) + '</b>' + esc(x.note) + '</span></li>';
   }
   function show() {
@@ -40,11 +43,12 @@
   fetch(new URL('ads.json', me)).then(function (r) { return r.json(); }).then(function (d) {
     A = d[box.getAttribute('data-ad')];
     if (!A) return;
-    A.items = A.items.filter(function (x) { return ok(x.url); });
+    A.items = A.items.filter(function (x) { return ok(x.url) && x.text; });
     if (!A.items.length) return;
     show();
     place();
     document.addEventListener('change', function () { setTimeout(show, 0); });
     window.addEventListener('hashchange', show);
+    wide.addEventListener('change', function () { done = false; show(); });
   }).catch(function () {});
 })();
