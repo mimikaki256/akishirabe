@@ -66,3 +66,12 @@
 @media (max-width: 560px) { .ask h2.sec { font-size: 20px; line-height: 1.45; } }
 .area-go { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 22px 26px; }
 .area-go > div { flex: 1 1 320px; } .area-go h2.sec { margin: 0; text-wrap: balance; } .area-go p { margin: 6px 0 0; color: var(--sub); }
+
+/* 地域の一覧（body.area）の頭にも、トップページと同じ空と絵を出す（2026-12-30。絵は scripts/scene_svg.py が切り出した scene.svg） */
+.area .area-top { position: relative; overflow: hidden; padding-bottom: 30px; background: linear-gradient(#C6E8F0, #E9F5F1 60%, #FFF5DD); }
+.area .area-top::before { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 18px; background: var(--bg); border-radius: 22px 22px 0 0; }
+.area .area-top::after { content: ""; position: absolute; right: max(16px, calc((100% - 1160px) / 2)); bottom: 12px; width: 300px; height: calc(100% - 20px); max-height: 190px; background: url(scene.svg) right bottom / contain no-repeat; pointer-events: none; }
+.area .area-top > .wrap { position: relative; z-index: 1; }
+@media (min-width: 981px) { .area .area-top > .wrap > * { max-width: calc(100% - 320px); } .area .area-top > .wrap > .crumb { max-width: none; } }
+@media (max-width: 980px) { .area .area-top::after { width: 132px; max-height: 84px; opacity: .55; } }
+@media (max-width: 600px) { .area .area-top::after { display: none; } .area .area-top { padding-bottom: 24px; } }

@@ -116,3 +116,19 @@ input[type="number"] { margin-top: 6px; width: 100%; min-height: 46px; border: 1
 .ages i { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--rain-bg); } .ages em { background: #4E9B5E; } .ages u { background: #EDB01F; } .ages span { color: var(--sub); font-size: 13px; text-align: right; }
 .key { margin: 10px 0 0; font-size: 13px; line-height: 1.8; color: var(--sub); } .key span { margin-right: 14px; } .key b { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
 @media (max-width: 560px) { .ages li { grid-template-columns: 1fr auto; gap: 4px 8px; } .ages i { grid-column: 1 / -1; grid-row: 2; } .go .btn { flex: 1 1 100%; } }
+
+/* 住宅・施設・地域ごとのページ（body.area）の頭にも、入口のページと同じ空と絵を出す（2026-12-30。絵は scripts/scene_svg.py が切り出した scene.svg） */
+.area .area-top { position: relative; overflow: hidden; padding-bottom: 30px; background: linear-gradient(#D6EEF0, #FFF7DC 78%); }
+.area .area-top::before { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 18px; background: var(--bg); border-radius: 22px 22px 0 0; }
+.area .area-top::after { content: ""; position: absolute; right: max(16px, calc((100% - 1160px) / 2)); bottom: 12px; width: 300px; height: calc(100% - 20px); max-height: 211px; background: url(scene.svg) right bottom / contain no-repeat; pointer-events: none; }
+.area .area-top > .wrap { position: relative; z-index: 1; }
+.fac .area-top::before { display: none; } .fac .area-top::after { bottom: 0; }
+@media (min-width: 981px) { .area .area-top > .wrap > * { max-width: calc(100% - 320px); } .area .area-top > .wrap > .crumb { max-width: none; } }
+@media (max-width: 980px) { .area .area-top::after { width: 132px; max-height: 93px; opacity: .55; } }
+@media (max-width: 600px) { .area .area-top::after { display: none; } .area .area-top { padding-bottom: 24px; } }
+/* まとめページの表を見やすく（2026-12-30）: 見出しの行にジャンルの色、1列目のリンクを太く、1行おきに薄い色 */
+.area table.t { border-radius: 18px; }
+.area .t thead th { background: var(--brand-soft); color: var(--brand-ink); font-size: 13px; }
+.area .t tbody tr:nth-child(even) > * { background: var(--soft); }
+.area .t td:first-child > a, .area .t tbody th > a { font-weight: 700; font-size: 15px; }
+@media (max-width: 600px) { .area table.cards-sp tbody tr:nth-child(even) > * { background: none; } .area table.cards-sp tbody tr:nth-child(even) { background: var(--soft); } }

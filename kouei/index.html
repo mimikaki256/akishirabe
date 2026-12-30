@@ -34,17 +34,10 @@
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="./"><span class="logo-mark" style="background:#FFDF80" aria-hidden="true"><svg width="26" height="26"><use href="#wn-1"/></svg></span>公営住宅 倍率くらべ</a>
-    <nav class="site-nav" aria-label="サイト内">
-      <a href="../">困りごと総合商社</a>
-      <a href="#coverage">地域ごとの倍率</a>
-      <a href="#guide">はじめての方へ</a>
-      <a href="../ryokin/#toei">家賃のめやす</a>
-      <a href="../zuiji/">市営住宅の空き（随時）</a>
-      <a href="../area/">地域の一覧</a>
-      <a href="../about.html">このサイトについて</a>
-    </nav>
+    <nav class="site-nav" aria-label="サイト内"><a href="#guide">はじめての方へ</a><a href="../area/">地域からさがす</a><a href="../#tools">ツール一覧</a><a href="../about.html">このサイトについて</a></nav>
   </div>
 </header>
+<!--pnav--><nav class="pnav" aria-label="このページの中"><div class="wrap"><b>このページ</b><a href="#coverage">地域ごとの倍率</a></div></nav><!--/pnav-->
 
 <main>
 <div class="sky">
@@ -121,12 +114,32 @@
 
 <section class="wrap section" id="guide">
   <div class="sec-head"><h2 class="sec">はじめての方へ：公営住宅の申し込み方</h2></div>
-  <div class="guide">
-    <div class="card"><h3>公営住宅って？</h3><p>都道府県や市区町村が、収入が一定より少ない方に安い家賃で貸す住宅です。家賃は世帯の収入などで決まります（<a href="yachin/">家賃の決まり方</a>・<a href="yachin-ichiran/">住宅ごとの家賃</a>）。</p></div>
-    <div class="card"><h3>申し込める人</h3><p><a href="shunyu/">収入の上限</a>のほか、「その地域に住んでいるか、働いている」といった条件があります。1人で申し込める部屋は限られていて（<a href="tanshin/">自治体ごとの倍率</a>）、年齢などの条件が付くこともあります。条件は自治体ごとに違うので、<b>公式ページで確かめてください</b>。募集の区分にある「シルバーピア」は見守りの人がいる高齢者向けの都営・区市営住宅（<a href="koureisha/">自治体ごとの倍率</a>）、「地元割当」は都営住宅のうちその区市に住む人だけが申し込める分です。</p></div>
-    <div class="card"><h3>申し込みの流れ</h3><p>年に数回の募集の期間に申し込み（<a href="yotei/">自治体ごとの募集の予定</a>・<a href="kenei-boshu/">県営・府営住宅の次の募集</a>・1月の募集は<a href="boshu/chibak/">千葉県営</a>と<a href="boshu/aichik/">愛知県営</a>・<a href="toei-maituki/">都営の毎月募集の倍率</a>）、応募が多ければ抽選です。多くの自治体では、1回に申し込めるのは1か所だけ。だから、どの住宅を選ぶかが大切です（<a href="hikui/">倍率が低かった住宅</a>・<a href="takai/">倍率が高かった住宅</a>・<a href="suii/">倍率の推移</a>・<a href="madori/">間取りごとの倍率</a>・<a href="elevator/">エレベーターのあり・なしの倍率</a>・<a href="chikunen/">築年数ごとの倍率</a>・<a href="toei-aki/">都営住宅の空き</a>・路線からさがす<a href="toei-ensen/">都営住宅</a>・<a href="osaka-ensen/">大阪市営住宅</a>・<a href="saitama-ensen/">埼玉県営住宅</a>・<a href="saitamashi-ensen/">さいたま市営住宅</a>・<a href="kanagawa-ensen/">神奈川県営住宅</a>・<a href="yokohama-ensen/">横浜市営住宅</a>・<a href="aichi-ensen/">愛知県営住宅</a>・<a href="hiroshima-ensen/">広島県営住宅</a>・<a href="kumamoto-ensen/">熊本市営住宅</a>・<a href="chiba-ensen/">千葉県営住宅</a>・<a href="toei-shinchiku/">新しい都営住宅</a>・<a href="osaka-aki/">大阪市営住宅の空き</a>）。</p></div>
-    <div class="card"><h3>応募がなかった部屋は？</h3><p>あとから先着順や随時の募集になることがあります。募集の窓口で<b>「随時募集や、先着順の部屋はありますか」</b>と聞いてみてください。</p></div>
+  <p class="gnote">公営住宅は、都道府県や市区町村が、収入が一定より少ない方に安い家賃で貸す住宅です。家賃は世帯の収入などで決まります。</p>
+  <ol class="gflow" aria-label="申し込みの流れ">
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M3.500 6l1.500 1.500L7.500 5M3.500 12l1.500 1.500L7.500 11M3.500 18l1.500 1.500L7.500 17"/></svg></span><b>条件を確かめる</b><p><a href="shunyu/">収入の上限</a>のほか、「その地域に住んでいるか、働いている」などの条件があります。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>募集を待つ</b><p>募集は年に数回です。<a href="yotei/">自治体ごとの募集の予定</a>で、次の時期が分かります。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.500V20h14V9.500M10 20v-6h4v6"/></svg></span><b>住宅を1つ選ぶ</b><p>多くの自治体では、1回に申し込めるのは1か所だけ。<a href="hikui/">倍率が低かった住宅</a>が手がかりになります。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><b>申し込む</b><p>募集の期間に申し込みます。応募が多ければ抽選です。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M13.500 9.500l2 2"/></svg></span><b>外れたときは</b><p>応募がなかった部屋は、あとから先着順や随時の募集になることがあります（<a href="../zuiji/">市営・県営住宅の空き</a>）。</p></li>
+  </ol>
+  <div class="gfig">
+    <h3>倍率の見方</h3>
+    <p>倍率は「申し込んだ人数 ÷ 募集の戸数」です。下は、数字の例です。</p>
+    <div class="gfig-rows" role="img" aria-label="例。募集10戸に50人が申し込むと5倍。募集10戸に8人なら0.8倍で、申し込んだ人が戸数より少ない">
+      <div class="gfig-row"><div class="gfig-bars"><span>募集 10戸<i class="u" style="width:20%"></i></span><span>応募 50人<i style="width:100%"></i></span></div><b>5倍<small>5人に1人</small></b></div>
+      <div class="gfig-row"><div class="gfig-bars"><span>募集 10戸<i class="u" style="width:20%"></i></span><span>応募 8人<i style="width:16%"></i></span></div><b>0.8倍<small>1倍以下</small></b></div>
+    </div>
+    <p>1倍以下は、申し込んだ人が募集の戸数以下だった住宅です。同じ市の中でも、住宅によって倍率は大きく違います。</p>
   </div>
+  <div class="lgs">
+    <div class="lg"><h3>倍率でえらぶ</h3><div class="gchips"><a href="hikui/">倍率が低かった住宅</a><a href="takai/">倍率が高かった住宅</a><a href="suii/">倍率の推移</a><a href="madori/">間取りごと</a><a href="elevator/">エレベーターのあり・なし</a><a href="chikunen/">築年数ごと</a></div></div>
+    <div class="lg"><h3>申し込む人でえらぶ</h3><div class="gchips"><a href="tanshin/">1人で申し込める住宅</a><a href="koureisha/">高齢の方向け</a><a href="kosodate/">子育て・若い夫婦向け</a><a href="kurumaisu/">車いすの方向け</a></div><p>1人で申し込める部屋は限られていて、年齢などの条件が付くこともあります。条件は自治体ごとに違うので、<b>公式ページで確かめてください</b>。</p></div>
+    <div class="lg"><h3>路線・駅からさがす</h3><div class="gchips"><a href="toei-ensen/">都営住宅</a><a href="osaka-ensen/">大阪市営住宅</a><a href="saitama-ensen/">埼玉県営住宅</a><a href="saitamashi-ensen/">さいたま市営住宅</a><a href="kanagawa-ensen/">神奈川県営住宅</a><a href="yokohama-ensen/">横浜市営住宅</a><a href="chiba-ensen/">千葉県営住宅</a><a href="aichi-ensen/">愛知県営住宅</a><a href="hiroshima-ensen/">広島県営住宅</a><a href="kumamoto-ensen/">熊本市営住宅</a></div></div>
+    <div class="lg"><h3>家賃と収入</h3><div class="gchips"><a href="yachin/">家賃の決まり方</a><a href="yachin-ichiran/">住宅ごとの家賃</a><a href="shunyu/">収入の上限</a><a href="../ryokin/kenei/">県営・市営住宅の家賃</a></div></div>
+    <div class="lg"><h3>募集の時期</h3><div class="gchips"><a href="yotei/">自治体ごとの募集の予定</a><a href="kenei-boshu/">県営・府営住宅の次の募集</a><a href="boshu/chibak/">千葉県営（1月の募集）</a><a href="boshu/aichik/">愛知県営（1月の募集）</a><a href="toei-maituki/">都営の毎月募集の倍率</a></div></div>
+    <div class="lg"><h3>空きをさがす</h3><div class="gchips"><a href="toei-aki/">都営住宅の空き</a><a href="toei-shinchiku/">新しい都営住宅</a><a href="osaka-aki/">大阪市営住宅の空き</a><a href="../zuiji/">市営・県営住宅の空き（随時募集）</a></div><p>応募がなかった部屋があるかは、募集の窓口で<b>「随時募集や、先着順の部屋はありますか」</b>と聞いてみてください。</p></div>
+  </div>
+  <p class="gnote">ことばの説明：「シルバーピア」は見守りの人がいる高齢者向けの都営・区市営住宅、「地元割当」は都営住宅のうちその区市に住む人だけが申し込める分です。</p>
 </section>
 
 <section class="wrap section">
@@ -152,6 +165,7 @@
   </div>
   <p class="lead-sm">あわせて見る: <a href="../zuiji/">市営住宅の空き・入居待ち</a> ・ <a href="../ryokin/kenei/">市営・県営住宅の家賃のめやす</a> ・ <a href="../seido/okane/">生活費が足りないときに使える国の制度</a></p>
 </section>
+<!--xnav--><p class="wrap xnav">関連するページ: <a href="../ryokin/#toei">家賃のめやす</a></p><!--/xnav-->
 </main>
 
 <div class="lawn">

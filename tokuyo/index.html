@@ -40,16 +40,10 @@
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="./"><span class="logo-mark" aria-hidden="true"><svg width="28" height="28"><use href="#fl-0"/></svg></span>特養 入りやすさマップ</a>
-    <nav class="site-nav" aria-label="サイト内">
-      <a href="../">困りごと総合商社</a>
-      <a href="#coverage">全国の公表状況</a>
-      <a href="../gakudo/">学童の空き</a>
-      <a href="../ryokin/#care">食費・居住費</a>
-      <a href="../area/">地域の一覧</a>
-      <a href="../about.html">このサイトについて</a>
-    </nav>
+    <nav class="site-nav" aria-label="サイト内"><a href="#guide">はじめての方へ</a><a href="../area/">地域からさがす</a><a href="../#tools">ツール一覧</a><a href="../about.html">このサイトについて</a></nav>
   </div>
 </header>
+<!--pnav--><nav class="pnav" aria-label="このページの中"><div class="wrap"><b>このページ</b><a href="#coverage">全国の公表状況</a></div></nav><!--/pnav-->
 
 <main>
 <div class="garden">
@@ -157,35 +151,32 @@
 
 <section class="wrap section" id="guide">
   <div class="sec-head"><h2 class="sec">はじめての方へ：特養・老健の基本と申し込みの流れ</h2></div>
+  <div class="gcmp">
+    <div class="gc"><div class="gc-h"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-8M3 14h18v4M21 14v-1a3 3 0 0 0-3-3h-7v4M3 18v2M21 18v2"/><circle cx="7" cy="11.500" r="1.800"/></svg></span><div><h3>特養</h3><p>特別養護老人ホーム</p></div></div>
+      <p>常に介護が必要で、家で暮らし続けるのが難しくなった方のための公的な介護施設です。食事・入浴・トイレなどの介護を受けながら暮らします。</p>
+      <dl><dt>入れる人</dt><dd><b>要介護3以上</b>（原則）</dd><dt>いつまで</dt><dd>長く暮らせる</dd><dt>費用</dt><dd>介護サービス費の自己負担（1〜3割）＋部屋代・食費</dd></dl>
+      <p>要介護1・2でも、認知症や家族の事情などやむを得ない理由があれば、特例で入れることがあります。</p></div>
+    <div class="gc"><div class="gc-h"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.500" r="1.800"/><path d="M13 8l-3 4 3 3v5M10 12l-3 1M13 9l3 3 3 .500M10 16l-2 4"/></svg></span><div><h3>老健</h3><p>介護老人保健施設</p></div></div>
+      <p>病院を退院したあとなど、すぐに家で暮らすのが難しい方が、<b>リハビリをしながら家に戻ることをめざす</b>施設です。</p>
+      <dl><dt>入れる人</dt><dd><b>要介護1以上</b></dd><dt>いつまで</dt><dd>3か月ごとに見直すのが基本</dd><dt>費用</dt><dd>しくみは特養とほぼ同じ</dd></dl>
+      <p>長く暮らす場所ではありませんが、特養の順番を待つ間に使う人も多くいます。</p></div>
+    <div class="gc"><div class="gc-h"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="2.800"/><circle cx="16.500" cy="9" r="2.300"/><path d="M2.500 19c0-3.300 2.500-5.500 5.500-5.500s5.500 2.200 5.500 5.500M15 13.700c3 0 6 1.800 6 5.300"/></svg></span><div><h3>グループホーム</h3><p>認知症グループホーム</p></div></div>
+      <p>認知症の方が、<b>5〜9人の少人数</b>で、職員の手助けを受けながら食事の支度や掃除などを一緒にして暮らす住まいです。</p>
+      <dl><dt>入れる人</dt><dd><b>認知症の診断があり、要支援2以上</b></dd><dt>住まい</dt><dd>原則、<b>その市区町村に住んでいる方だけ</b></dd><dt>費用</dt><dd>自己負担に家賃・食費などが加わり、特養より高めになることが多い</dd><dt>申し込み</dt><dd>施設に直接</dd></dl></div>
+  </div>
+  <h3 class="gsub">申し込みまでの流れ</h3>
+  <ol class="gflow" aria-label="申し込みまでの流れ">
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg></span><b>認定を受ける</b><p>まだ要介護認定を受けていない場合は、市区町村の窓口で申請するところから始めます（<a href="../nintei/">認定にかかる日数</a>）。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9h8M8 12.500h5"/></svg></span><b>相談する</b><p>担当のケアマネジャーに。いなければ、お住まいの地域の「地域包括支援センター」へ（<a href="../caremane/">空きのあるケアマネジャー</a>）。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.500V20h14V9.500M10 20v-6h4v6"/></svg></span><b>施設を選ぶ</b><p>このページで候補をしぼり、電話で空きや見学の日をたずねます。</p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M3.500 6l1.500 1.500L7.500 5M3.500 12l1.500 1.500L7.500 11M3.500 18l1.500 1.500L7.500 17"/></svg></span><b>申し込む</b><p>多くは施設に直接申込書を出します（市区町村によっては共通の申込書や窓口があります）。<b>いくつもの施設に同時に申し込めます。</b></p></li>
+    <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4"/></svg></span><b>入所が決まる</b><p>先着順ではなく、介護の必要性や家族の状況が重い方から順に決まります。順番が来たら施設から連絡があります。</p></li>
+  </ol>
   <div class="guide">
-    <div class="card">
-      <h3>特養ってどんなところ？</h3>
-      <p>特別養護老人ホーム（特養）は、常に介護が必要で、家で暮らし続けるのが難しくなった方のための公的な介護施設です。食事・入浴・トイレなどの介護を受けながら、長く暮らすことができます。</p>
-    </div>
-    <div class="card">
-      <h3>老健ってどんなところ？</h3>
-      <p>介護老人保健施設（老健）は、病院を退院したあとなど、すぐに家で暮らすのが難しい方が、<b>リハビリをしながら家に戻ることをめざす</b>施設です。<b>要介護1以上</b>なら入れます。入所は3か月ごとに見直すのが基本で、長く暮らす場所ではありませんが、特養の順番を待つ間に使う人も多くいます。費用のしくみは特養とほぼ同じです。</p>
-    </div>
-    <div class="card">
-      <h3>認知症グループホームってどんなところ？</h3>
-      <p>認知症の方が、<b>5〜9人の少人数</b>で、職員の手助けを受けながら食事の支度や掃除などを一緒にして暮らす住まいです。<b>認知症の診断があり、要支援2以上</b>の方が対象で、原則として<b>その市区町村に住んでいる方だけ</b>が入れます。費用は介護サービス費の自己負担に家賃・食費などが加わり、特養より高めになることが多いです。申し込みは施設に直接します。</p>
-    </div>
-    <div class="card">
-      <h3>特養に入れるのはどんな人？</h3>
-      <p>原則として<b>要介護3以上</b>の方です。要介護1・2でも、認知症や家族の事情などやむを得ない理由があれば、特例で入れることがあります。まだ要介護認定を受けていない場合は、市区町村の窓口で申請するところから始めます。</p>
-    </div>
     <div class="card">
       <h3>費用は？</h3>
       <p>介護サービス費の自己負担（所得により1〜3割）に、部屋代と食費が加わります。所得が少ない方は、部屋代・食費が軽くなる制度があります（市区町村に申請）。部屋の種類（相部屋・個室）でも金額が変わるので、施設に確認しましょう。</p>
-    </div>
-    <div class="card">
-      <h3>申し込みまでの流れ</h3>
-      <ol class="flow">
-        <li><b>相談する</b>：担当のケアマネジャーに。いなければ、お住まいの地域の「地域包括支援センター」へ。</li>
-        <li><b>施設を選ぶ</b>：このページで候補をしぼり、電話で空きや見学の日をたずねます。</li>
-        <li><b>申し込む</b>：多くは施設に直接申込書を出します（市区町村によっては共通の申込書や窓口があります）。<b>いくつもの施設に同時に申し込めます。</b></li>
-        <li><b>入所が決まる</b>：先着順ではなく、介護の必要性や家族の状況が重い方から順に決まります。順番が来たら施設から連絡があります。</li>
-      </ol>
+      <div class="gchips" style="margin-top:12px"><a href="../ryokin/shisetsu/">特養・老健の1か月の費用</a><a href="../seido/kaigo/">介護のお金の国の制度</a></div>
     </div>
     <div class="card">
       <h3>ことばの説明</h3>
@@ -235,6 +226,7 @@
   </div>
   <p class="lead-sm">あわせて見る: <a href="../ryokin/shisetsu/">特養・老健の1か月の費用</a> ・ <a href="../tokutei/">介護付き有料老人ホームの空き</a> ・ <a href="../iryoin/">介護医療院の空き</a> ・ <a href="../shotaki/">小規模多機能の空き</a><!--xgh--> ・ <a href="area/okayama/%E5%80%89%E6%95%B7%E5%B8%82/gh/">倉敷市のグループホームの空き</a> ・ <a href="area/gunma/%E5%89%8D%E6%A9%8B%E5%B8%82/gh/">前橋市のグループホームの空き</a><!--/xgh--></p>
 </section>
+<!--xnav--><p class="wrap xnav">関連するページ: <a href="../gakudo/">学童の空き</a> ・ <a href="../ryokin/#care">食費・居住費</a></p><!--/xnav-->
 </main>
 
 <div class="lawn">
@@ -249,7 +241,7 @@
   <div style="margin-top:8px"><a href="../about.html">このサイトについて</a> ・ <a href="../about.html#ads">広告について</a> ・ <a href="../about.html#privacy">プライバシーポリシー</a> ・ 運営：空きしらべ編集室</div>
 </footer>
 </div>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 <script src="../fold.js?v=1"></script>
 <script src="../ads.js?v=2"></script>
 </body>

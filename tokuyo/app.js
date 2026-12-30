@@ -74,7 +74,10 @@
     if (h.get('city')) S.city = h.get('city');
     if (h.get('kind') === 'roken' || h.get('kind') === 'gh') S.kind = h.get('kind');
   }
+  // ほかのページの「はじめての方へ」から #guide で来たときは、表を出し終えてからその場所へ送る（アドレスを #pref=… に書き換えると着かない）
+  var JUMP = /^#(guide|coverage)$/.test(location.hash) ? location.hash.slice(1) : '';
   function writeHash() {
+    if (JUMP) { var to = $(JUMP); JUMP = ''; if (to) to.scrollIntoView(); return; }
     var p = new URLSearchParams(); if (S.kind !== 'tokuyo') p.set('kind', S.kind); p.set('pref', S.pc); if (S.city) p.set('city', S.city);
     history.replaceState(null, '', '#' + p.toString());
   }

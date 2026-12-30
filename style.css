@@ -194,3 +194,53 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 h1, h2, h3, h4, th, summary, button, .btn, .logo, .fc-name, .area-jump a, .area-links a, .g-menu a { text-wrap: balance; }
 button, .btn { word-break: auto-phrase; overflow-wrap: anywhere; }
 td { text-wrap: pretty; }
+
+/* はじめての方へ：流れの図（番号つきの箱を矢印でつなぐ）・倍率の見方の図・リンクのまとまり（2026-12-30） */
+.gnote { margin: 10px 0 0; font-size: 14px; line-height: 1.85; color: var(--sub); max-width: 820px; }
+.gflow { counter-reset: fl; list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 26px; }
+.gflow > li { counter-increment: fl; position: relative; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 14px 14px; }
+.gflow > li::before { content: counter(fl); position: absolute; top: -12px; left: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; font-size: 14px; font-weight: 800; display: grid; place-items: center; }
+.gflow > li:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -19px; width: 10px; height: 10px; border-top: 3px solid var(--brand-line); border-right: 3px solid var(--brand-line); transform: translateY(-50%) rotate(45deg); }
+.gflow .ic { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 8px; border-radius: 16px; background: var(--brand-soft); color: var(--brand-ink); } .gflow .ic svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.gflow b { display: block; text-align: center; font-size: 16px; line-height: 1.5; }
+.gflow p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.75; color: var(--sub); }
+.gflow p a { font-weight: 700; } .gflow p b { display: inline; font-size: inherit; color: var(--ink); }
+@media (max-width: 900px) {
+  .gflow { grid-auto-flow: row; gap: 24px; } .gflow > li { display: grid; grid-template-columns: 54px 1fr; column-gap: 12px; align-items: start; padding: 18px 14px 12px; }
+  .gflow .ic { margin: 0; grid-row: span 2; } .gflow > li > b { text-align: left; } .gflow p { margin-top: 2px; }
+  .gflow > li:not(:last-child)::after { top: auto; bottom: -18px; right: auto; left: 50%; transform: translateX(-50%) rotate(135deg); }
+}
+.gfig { margin-top: 14px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; }
+.gfig h3 { margin: 0; font-size: 16px; } .gfig > p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.75; color: var(--sub); }
+.gfig-rows { margin-top: 12px; display: grid; gap: 12px; max-width: 620px; }
+.gfig-row { display: grid; grid-template-columns: minmax(0, 1fr) 5.5em; gap: 4px 16px; align-items: center; }
+.gfig-bars { display: grid; gap: 4px; font-size: 12.5px; color: var(--sub); } .gfig-bars span { display: grid; grid-template-columns: 5.2em 1fr; align-items: center; gap: 8px; }
+.gfig-bars i { display: block; height: 14px; border-radius: 999px; background: var(--brand-line); } .gfig-bars i.u { background: var(--brand); }
+.gfig-row > b { font-size: 20px; white-space: nowrap; } .gfig-row > b small { display: block; font-size: 12.5px; font-weight: 500; color: var(--sub); }
+.lgs { margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 12px; }
+.lg { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px 16px; } .lg h3 { margin: 0 0 10px; font-size: 15px; } .lg > p { margin: 10px 0 0; font-size: 13.5px; line-height: 1.75; color: var(--sub); }
+.gchips { display: flex; flex-wrap: wrap; gap: 7px; } .gchips a { display: inline-flex; align-items: center; min-height: 36px; padding: 2px 13px; border: 1px solid var(--brand-line); border-radius: 999px; background: #fff; color: var(--brand-ink); font-size: 14px; font-weight: 700; line-height: 1.4; text-decoration: none; } .gchips a:hover { background: var(--brand-soft); }
+/* はじめての方へ：くらべる箱（gcmp）・行き先の分かれ道（gway）・小見出し（gsub）（2026-12-30） */
+.gsub { margin: 28px 0 0; font-size: 18px; font-weight: 800; }
+.gcmp { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+.gc { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+.gc-h { display: flex; align-items: center; gap: 12px; } .gc-h h3 { margin: 0; font-size: 18px; } .gc-h p { margin: 0; font-size: 12.5px; color: var(--sub); }
+.gc-h .ic, .gw-a .ic { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--brand-soft); color: var(--brand-ink); } .gw-a .ic { background: #fff; }
+.gc-h .ic svg, .gw-a .ic svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.gc > p { margin: 10px 0 0; font-size: 13.5px; line-height: 1.75; color: var(--sub); }
+.gc dl { margin: 12px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 7px 10px; font-size: 14px; }
+.gc dt { align-self: start; padding: 2px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); font-size: 12px; font-weight: 700; white-space: nowrap; } .gc dd { margin: 0; line-height: 1.6; }
+.gway { margin-top: 14px; display: grid; gap: 10px; }
+.gw { display: grid; grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1.7fr); align-items: stretch; }
+.gw-a, .gw-b { border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; background: #fff; } .gw-b { display: flex; flex-direction: column; justify-content: center; }
+.gw-a { display: flex; align-items: center; gap: 10px; background: var(--brand-soft); border-color: var(--brand-line); color: var(--brand-ink); font-size: 15.5px; font-weight: 800; line-height: 1.5; }
+.gw > i { position: relative; } .gw > i::after { content: ""; position: absolute; top: 50%; left: 50%; width: 10px; height: 10px; border-top: 3px solid var(--brand-line); border-right: 3px solid var(--brand-line); transform: translate(-70%, -50%) rotate(45deg); }
+.gw-b > b { display: block; font-size: 16px; line-height: 1.5; } .gw-b p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.75; color: var(--sub); } .gw-b p a { font-weight: 700; }
+@media (max-width: 700px) { .gw { grid-template-columns: 1fr; } .gw > i { height: 24px; } .gw > i::after { transform: translate(-50%, -70%) rotate(135deg); } }
+.gtags { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 7px; } .gtags li { padding: 5px 13px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); font-size: 14px; font-weight: 700; }
+/* ヘッダーを全ページ同じ3つにそろえたときの受け皿（2026-12-30。scripts/site_nav.py）: ページの中への案内の帯（pnav）と、最後の「関連するページ」の行（xnav） */
+.pnav { background: #fff; border-bottom: 1px solid var(--line); }
+.pnav .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding-top: 8px; padding-bottom: 8px; font-size: 13.5px; }
+.pnav b { margin-right: 4px; font-size: 12px; color: var(--sub); }
+.pnav a { padding: 3px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; white-space: nowrap; } .pnav a:hover { background: var(--brand-soft); }
+.xnav { margin-top: 22px; margin-bottom: 0; padding-bottom: 8px; font-size: 14px; line-height: 2; color: var(--sub); }
