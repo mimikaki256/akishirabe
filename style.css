@@ -107,6 +107,10 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .fhome { margin: 0 0 16px; }
 .fhome a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border: 1px solid var(--line2); border-radius: 999px; background: #fff; color: var(--ink); font-size: 15px; font-weight: 700; text-decoration: none; }
 .fhome a::before { content: "←"; margin-right: 8px; }
+.hhome { display: inline-flex; align-items: center; margin-left: auto; min-height: 36px; padding: 4px 14px; border: 1px solid var(--line2); border-radius: 999px; background: #fff; color: var(--ink); font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.hhome::before { content: "←"; margin-right: 6px; } .hhome:hover { background: var(--brand-soft); color: var(--ink); text-decoration: underline; }
+@media (max-width: 900px) { .hhome { margin-left: 0; } .site-header .wrap { row-gap: 8px; } }
+@media (max-width: 560px) { .site-header .site-nav { font-size: 13.5px; column-gap: 14px; row-gap: 2px; } .site-header .wrap { padding-top: 10px; padding-bottom: 10px; } }
 .fhome a:hover { background: var(--brand-soft); text-decoration: underline; }
 .src-box { margin-bottom: 10px; }
 .src-box summary { cursor: pointer; padding: 6px 0; color: var(--ink); font-weight: 700; }
