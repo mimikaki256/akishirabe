@@ -1,16 +1,16 @@
 {
  "asof": "2027-01-04",
  "cities": 185,
- "facilities": 14850,
- "open": 7638,
- "accept": 28187,
+ "facilities": 14892,
+ "open": 7509,
+ "accept": 27522,
  "wait": 34079,
  "by_city": [
   {
    "city": "横浜市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 1243,
-   "accept": 2627
+   "accept": 2131
   },
   {
    "city": "さいたま市",
@@ -26,9 +26,9 @@
   },
   {
    "city": "大阪市",
-   "asof": "2026-12-01",
-   "facilities": 647,
-   "accept": 912
+   "asof": "2027-01-01",
+   "facilities": 688,
+   "accept": 854
   },
   {
    "city": "杉並区",
@@ -92,9 +92,9 @@
   },
   {
    "city": "江戸川区",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 193,
-   "accept": 348
+   "accept": 283
   },
   {
    "city": "足立区",
@@ -164,7 +164,7 @@
   },
   {
    "city": "岐阜市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 87,
    "accept": null
   },
@@ -182,9 +182,9 @@
   },
   {
    "city": "横須賀市",
-   "asof": "2026-12-01",
-   "facilities": 87,
-   "accept": 51
+   "asof": "2027-01-01",
+   "facilities": 88,
+   "accept": 41
   },
   {
    "city": "高松市",
@@ -230,8 +230,8 @@
   },
   {
    "city": "和歌山市",
-   "asof": "2026-12-01",
-   "facilities": 60,
+   "asof": "2027-01-01",
+   "facilities": 59,
    "accept": null
   },
   {
@@ -266,15 +266,15 @@
   },
   {
    "city": "佐賀市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 100,
    "accept": null
   },
   {
    "city": "宝塚市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 41,
-   "accept": 114
+   "accept": 113
   },
   {
    "city": "茅ヶ崎市",
@@ -368,9 +368,9 @@
   },
   {
    "city": "昭島市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 34,
-   "accept": 48
+   "accept": 49
   },
   {
    "city": "沖縄市",
@@ -446,15 +446,15 @@
   },
   {
    "city": "稲城市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 22,
-   "accept": 119
+   "accept": 120
   },
   {
    "city": "東久留米市",
-   "asof": "2026-11-30",
-   "facilities": 30,
-   "accept": 30
+   "asof": "2026-12-28",
+   "facilities": 31,
+   "accept": 26
   },
   {
    "city": "多摩市",
@@ -542,9 +542,9 @@
   },
   {
    "city": "国分寺市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 46,
-   "accept": 181
+   "accept": 175
   },
   {
    "city": "糸満市",
@@ -572,13 +572,13 @@
   },
   {
    "city": "君津市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 21,
    "accept": null
   },
   {
    "city": "坂戸市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 28,
    "accept": null
   },
@@ -602,13 +602,13 @@
   },
   {
    "city": "松阪市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 35,
-   "accept": 299
+   "accept": 293
   },
   {
    "city": "木更津市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 32,
    "accept": null
   },
@@ -626,13 +626,13 @@
   },
   {
    "city": "茅野市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 20,
    "accept": null
   },
   {
    "city": "蕨市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 28,
    "accept": 130
   },
@@ -650,7 +650,7 @@
   },
   {
    "city": "鹿沼市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 33,
    "accept": null
   },
@@ -662,9 +662,9 @@
   },
   {
    "city": "滝沢市",
-   "asof": "2026-12-10",
+   "asof": "2026-12-30",
    "facilities": 17,
-   "accept": 109
+   "accept": 95
   },
   {
    "city": "香芝市",
@@ -686,13 +686,13 @@
   },
   {
    "city": "村上市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 19,
    "accept": null
   },
   {
    "city": "新発田市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 32,
    "accept": null
   },
@@ -734,7 +734,7 @@
   },
   {
    "city": "長岡市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 89,
    "accept": null
   },
@@ -782,7 +782,7 @@
   },
   {
    "city": "小林市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 27,
    "accept": null
   },
@@ -830,7 +830,7 @@
   },
   {
    "city": "宇佐市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 26,
    "accept": null
   },
@@ -902,7 +902,7 @@
   },
   {
    "city": "下妻市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 11,
    "accept": null
   },
@@ -998,7 +998,7 @@
   },
   {
    "city": "泉大津市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 16,
    "accept": null
   },
@@ -1022,9 +1022,9 @@
   },
   {
    "city": "四街道市",
-   "asof": "2026-12-01",
+   "asof": "2027-01-01",
    "facilities": 39,
-   "accept": 95
+   "accept": 88
   },
   {
    "city": "東近江市",
@@ -1076,7 +1076,7 @@
   },
   {
    "city": "筑西市",
-   "asof": "2026-11-30",
+   "asof": "2026-12-28",
    "facilities": 27,
    "accept": null
   },
@@ -1336,7 +1336,7 @@
   {
    "ward": "大阪市淀川区",
    "url": "hoikuen/osaka/yodogawa/",
-   "n": 59
+   "n": 60
   },
   {
    "ward": "大阪市東成区",
@@ -1362,6 +1362,11 @@
    "ward": "大阪市阿倍野区",
    "url": "hoikuen/osaka/abeno/",
    "n": 46
+  },
+  {
+   "ward": "大阪市住之江区",
+   "url": "hoikuen/osaka/suminoe/",
+   "n": 40
   },
   {
    "ward": "大阪市住吉区",
@@ -1926,7 +1931,7 @@
   {
    "ward": "横須賀市（浦賀地区）",
    "url": "hoikuen/yokosuka/uraga/",
-   "n": 4
+   "n": 5
   },
   {
    "ward": "横須賀市（久里浜地区）",
@@ -2176,7 +2181,7 @@
   {
    "ward": "和歌山市",
    "url": "hoikuen/wakayama/all/",
-   "n": 60
+   "n": 59
   },
   {
    "ward": "佐世保市",
@@ -2466,7 +2471,7 @@
   {
    "ward": "東久留米市",
    "url": "hoikuen/higashikurume/all/",
-   "n": 30
+   "n": 31
   },
   {
    "ward": "多摩市",
@@ -3097,7 +3102,7 @@
    "key": "osaka",
    "ward": "大阪市",
    "url": "hoikuen/osaka/",
-   "n": 647
+   "n": 688
   },
   {
    "key": "suginami",
@@ -3187,7 +3192,7 @@
    "key": "yokosuka",
    "ward": "横須賀市",
    "url": "hoikuen/yokosuka/",
-   "n": 87
+   "n": 88
   },
   {
    "key": "takamatsu",
@@ -3264,49 +3269,49 @@
    "url": "hoikuen/ken/ibaraki/",
    "cities": 11,
    "n": 262,
-   "open": 119
+   "open": 117
   },
   {
    "ken": "埼玉県",
    "url": "hoikuen/ken/saitama/",
    "cities": 16,
    "n": 1211,
-   "open": 683
+   "open": 684
   },
   {
    "ken": "千葉県",
    "url": "hoikuen/ken/chiba/",
    "cities": 17,
    "n": 1001,
-   "open": 396
+   "open": 398
   },
   {
    "ken": "東京都",
    "url": "hoikuen/ken/tokyo/",
    "cities": 25,
-   "n": 2292,
-   "open": 1693
+   "n": 2293,
+   "open": 1672
   },
   {
    "ken": "神奈川県",
    "url": "hoikuen/ken/kanagawa/",
    "cities": 7,
-   "n": 2279,
-   "open": 1187
+   "n": 2280,
+   "open": 1111
   },
   {
    "ken": "新潟県",
    "url": "hoikuen/ken/niigata/",
    "cities": 4,
    "n": 413,
-   "open": 196
+   "open": 195
   },
   {
    "ken": "長野県",
    "url": "hoikuen/ken/nagano/",
    "cities": 3,
    "n": 143,
-   "open": 65
+   "open": 64
   },
   {
    "ken": "滋賀県",
@@ -3326,8 +3331,8 @@
    "ken": "大阪府",
    "url": "hoikuen/ken/osaka/",
    "cities": 8,
-   "n": 1227,
-   "open": 374
+   "n": 1268,
+   "open": 364
   },
   {
    "ken": "兵庫県",
@@ -3383,7 +3388,7 @@
    "url": "hoikuen/ken/saga/",
    "cities": 4,
    "n": 155,
-   "open": 95
+   "open": 93
   },
   {
    "ken": "長崎県",

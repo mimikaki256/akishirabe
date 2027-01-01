@@ -104,6 +104,10 @@ h2.sec { margin: 0; font-size: 24px; font-weight: 900; }
 .section { padding-top: 40px; }
 .site-footer { padding-top: 36px; padding-bottom: 44px; font-size: 13px; line-height: 1.9; color: var(--mute); }
 .site-footer b { color: var(--ink); }
+.fhome { margin: 0 0 16px; }
+.fhome a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 20px; border: 1px solid var(--line2); border-radius: 999px; background: #fff; color: var(--ink); font-size: 15px; font-weight: 700; text-decoration: none; }
+.fhome a::before { content: "←"; margin-right: 8px; }
+.fhome a:hover { background: var(--brand-soft); text-decoration: underline; }
 .src-box { margin-bottom: 10px; }
 .src-box summary { cursor: pointer; padding: 6px 0; color: var(--ink); font-weight: 700; }
 .src-box summary span { font-weight: 400; color: var(--mute); }
