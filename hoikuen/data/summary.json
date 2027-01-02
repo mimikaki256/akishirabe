@@ -2,7 +2,7 @@
  "asof": "2027-01-04",
  "cities": 185,
  "facilities": 14892,
- "open": 7509,
+ "open": 7508,
  "accept": 27522,
  "wait": 34079,
  "by_city": [
@@ -3360,7 +3360,7 @@
    "url": "hoikuen/ken/okayama/",
    "cities": 5,
    "n": 266,
-   "open": 77
+   "open": 76
   },
   {
    "ken": "広島県",

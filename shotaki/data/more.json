@@ -214,5 +214,14 @@
   "rows": 9,
   "open": 8,
   "aki": 43
+ },
+ {
+  "key": "nasushiobara",
+  "city": "那須塩原市",
+  "pref": "栃木県",
+  "asof": "2026-11-01",
+  "rows": 14,
+  "open": 13,
+  "aki": 54
  }
 ]
